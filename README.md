@@ -85,3 +85,7 @@ Donde la bibliografía no es unánime, se ha elegido una opción:
 - [Syntax Builder](https://github.com/Ziang-Wang58/Syntax-Builder): dibujo manual de árboles con comprobación de principios de RL.
 
 De estos proyectos solo se usa Stanza como dependencia; no se ha copiado código.
+
+## Licencia
+
+El código de este proyecto tiene licencia [MIT](LICENSE). La aplicación incluye además componentes de terceros (Stanza y sus modelos de idioma, PyTorch, etc.), que conservan sus propias licencias.
