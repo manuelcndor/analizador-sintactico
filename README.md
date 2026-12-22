@@ -8,7 +8,7 @@ Analiza oraciones en **español, inglés y ruso** con dos teorías y muestra el 
 
 ## Aplicación para Mac
 
-Descarga `Analizador-sintactico.dmg` de la sección **Releases** de este repositorio, ábrelo y arrastra la aplicación a **Aplicaciones**. Incluye los tres idiomas y funciona sin conexión.
+Descarga `Analizador-sintactico.dmg` de la sección **Releases** de este repositorio, ábrelo y arrastra la aplicación a **Aplicaciones**. Incluye los tres idiomas y funciona sin conexión. Es solo para uso no comercial (ver [Licencia](#licencia)).
 Requiere un Mac con Apple Silicon (M1 o posterior) y macOS 14 o posterior.
 
 Si al abrirla en otro Mac sale un aviso de seguridad (no está certificada por Apple): Ajustes del Sistema → Privacidad y seguridad → «Abrir igualmente».
@@ -88,4 +88,7 @@ De estos proyectos solo se usa Stanza como dependencia; no se ha copiado código
 
 ## Licencia
 
-El código de este proyecto tiene licencia [MIT](LICENSE). La aplicación incluye además componentes de terceros (Stanza y sus modelos de idioma, PyTorch, etc.), que conservan sus propias licencias.
+- **Código de este proyecto:** [MIT](LICENSE).
+- **Aplicación descargable: solo para uso no comercial.** Incluye modelos de idioma de [Stanza](https://stanfordnlp.github.io/stanza/) entrenados en parte con datos CC BY-NC-SA 4.0 (vectores de CoNLL 2017 y los corpus GUM y SynTagRus).
+
+Los créditos de los modelos están en [empaquetar/licencias/MODELOS.txt](empaquetar/licencias/MODELOS.txt). El archivo «Licencias y créditos.txt», dentro del `.dmg`, reúne además las licencias de todas las bibliotecas incluidas.

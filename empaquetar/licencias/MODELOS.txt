@@ -1,0 +1,85 @@
+CRÉDITOS Y LICENCIAS DE LOS MODELOS DE IDIOMA
+=============================================
+
+USO NO COMERCIAL. Parte de los datos con que se entrenaron los modelos incluidos tiene licencia CC BY-NC-SA 4.0,
+que no permite el uso comercial. Usa y comparte esta aplicación solo con fines no comerciales.
+
+El código propio del Analizador sintáctico tiene licencia MIT:
+https://github.com/manuelcndor/analizador-sintactico
+
+Modelos
+-------
+Los modelos de español, inglés y ruso son los de Stanza 1.15.0 (Stanford NLP Group), sin modificar.
+Stanza los publica con licencia Apache 2.0: https://huggingface.co/stanfordnlp
+Peng Qi, Yuhao Zhang, Yuhui Zhang, Jason Bolton y Christopher D. Manning (2020). Stanza: A Python Natural Language
+Processing Toolkit for Many Human Languages. ACL 2020, System Demonstrations.
+
+Vectores de palabras (es, en, ru)
+---------------------------------
+CoNLL 2017 Shared Task - Automatically Annotated Raw Texts and Word Embeddings.
+Filip Ginter, Jan Hajič, Juhani Luotolahti, Milan Straka y Daniel Zeman (2017). LINDAT/CLARIN, Charles University.
+http://hdl.handle.net/11234/1-1989      Licencia: CC BY-NC-SA 4.0
+Stanza los convirtió a su propio formato.
+
+Corpus de entrenamiento (Universal Dependencies, https://universaldependencies.org)
+----------------------------------------------------------------------------------
+UD_Spanish-AnCora      Licencia: CC BY 4.0
+  https://github.com/UniversalDependencies/UD_Spanish-AnCora
+  Autores: Martínez Alonso, Héctor; Zeman, Daniel
+UD_Spanish-GSD      Licencia: CC BY-SA 4.0
+  https://github.com/UniversalDependencies/UD_Spanish-GSD
+  Autores: Ballesteros, Miguel; Martínez Alonso, Héctor; McDonald, Ryan; Pascual, Elena; Silveira, Natalia; Zeman, Daniel; Nivre, Joakim; Bauer, John
+UD_English-EWT      Licencia: CC BY-SA 4.0
+  https://github.com/UniversalDependencies/UD_English-EWT
+  Autores: Silveira, Natalia; Dozat, Timothy; Manning, Christopher; Schuster, Sebastian; Chi, Ethan; Bauer, John; Connor, Miriam; de Marneffe, Marie-Catherine; Schneider, Nathan; Bowman, Sam; Zhu, Hanzhi; Galbraith, Daniel; Bauer, John
+UD_English-GUM      Licencia: CC BY-NC-SA 4.0
+  https://github.com/UniversalDependencies/UD_English-GUM
+  Autores: Peng, Siyao;Zeldes, Amir
+UD_English-GUMReddit      Licencia: anotaciones CC BY 4.0
+  https://github.com/UniversalDependencies/UD_English-GUMReddit
+  Autores: Peng, Siyao;Zeldes, Amir
+UD_English-PUD      Licencia: CC BY-SA 3.0
+  https://github.com/UniversalDependencies/UD_English-PUD
+  Autores: Uszkoreit, Hans; Macketanz, Vivien; Burchardt, Aljoscha; Harris, Kim; Marheinecke, Katrin; Petrov, Slav; Kayadelen, Tolga; Attia, Mohammed; Elkahky, Ali; Yu, Zhuoran; Pitler, Emily; Lertpradit, Saran; Kirchner, Jesse; Lambertino, Lorenzo; Popel, Martin; Zeman, Daniel; Manning, Christopher; Schuster, Sebastian; Reddy, Siva
+UD_English-Pronouns      Licencia: CC BY-SA 4.0
+  https://github.com/UniversalDependencies/UD_English-Pronouns
+  Autores: Munro, Robert
+UD_Russian-SynTagRus      Licencia: CC BY-NC-SA 4.0
+  https://github.com/UniversalDependencies/UD_Russian-SynTagRus
+  Autores: Droganova, Kira; Lyashevskaya, Olga; Zeman, Daniel
+
+Textos de las licencias Creative Commons:
+  https://creativecommons.org/licenses/by/4.0/legalcode        https://creativecommons.org/licenses/by-sa/4.0/legalcode
+  https://creativecommons.org/licenses/by-sa/3.0/legalcode     https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+Diccionarios de lemas (descripción y condiciones según la documentación de Stanza)
+----------------------------------------------------------------------------------
+https://stanfordnlp.github.io/stanza/combined_models.html
+
+FreeLing
+The Spanish lemma dictionary is built from the Spanish dictionary of FreeLing, which is extracted from the Spanish Resource Grammar and was developed at the Institut Universitari de Lingüística Aplicada of the Universitat Pompeu Fabra. It is distributed under the Lesser General Public License For Linguistic Resources (LGPL-LR), and the dictionary entries in the Spanish lemmatizer, which are a modified version of it, are distributed under the same license.
+The modifications made to the dictionary are:
+Only the adjectives, common nouns, verbs, and interjections are kept, mapped to ADJ, NOUN, VERB, and INTJ. Verbs whose lemma is ser, haber, estar, poder, or deber are also tagged AUX.
+Ordinals have the masculine singular ordinal as their lemma (decimotercera → decimotercero, primer → primero) instead of the number.
+Feminine nouns have the feminine singular as their lemma (investigadoras → investigadora) instead of the masculine.
+bueno and malo are lemmatized as buen and mal, and participial adjectives have the adjective as their lemma (parecida → parecido) instead of the verb.
+Abbreviations, spelling normalizations, and suppletive lemmas, such as km → kilómetro and óptima → bueno, are dropped.
+A (word, UPOS) pair with more than one lemma, such as sienta → sentar / sentir, is dropped.
+The remaining entries are written as one-word CoNLL-U sentences.
+The conversion is stanza/utils/datasets/lemma/convert_es_freeling.py.
+
+SPECIALIST Lexicon
+The English lemma dictionary is built from the inflection table (inflVars.data) of the 2026 release of the SPECIALIST Lexicon, part of the SPECIALIST NLP Tools from the Lister Hill National Center for Biomedical Communications, National Library of Medicine. The SPECIALIST Lexicon is a United States Government product, and its use and redistribution are subject to the following conditions, from the SPECIALIST NLP Tools Terms and Conditions:
+Redistributions of the SPECIALIST NLP Tools in source or binary form must include this list of conditions in the documentation and/or other materials provided with the distribution.
+In any publication or distribution of all or any portion of the SPECIALIST NLP Tools (1) you must attribute the source of the tools as the SPECIALIST NLP Tools with the release number and date; (2) you must state any modifications made to the SPECIALIST NLP Tools along with a complete description of the modifications, which may be in the form of patch files.
+You shall not assert any proprietary rights to any portion of the SPECIALIST NLP Tools, nor represent the SPECIALIST NLP Tools or any part thereof to anyone as other than a United States Government product.
+The name of the U.S. Department of Health and Human Services, National Institutes of Health, National Library of Medicine, Lister Hill National Center for Biomedical Communications may not be used to endorse or promote products derived from the SPECIALIST NLP Tools without specific prior written permission.
+Neither the United States Government, U.S. Department of Health and Human Services, National Institutes of Health, National Library of Medicine, Lister Hill National Center for Biomedical Communications, nor any of its agencies, contractors, subcontractors or employees of the United States Government make any warranties, expressed or implied, with respect to the SPECIALIST NLP Tools, and, furthermore, assume no liability for any party’s use, or the results of such use, of any part of these tools.
+The modifications made to the lexicon are:
+Only the noun, verb, adjective, and adverb rows are kept, mapped to the UPOS tags NOUN, VERB, ADJ, and ADV. The lexicon has no category for proper nouns, so a noun whose lemma has a capital letter, such as Alzheimer, is tagged PROPN.
+The lemma is the uninflected form of each row, which keeps the spelling of the inflected form (colours → colour), rather than the citation form.
+Rows are dropped if the form or lemma contains whitespace, if the form is a negated contraction such as didn't, or if the form or lemma has characters other than letters, digits, -, ', and ..
+A (word, UPOS) pair with more than one lemma, such as axes → axe / axis, is dropped.
+The remaining entries are written as one-word CoNLL-U sentences.
+The complete conversion is stanza/utils/datasets/lemma/convert_en_specialist.py.
+The English dictionary also has 10,000 generated numbers written with commas, such as 1,234,567 → 1234567, which follows the UD English treebanks. These are not from the SPECIALIST Lexicon. They teach the seq2seq model to copy long numbers without changing or repeating digits.
