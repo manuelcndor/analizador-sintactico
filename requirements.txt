@@ -1,0 +1,3 @@
+stanza==1.15.1
+# Los modelos de Stanza usan un formato que las versiones recientes de PyTorch no leen con weights_only=True.
+torch==2.8.*

@@ -1,0 +1,5030 @@
+[
+{
+"oracion": "Мама мыла раму.",
+"tokens": [
+{
+"id": 1,
+"forma": "Мама",
+"lema": "мама",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Nom",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "мыла",
+"lema": "мыть",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"Gender": "Fem",
+"Mood": "Ind",
+"Number": "Sing",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "раму",
+"lema": "рама",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Acc",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "obj"
+},
+{
+"id": 4,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Что ты купил вчера?",
+"tokens": [
+{
+"id": 1,
+"forma": "Что",
+"lema": "что",
+"upos": "PRON",
+"feats": {
+"Animacy": "Inan",
+"Case": "Acc",
+"Gender": "Neut",
+"Number": "Sing",
+"PronType": "Int,Rel"
+},
+"cabeza": 3,
+"rel": "obj"
+},
+{
+"id": 2,
+"forma": "ты",
+"lema": "ты",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Sing",
+"Person": "2",
+"PronType": "Prs"
+},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "купил",
+"lema": "купить",
+"upos": "VERB",
+"feats": {
+"Aspect": "Perf",
+"Gender": "Masc",
+"Mood": "Ind",
+"Number": "Sing",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": "вчера",
+"lema": "вчера",
+"upos": "ADV",
+"feats": {
+"Degree": "Pos"
+},
+"cabeza": 3,
+"rel": "advmod"
+},
+{
+"id": 5,
+"forma": "?",
+"lema": "?",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Он не читал эту книгу.",
+"tokens": [
+{
+"id": 1,
+"forma": "Он",
+"lema": "он",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Gender": "Masc",
+"Number": "Sing",
+"Person": "3",
+"PronType": "Prs"
+},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "не",
+"lema": "не",
+"upos": "PART",
+"feats": {
+"Polarity": "Neg"
+},
+"cabeza": 3,
+"rel": "advmod"
+},
+{
+"id": 3,
+"forma": "читал",
+"lema": "читать",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"Gender": "Masc",
+"Mood": "Ind",
+"Number": "Sing",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": "эту",
+"lema": "этот",
+"upos": "DET",
+"feats": {
+"Case": "Acc",
+"Gender": "Fem",
+"Number": "Sing",
+"PronType": "Dem"
+},
+"cabeza": 5,
+"rel": "det"
+},
+{
+"id": 5,
+"forma": "книгу",
+"lema": "книга",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Acc",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "obj"
+},
+{
+"id": 6,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Мой брат врач.",
+"tokens": [
+{
+"id": 1,
+"forma": "Мой",
+"lema": "мой",
+"upos": "DET",
+"feats": {
+"Case": "Nom",
+"Gender": "Masc",
+"Number": "Sing",
+"Poss": "Yes",
+"PronType": "Prs"
+},
+"cabeza": 2,
+"rel": "det"
+},
+{
+"id": 2,
+"forma": "брат",
+"lema": "брат",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Nom",
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "врач",
+"lema": "врач",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Nom",
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Книгу написал Толстой.",
+"tokens": [
+{
+"id": 1,
+"forma": "Книгу",
+"lema": "книга",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Acc",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "obj"
+},
+{
+"id": 2,
+"forma": "написал",
+"lema": "написать",
+"upos": "VERB",
+"feats": {
+"Aspect": "Perf",
+"Gender": "Masc",
+"Mood": "Ind",
+"Number": "Sing",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "Толстой",
+"lema": "толстой",
+"upos": "PROPN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Nom",
+"Gender": "Masc",
+"NameType": "Sur",
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "nsubj"
+},
+{
+"id": 4,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Я думаю, что он придёт завтра.",
+"tokens": [
+{
+"id": 1,
+"forma": "Я",
+"lema": "я",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Sing",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 2,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "думаю",
+"lema": "думать",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "1",
+"Tense": "Pres",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": ",",
+"lema": ",",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 6,
+"rel": "punct"
+},
+{
+"id": 4,
+"forma": "что",
+"lema": "что",
+"upos": "SCONJ",
+"feats": {},
+"cabeza": 6,
+"rel": "mark"
+},
+{
+"id": 5,
+"forma": "он",
+"lema": "он",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Gender": "Masc",
+"Number": "Sing",
+"Person": "3",
+"PronType": "Prs"
+},
+"cabeza": 6,
+"rel": "nsubj"
+},
+{
+"id": 6,
+"forma": "придёт",
+"lema": "прийти",
+"upos": "VERB",
+"feats": {
+"Aspect": "Perf",
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Fut",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 2,
+"rel": "ccomp"
+},
+{
+"id": 7,
+"forma": "завтра",
+"lema": "завтра",
+"upos": "ADV",
+"feats": {
+"Degree": "Pos"
+},
+"cabeza": 6,
+"rel": "advmod"
+},
+{
+"id": 8,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Девочка, которую я видел, живёт в Москве.",
+"tokens": [
+{
+"id": 1,
+"forma": "Девочка",
+"lema": "девочка",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Nom",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 7,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": ",",
+"lema": ",",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 5,
+"rel": "punct"
+},
+{
+"id": 3,
+"forma": "которую",
+"lema": "который",
+"upos": "DET",
+"feats": {
+"Case": "Acc",
+"Gender": "Fem",
+"Number": "Sing",
+"PronType": "Rel"
+},
+"cabeza": 5,
+"rel": "obj"
+},
+{
+"id": 4,
+"forma": "я",
+"lema": "я",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Sing",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 5,
+"rel": "nsubj"
+},
+{
+"id": 5,
+"forma": "видел",
+"lema": "видеть",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"Gender": "Masc",
+"Mood": "Ind",
+"Number": "Sing",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 1,
+"rel": "acl:relcl"
+},
+{
+"id": 6,
+"forma": ",",
+"lema": ",",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 1,
+"rel": "punct"
+},
+{
+"id": 7,
+"forma": "живёт",
+"lema": "жить",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 8,
+"forma": "в",
+"lema": "в",
+"upos": "ADP",
+"feats": {},
+"cabeza": 9,
+"rel": "case"
+},
+{
+"id": 9,
+"forma": "Москве",
+"lema": "москва",
+"upos": "PROPN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Loc",
+"Gender": "Fem",
+"NameType": "Geo",
+"Number": "Sing"
+},
+"cabeza": 7,
+"rel": "obl"
+},
+{
+"id": 10,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 7,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Читал ли ты эту книгу?",
+"tokens": [
+{
+"id": 1,
+"forma": "Читал",
+"lema": "читать",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"Gender": "Masc",
+"Mood": "Ind",
+"Number": "Sing",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 2,
+"forma": "ли",
+"lema": "ли",
+"upos": "PART",
+"feats": {},
+"cabeza": 1,
+"rel": "advmod"
+},
+{
+"id": 3,
+"forma": "ты",
+"lema": "ты",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Sing",
+"Person": "2",
+"PronType": "Prs"
+},
+"cabeza": 1,
+"rel": "nsubj"
+},
+{
+"id": 4,
+"forma": "эту",
+"lema": "этот",
+"upos": "DET",
+"feats": {
+"Case": "Acc",
+"Gender": "Fem",
+"Number": "Sing",
+"PronType": "Dem"
+},
+"cabeza": 5,
+"rel": "det"
+},
+{
+"id": 5,
+"forma": "книгу",
+"lema": "книга",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Acc",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 1,
+"rel": "obj"
+},
+{
+"id": 6,
+"forma": "?",
+"lema": "?",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 1,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Мне нравится музыка.",
+"tokens": [
+{
+"id": 1,
+"forma": "Мне",
+"lema": "я",
+"upos": "PRON",
+"feats": {
+"Case": "Dat",
+"Number": "Sing",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 2,
+"rel": "iobj"
+},
+{
+"id": 2,
+"forma": "нравится",
+"lema": "нравиться",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin",
+"Voice": "Mid"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "музыка",
+"lema": "музыка",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Nom",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "nsubj"
+},
+{
+"id": 4,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Он хочет купить новую машину.",
+"tokens": [
+{
+"id": 1,
+"forma": "Он",
+"lema": "он",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Gender": "Masc",
+"Number": "Sing",
+"Person": "3",
+"PronType": "Prs"
+},
+"cabeza": 2,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "хочет",
+"lema": "хотеть",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "купить",
+"lema": "купить",
+"upos": "VERB",
+"feats": {
+"Aspect": "Perf",
+"VerbForm": "Inf",
+"Voice": "Act"
+},
+"cabeza": 2,
+"rel": "xcomp"
+},
+{
+"id": 4,
+"forma": "новую",
+"lema": "новый",
+"upos": "ADJ",
+"feats": {
+"Case": "Acc",
+"Degree": "Pos",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 5,
+"rel": "amod"
+},
+{
+"id": 5,
+"forma": "машину",
+"lema": "машина",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Acc",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "obj"
+},
+{
+"id": 6,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Студент быстро прочитал интересную книгу.",
+"tokens": [
+{
+"id": 1,
+"forma": "Студент",
+"lema": "студент",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Nom",
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "быстро",
+"lema": "быстро",
+"upos": "ADV",
+"feats": {
+"Degree": "Pos"
+},
+"cabeza": 3,
+"rel": "advmod"
+},
+{
+"id": 3,
+"forma": "прочитал",
+"lema": "прочитать",
+"upos": "VERB",
+"feats": {
+"Aspect": "Perf",
+"Gender": "Masc",
+"Mood": "Ind",
+"Number": "Sing",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": "интересную",
+"lema": "интересный",
+"upos": "ADJ",
+"feats": {
+"Case": "Acc",
+"Degree": "Pos",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 5,
+"rel": "amod"
+},
+{
+"id": 5,
+"forma": "книгу",
+"lema": "книга",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Acc",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "obj"
+},
+{
+"id": 6,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Пришла весна.",
+"tokens": [
+{
+"id": 1,
+"forma": "Пришла",
+"lema": "прийти",
+"upos": "VERB",
+"feats": {
+"Aspect": "Perf",
+"Gender": "Fem",
+"Mood": "Ind",
+"Number": "Sing",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 2,
+"forma": "весна",
+"lema": "весна",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Nom",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 1,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 1,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Я книгу читаю.",
+"tokens": [
+{
+"id": 1,
+"forma": "Я",
+"lema": "я",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Sing",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "книгу",
+"lema": "книга",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Acc",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "obj"
+},
+{
+"id": 3,
+"forma": "читаю",
+"lema": "читать",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "1",
+"Tense": "Pres",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Где живёт твоя сестра?",
+"tokens": [
+{
+"id": 1,
+"forma": "Где",
+"lema": "где",
+"upos": "ADV",
+"feats": {
+"Degree": "Pos",
+"PronType": "Int"
+},
+"cabeza": 2,
+"rel": "advmod"
+},
+{
+"id": 2,
+"forma": "живёт",
+"lema": "жить",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "твоя",
+"lema": "твой",
+"upos": "DET",
+"feats": {
+"Case": "Nom",
+"Gender": "Fem",
+"Number": "Sing",
+"Poss": "Yes",
+"PronType": "Prs"
+},
+"cabeza": 4,
+"rel": "det"
+},
+{
+"id": 4,
+"forma": "сестра",
+"lema": "сестра",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Nom",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "nsubj"
+},
+{
+"id": 5,
+"forma": "?",
+"lema": "?",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Она будет работать в школе.",
+"tokens": [
+{
+"id": 1,
+"forma": "Она",
+"lema": "она",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Gender": "Fem",
+"Number": "Sing",
+"Person": "3",
+"PronType": "Prs"
+},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "будет",
+"lema": "быть",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 3,
+"rel": "aux"
+},
+{
+"id": 3,
+"forma": "работать",
+"lema": "работать",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"VerbForm": "Inf",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": "в",
+"lema": "в",
+"upos": "ADP",
+"feats": {},
+"cabeza": 5,
+"rel": "case"
+},
+{
+"id": 5,
+"forma": "школе",
+"lema": "школа",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Loc",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "obl"
+},
+{
+"id": 6,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Иван дал Марии книгу брата.",
+"tokens": [
+{
+"id": 1,
+"forma": "Иван",
+"lema": "иван",
+"upos": "PROPN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Nom",
+"Gender": "Masc",
+"NameType": "Giv",
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "дал",
+"lema": "дать",
+"upos": "VERB",
+"feats": {
+"Aspect": "Perf",
+"Gender": "Masc",
+"Mood": "Ind",
+"Number": "Sing",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "Марии",
+"lema": "мария",
+"upos": "PROPN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Dat",
+"Gender": "Fem",
+"NameType": "Giv",
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "iobj"
+},
+{
+"id": 4,
+"forma": "книгу",
+"lema": "книга",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Acc",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "obj"
+},
+{
+"id": 5,
+"forma": "брата",
+"lema": "брат",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Gen",
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "nmod"
+},
+{
+"id": 6,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Дом был построен рабочими.",
+"tokens": [
+{
+"id": 1,
+"forma": "Дом",
+"lema": "дом",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Nom",
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "nsubj:pass"
+},
+{
+"id": 2,
+"forma": "был",
+"lema": "быть",
+"upos": "AUX",
+"feats": {
+"Gender": "Masc",
+"Mood": "Ind",
+"Number": "Sing",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 3,
+"rel": "aux:pass"
+},
+{
+"id": 3,
+"forma": "построен",
+"lema": "построить",
+"upos": "VERB",
+"feats": {
+"Aspect": "Perf",
+"Gender": "Masc",
+"Number": "Sing",
+"Tense": "Past",
+"Variant": "Short",
+"VerbForm": "Part",
+"Voice": "Pass"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": "рабочими",
+"lema": "рабочий",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Ins",
+"Gender": "Masc",
+"Number": "Plur"
+},
+"cabeza": 3,
+"rel": "obl:agent"
+},
+{
+"id": 5,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Кошка и собака спят на диване.",
+"tokens": [
+{
+"id": 1,
+"forma": "Кошка",
+"lema": "кошка",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Nom",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "и",
+"lema": "и",
+"upos": "CCONJ",
+"feats": {},
+"cabeza": 3,
+"rel": "cc"
+},
+{
+"id": 3,
+"forma": "собака",
+"lema": "собака",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Nom",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 1,
+"rel": "conj"
+},
+{
+"id": 4,
+"forma": "спят",
+"lema": "спать",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"Mood": "Ind",
+"Number": "Plur",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 5,
+"forma": "на",
+"lema": "на",
+"upos": "ADP",
+"feats": {},
+"cabeza": 6,
+"rel": "case"
+},
+{
+"id": 6,
+"forma": "диване",
+"lema": "диван",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Loc",
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "obl"
+},
+{
+"id": 7,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 4,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Москва очень красивая.",
+"tokens": [
+{
+"id": 1,
+"forma": "Москва",
+"lema": "москва",
+"upos": "PROPN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Nom",
+"Gender": "Fem",
+"NameType": "Geo",
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "очень",
+"lema": "очень",
+"upos": "ADV",
+"feats": {
+"Degree": "Pos"
+},
+"cabeza": 3,
+"rel": "advmod"
+},
+{
+"id": 3,
+"forma": "красивая",
+"lema": "красивый",
+"upos": "ADJ",
+"feats": {
+"Case": "Nom",
+"Degree": "Pos",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Я не знаю, кто это сделал.",
+"tokens": [
+{
+"id": 1,
+"forma": "Я",
+"lema": "я",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Sing",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "не",
+"lema": "не",
+"upos": "PART",
+"feats": {
+"Polarity": "Neg"
+},
+"cabeza": 3,
+"rel": "advmod"
+},
+{
+"id": 3,
+"forma": "знаю",
+"lema": "знать",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "1",
+"Tense": "Pres",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": ",",
+"lema": ",",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 7,
+"rel": "punct"
+},
+{
+"id": 5,
+"forma": "кто",
+"lema": "кто",
+"upos": "PRON",
+"feats": {
+"Animacy": "Anim",
+"Case": "Nom",
+"Gender": "Masc",
+"Number": "Sing",
+"PronType": "Int,Rel"
+},
+"cabeza": 7,
+"rel": "nsubj"
+},
+{
+"id": 6,
+"forma": "это",
+"lema": "это",
+"upos": "PRON",
+"feats": {
+"Animacy": "Inan",
+"Case": "Acc",
+"Gender": "Neut",
+"Number": "Sing",
+"PronType": "Dem"
+},
+"cabeza": 7,
+"rel": "obj"
+},
+{
+"id": 7,
+"forma": "сделал",
+"lema": "сделать",
+"upos": "VERB",
+"feats": {
+"Aspect": "Perf",
+"Gender": "Masc",
+"Mood": "Ind",
+"Number": "Sing",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 3,
+"rel": "ccomp"
+},
+{
+"id": 8,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Я бы купил этот дом.",
+"tokens": [
+{
+"id": 1,
+"forma": "Я",
+"lema": "я",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Sing",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "бы",
+"lema": "бы",
+"upos": "AUX",
+"feats": {
+"Mood": "Cnd"
+},
+"cabeza": 3,
+"rel": "aux"
+},
+{
+"id": 3,
+"forma": "купил",
+"lema": "купить",
+"upos": "VERB",
+"feats": {
+"Aspect": "Perf",
+"Gender": "Masc",
+"Mood": "Ind",
+"Number": "Sing",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": "этот",
+"lema": "этот",
+"upos": "DET",
+"feats": {
+"Case": "Acc",
+"Gender": "Masc",
+"Number": "Sing",
+"PronType": "Dem"
+},
+"cabeza": 5,
+"rel": "det"
+},
+{
+"id": 5,
+"forma": "дом",
+"lema": "дом",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Acc",
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "obj"
+},
+{
+"id": 6,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Когда он пришёл, мы ужинали.",
+"tokens": [
+{
+"id": 1,
+"forma": "Когда",
+"lema": "когда",
+"upos": "SCONJ",
+"feats": {},
+"cabeza": 3,
+"rel": "mark"
+},
+{
+"id": 2,
+"forma": "он",
+"lema": "он",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Gender": "Masc",
+"Number": "Sing",
+"Person": "3",
+"PronType": "Prs"
+},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "пришёл",
+"lema": "прийти",
+"upos": "VERB",
+"feats": {
+"Aspect": "Perf",
+"Gender": "Masc",
+"Mood": "Ind",
+"Number": "Sing",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 6,
+"rel": "advcl"
+},
+{
+"id": 4,
+"forma": ",",
+"lema": ",",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+},
+{
+"id": 5,
+"forma": "мы",
+"lema": "мы",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Plur",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 6,
+"rel": "nsubj"
+},
+{
+"id": 6,
+"forma": "ужинали",
+"lema": "ужинать",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"Mood": "Ind",
+"Number": "Plur",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 7,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 6,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Мне холодно.",
+"tokens": [
+{
+"id": 1,
+"forma": "Мне",
+"lema": "я",
+"upos": "PRON",
+"feats": {
+"Case": "Dat",
+"Number": "Sing",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 2,
+"rel": "iobj"
+},
+{
+"id": 2,
+"forma": "холодно",
+"lema": "холодный",
+"upos": "ADJ",
+"feats": {
+"Degree": "Pos",
+"Gender": "Neut",
+"Number": "Sing",
+"Variant": "Short"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Он сказал, что не хочет спать.",
+"tokens": [
+{
+"id": 1,
+"forma": "Он",
+"lema": "он",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Gender": "Masc",
+"Number": "Sing",
+"Person": "3",
+"PronType": "Prs"
+},
+"cabeza": 2,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "сказал",
+"lema": "сказать",
+"upos": "VERB",
+"feats": {
+"Aspect": "Perf",
+"Gender": "Masc",
+"Mood": "Ind",
+"Number": "Sing",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": ",",
+"lema": ",",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 6,
+"rel": "punct"
+},
+{
+"id": 4,
+"forma": "что",
+"lema": "что",
+"upos": "SCONJ",
+"feats": {},
+"cabeza": 6,
+"rel": "mark"
+},
+{
+"id": 5,
+"forma": "не",
+"lema": "не",
+"upos": "PART",
+"feats": {
+"Polarity": "Neg"
+},
+"cabeza": 6,
+"rel": "advmod"
+},
+{
+"id": 6,
+"forma": "хочет",
+"lema": "хотеть",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 2,
+"rel": "ccomp"
+},
+{
+"id": 7,
+"forma": "спать",
+"lema": "спать",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"VerbForm": "Inf",
+"Voice": "Act"
+},
+"cabeza": 6,
+"rel": "xcomp"
+},
+{
+"id": 8,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Пять студентов сдали экзамен.",
+"tokens": [
+{
+"id": 1,
+"forma": "Пять",
+"lema": "пять",
+"upos": "NUM",
+"feats": {
+"Case": "Nom",
+"NumForm": "Word",
+"NumType": "Card"
+},
+"cabeza": 2,
+"rel": "nummod:gov"
+},
+{
+"id": 2,
+"forma": "студентов",
+"lema": "студент",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Gen",
+"Gender": "Masc",
+"Number": "Plur"
+},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "сдали",
+"lema": "сдать",
+"upos": "VERB",
+"feats": {
+"Aspect": "Perf",
+"Mood": "Ind",
+"Number": "Plur",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": "экзамен",
+"lema": "экзамен",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Acc",
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "obj"
+},
+{
+"id": 5,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Куда вы идёте?",
+"tokens": [
+{
+"id": 1,
+"forma": "Куда",
+"lema": "куда",
+"upos": "ADV",
+"feats": {
+"Degree": "Pos",
+"PronType": "Int"
+},
+"cabeza": 3,
+"rel": "advmod"
+},
+{
+"id": 2,
+"forma": "вы",
+"lema": "вы",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Plur",
+"Person": "2",
+"PronType": "Prs"
+},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "идёте",
+"lema": "идти",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"Mood": "Ind",
+"Number": "Plur",
+"Person": "2",
+"Tense": "Pres",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": "?",
+"lema": "?",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Правительство вчера объявило новые меры.",
+"tokens": [
+{
+"id": 1,
+"forma": "Правительство",
+"lema": "правительство",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Nom",
+"Gender": "Neut",
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "вчера",
+"lema": "вчера",
+"upos": "ADV",
+"feats": {
+"Degree": "Pos"
+},
+"cabeza": 3,
+"rel": "advmod"
+},
+{
+"id": 3,
+"forma": "объявило",
+"lema": "объявить",
+"upos": "VERB",
+"feats": {
+"Aspect": "Perf",
+"Gender": "Neut",
+"Mood": "Ind",
+"Number": "Sing",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": "новые",
+"lema": "новый",
+"upos": "ADJ",
+"feats": {
+"Animacy": "Inan",
+"Case": "Acc",
+"Degree": "Pos",
+"Number": "Plur"
+},
+"cabeza": 5,
+"rel": "amod"
+},
+{
+"id": 5,
+"forma": "меры",
+"lema": "мера",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Acc",
+"Gender": "Fem",
+"Number": "Plur"
+},
+"cabeza": 3,
+"rel": "obj"
+},
+{
+"id": 6,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Моя бабушка готовит лучше, чем мама.",
+"tokens": [
+{
+"id": 1,
+"forma": "Моя",
+"lema": "мой",
+"upos": "DET",
+"feats": {
+"Case": "Nom",
+"Gender": "Fem",
+"Number": "Sing",
+"Poss": "Yes",
+"PronType": "Prs"
+},
+"cabeza": 2,
+"rel": "det"
+},
+{
+"id": 2,
+"forma": "бабушка",
+"lema": "бабушка",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Nom",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "готовит",
+"lema": "готовить",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": "лучше",
+"lema": "хорошо",
+"upos": "ADV",
+"feats": {
+"Degree": "Cmp"
+},
+"cabeza": 3,
+"rel": "advmod"
+},
+{
+"id": 5,
+"forma": ",",
+"lema": ",",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 7,
+"rel": "punct"
+},
+{
+"id": 6,
+"forma": "чем",
+"lema": "чем",
+"upos": "SCONJ",
+"feats": {},
+"cabeza": 7,
+"rel": "mark"
+},
+{
+"id": 7,
+"forma": "мама",
+"lema": "мама",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Nom",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "obl"
+},
+{
+"id": 8,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Хотя шёл дождь, дети продолжали играть в парке.",
+"tokens": [
+{
+"id": 1,
+"forma": "Хотя",
+"lema": "хотя",
+"upos": "SCONJ",
+"feats": {},
+"cabeza": 2,
+"rel": "mark"
+},
+{
+"id": 2,
+"forma": "шёл",
+"lema": "ийти",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"Gender": "Masc",
+"Mood": "Ind",
+"Number": "Sing",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 6,
+"rel": "advcl"
+},
+{
+"id": 3,
+"forma": "дождь",
+"lema": "дождь",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Nom",
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "nsubj"
+},
+{
+"id": 4,
+"forma": ",",
+"lema": ",",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 2,
+"rel": "punct"
+},
+{
+"id": 5,
+"forma": "дети",
+"lema": "ребенок",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Nom",
+"Gender": "Masc",
+"Number": "Plur"
+},
+"cabeza": 6,
+"rel": "nsubj"
+},
+{
+"id": 6,
+"forma": "продолжали",
+"lema": "продолжать",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"Mood": "Ind",
+"Number": "Plur",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 7,
+"forma": "играть",
+"lema": "играть",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"VerbForm": "Inf",
+"Voice": "Act"
+},
+"cabeza": 6,
+"rel": "xcomp"
+},
+{
+"id": 8,
+"forma": "в",
+"lema": "в",
+"upos": "ADP",
+"feats": {},
+"cabeza": 9,
+"rel": "case"
+},
+{
+"id": 9,
+"forma": "парке",
+"lema": "парк",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Loc",
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 7,
+"rel": "obl"
+},
+{
+"id": 10,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 6,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Кому ты подарил цветы?",
+"tokens": [
+{
+"id": 1,
+"forma": "Кому",
+"lema": "кто",
+"upos": "PRON",
+"feats": {
+"Animacy": "Anim",
+"Case": "Dat",
+"Gender": "Masc",
+"Number": "Sing",
+"PronType": "Int,Rel"
+},
+"cabeza": 3,
+"rel": "iobj"
+},
+{
+"id": 2,
+"forma": "ты",
+"lema": "ты",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Sing",
+"Person": "2",
+"PronType": "Prs"
+},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "подарил",
+"lema": "подарить",
+"upos": "VERB",
+"feats": {
+"Aspect": "Perf",
+"Gender": "Masc",
+"Mood": "Ind",
+"Number": "Sing",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": "цветы",
+"lema": "цветы",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Acc",
+"Gender": "Masc",
+"Number": "Plur"
+},
+"cabeza": 3,
+"rel": "obj"
+},
+{
+"id": 5,
+"forma": "?",
+"lema": "?",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Я никогда не видел такого скучного фильма.",
+"tokens": [
+{
+"id": 1,
+"forma": "Я",
+"lema": "я",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Sing",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 4,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "никогда",
+"lema": "никогда",
+"upos": "ADV",
+"feats": {
+"Degree": "Pos",
+"PronType": "Neg"
+},
+"cabeza": 4,
+"rel": "advmod"
+},
+{
+"id": 3,
+"forma": "не",
+"lema": "не",
+"upos": "PART",
+"feats": {
+"Polarity": "Neg"
+},
+"cabeza": 4,
+"rel": "advmod"
+},
+{
+"id": 4,
+"forma": "видел",
+"lema": "видеть",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"Gender": "Masc",
+"Mood": "Ind",
+"Number": "Sing",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 5,
+"forma": "такого",
+"lema": "такой",
+"upos": "DET",
+"feats": {
+"Case": "Gen",
+"Gender": "Masc",
+"Number": "Sing",
+"PronType": "Dem"
+},
+"cabeza": 7,
+"rel": "det"
+},
+{
+"id": 6,
+"forma": "скучного",
+"lema": "скучный",
+"upos": "ADJ",
+"feats": {
+"Case": "Gen",
+"Degree": "Pos",
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 7,
+"rel": "amod"
+},
+{
+"id": 7,
+"forma": "фильма",
+"lema": "фильм",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Gen",
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "obj"
+},
+{
+"id": 8,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 4,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "У меня болит голова.",
+"tokens": [
+{
+"id": 1,
+"forma": "У",
+"lema": "у",
+"upos": "ADP",
+"feats": {},
+"cabeza": 2,
+"rel": "case"
+},
+{
+"id": 2,
+"forma": "меня",
+"lema": "я",
+"upos": "PRON",
+"feats": {
+"Case": "Gen",
+"Number": "Sing",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 3,
+"rel": "obl"
+},
+{
+"id": 3,
+"forma": "болит",
+"lema": "болеть",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": "голова",
+"lema": "голова",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Nom",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 5,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Книги, которые ты мне дал, лежат на столе.",
+"tokens": [
+{
+"id": 1,
+"forma": "Книги",
+"lema": "книга",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Nom",
+"Gender": "Fem",
+"Number": "Plur"
+},
+"cabeza": 8,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": ",",
+"lema": ",",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 6,
+"rel": "punct"
+},
+{
+"id": 3,
+"forma": "которые",
+"lema": "который",
+"upos": "DET",
+"feats": {
+"Animacy": "Inan",
+"Case": "Acc",
+"Number": "Plur",
+"PronType": "Rel"
+},
+"cabeza": 6,
+"rel": "obj"
+},
+{
+"id": 4,
+"forma": "ты",
+"lema": "ты",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Sing",
+"Person": "2",
+"PronType": "Prs"
+},
+"cabeza": 6,
+"rel": "nsubj"
+},
+{
+"id": 5,
+"forma": "мне",
+"lema": "я",
+"upos": "PRON",
+"feats": {
+"Case": "Dat",
+"Number": "Sing",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 6,
+"rel": "iobj"
+},
+{
+"id": 6,
+"forma": "дал",
+"lema": "дать",
+"upos": "VERB",
+"feats": {
+"Aspect": "Perf",
+"Gender": "Masc",
+"Mood": "Ind",
+"Number": "Sing",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 1,
+"rel": "acl:relcl"
+},
+{
+"id": 7,
+"forma": ",",
+"lema": ",",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 1,
+"rel": "punct"
+},
+{
+"id": 8,
+"forma": "лежат",
+"lema": "лежать",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"Mood": "Ind",
+"Number": "Plur",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 9,
+"forma": "на",
+"lema": "на",
+"upos": "ADP",
+"feats": {},
+"cabeza": 10,
+"rel": "case"
+},
+{
+"id": 10,
+"forma": "столе",
+"lema": "стол",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Loc",
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 8,
+"rel": "obl"
+},
+{
+"id": 11,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 8,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Пётр и Анна поженились в мае.",
+"tokens": [
+{
+"id": 1,
+"forma": "Пётр",
+"lema": "пётр",
+"upos": "PROPN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Nom",
+"Gender": "Masc",
+"NameType": "Giv",
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "и",
+"lema": "и",
+"upos": "CCONJ",
+"feats": {},
+"cabeza": 3,
+"rel": "cc"
+},
+{
+"id": 3,
+"forma": "Анна",
+"lema": "анна",
+"upos": "PROPN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Nom",
+"Gender": "Fem",
+"NameType": "Giv",
+"Number": "Sing"
+},
+"cabeza": 1,
+"rel": "conj"
+},
+{
+"id": 4,
+"forma": "поженились",
+"lema": "пожениться",
+"upos": "VERB",
+"feats": {
+"Aspect": "Perf",
+"Mood": "Ind",
+"Number": "Plur",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Mid"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 5,
+"forma": "в",
+"lema": "в",
+"upos": "ADP",
+"feats": {},
+"cabeza": 6,
+"rel": "case"
+},
+{
+"id": 6,
+"forma": "мае",
+"lema": "май",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Loc",
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "obl:tmod"
+},
+{
+"id": 7,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 4,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Почему твой брат не пришёл на праздник?",
+"tokens": [
+{
+"id": 1,
+"forma": "Почему",
+"lema": "почему",
+"upos": "ADV",
+"feats": {
+"Degree": "Pos",
+"PronType": "Int"
+},
+"cabeza": 5,
+"rel": "advmod"
+},
+{
+"id": 2,
+"forma": "твой",
+"lema": "твой",
+"upos": "DET",
+"feats": {
+"Case": "Nom",
+"Gender": "Masc",
+"Number": "Sing",
+"Poss": "Yes",
+"PronType": "Prs"
+},
+"cabeza": 3,
+"rel": "det"
+},
+{
+"id": 3,
+"forma": "брат",
+"lema": "брат",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Nom",
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 5,
+"rel": "nsubj"
+},
+{
+"id": 4,
+"forma": "не",
+"lema": "не",
+"upos": "PART",
+"feats": {
+"Polarity": "Neg"
+},
+"cabeza": 5,
+"rel": "advmod"
+},
+{
+"id": 5,
+"forma": "пришёл",
+"lema": "прийти",
+"upos": "VERB",
+"feats": {
+"Aspect": "Perf",
+"Gender": "Masc",
+"Mood": "Ind",
+"Number": "Sing",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 6,
+"forma": "на",
+"lema": "на",
+"upos": "ADP",
+"feats": {},
+"cabeza": 7,
+"rel": "case"
+},
+{
+"id": 7,
+"forma": "праздник",
+"lema": "праздник",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Acc",
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 5,
+"rel": "obl"
+},
+{
+"id": 8,
+"forma": "?",
+"lema": "?",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 5,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Учитель хочет, чтобы ученики больше читали.",
+"tokens": [
+{
+"id": 1,
+"forma": "Учитель",
+"lema": "учитель",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Nom",
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "хочет",
+"lema": "хотеть",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": ",",
+"lema": ",",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 7,
+"rel": "punct"
+},
+{
+"id": 4,
+"forma": "чтобы",
+"lema": "чтобы",
+"upos": "SCONJ",
+"feats": {
+"Mood": "Cnd"
+},
+"cabeza": 7,
+"rel": "mark"
+},
+{
+"id": 5,
+"forma": "ученики",
+"lema": "ученик",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Nom",
+"Gender": "Masc",
+"Number": "Plur"
+},
+"cabeza": 7,
+"rel": "nsubj"
+},
+{
+"id": 6,
+"forma": "больше",
+"lema": "больше",
+"upos": "ADV",
+"feats": {
+"Degree": "Cmp",
+"PronType": "Tot"
+},
+"cabeza": 7,
+"rel": "advmod"
+},
+{
+"id": 7,
+"forma": "читали",
+"lema": "читать",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"Mood": "Ind",
+"Number": "Plur",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 2,
+"rel": "ccomp"
+},
+{
+"id": 8,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Выходя из дома, Марта забыла ключи.",
+"tokens": [
+{
+"id": 1,
+"forma": "Выходя",
+"lema": "выходить",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"Tense": "Pres",
+"VerbForm": "Conv",
+"Voice": "Act"
+},
+"cabeza": 6,
+"rel": "advcl"
+},
+{
+"id": 2,
+"forma": "из",
+"lema": "из",
+"upos": "ADP",
+"feats": {},
+"cabeza": 3,
+"rel": "case"
+},
+{
+"id": 3,
+"forma": "дома",
+"lema": "дом",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Gen",
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 1,
+"rel": "obl"
+},
+{
+"id": 4,
+"forma": ",",
+"lema": ",",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 1,
+"rel": "punct"
+},
+{
+"id": 5,
+"forma": "Марта",
+"lema": "март",
+"upos": "PROPN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Nom",
+"Gender": "Fem",
+"NameType": "Giv",
+"Number": "Sing"
+},
+"cabeza": 6,
+"rel": "nsubj"
+},
+{
+"id": 6,
+"forma": "забыла",
+"lema": "забыть",
+"upos": "VERB",
+"feats": {
+"Aspect": "Perf",
+"Gender": "Fem",
+"Mood": "Ind",
+"Number": "Sing",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 7,
+"forma": "ключи",
+"lema": "ключ",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Acc",
+"Gender": "Masc",
+"Number": "Plur"
+},
+"cabeza": 6,
+"rel": "obj"
+},
+{
+"id": 8,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 6,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Я ищу дешёвую квартиру недалеко от центра.",
+"tokens": [
+{
+"id": 1,
+"forma": "Я",
+"lema": "я",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Sing",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 2,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "ищу",
+"lema": "искать",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "1",
+"Tense": "Pres",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "дешёвую",
+"lema": "дешевый",
+"upos": "ADJ",
+"feats": {
+"Case": "Acc",
+"Degree": "Pos",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "amod"
+},
+{
+"id": 4,
+"forma": "квартиру",
+"lema": "квартира",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Acc",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "obj"
+},
+{
+"id": 5,
+"forma": "недалеко",
+"lema": "недалеко",
+"upos": "ADV",
+"feats": {
+"Degree": "Pos"
+},
+"cabeza": 2,
+"rel": "advmod"
+},
+{
+"id": 6,
+"forma": "от",
+"lema": "от",
+"upos": "ADP",
+"feats": {},
+"cabeza": 7,
+"rel": "case"
+},
+{
+"id": 7,
+"forma": "центра",
+"lema": "центр",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Gen",
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 5,
+"rel": "obl"
+},
+{
+"id": 8,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Письмо, написанное поэтом, нашли в ящике.",
+"tokens": [
+{
+"id": 1,
+"forma": "Письмо",
+"lema": "письмо",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Acc",
+"Gender": "Neut",
+"Number": "Sing"
+},
+"cabeza": 6,
+"rel": "obj"
+},
+{
+"id": 2,
+"forma": ",",
+"lema": ",",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+},
+{
+"id": 3,
+"forma": "написанное",
+"lema": "написать",
+"upos": "VERB",
+"feats": {
+"Aspect": "Perf",
+"Case": "Acc",
+"Gender": "Neut",
+"Number": "Sing",
+"Tense": "Past",
+"VerbForm": "Part",
+"Voice": "Pass"
+},
+"cabeza": 1,
+"rel": "acl"
+},
+{
+"id": 4,
+"forma": "поэтом",
+"lema": "поэт",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Ins",
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "obl:agent"
+},
+{
+"id": 5,
+"forma": ",",
+"lema": ",",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+},
+{
+"id": 6,
+"forma": "нашли",
+"lema": "найти",
+"upos": "VERB",
+"feats": {
+"Aspect": "Perf",
+"Mood": "Ind",
+"Number": "Plur",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 7,
+"forma": "в",
+"lema": "в",
+"upos": "ADP",
+"feats": {},
+"cabeza": 8,
+"rel": "case"
+},
+{
+"id": 8,
+"forma": "ящике",
+"lema": "ящик",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Loc",
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 6,
+"rel": "obl"
+},
+{
+"id": 9,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 6,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Я сказал об этом твоему брату.",
+"tokens": [
+{
+"id": 1,
+"forma": "Я",
+"lema": "я",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Sing",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 2,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "сказал",
+"lema": "сказать",
+"upos": "VERB",
+"feats": {
+"Aspect": "Perf",
+"Gender": "Masc",
+"Mood": "Ind",
+"Number": "Sing",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "об",
+"lema": "об",
+"upos": "ADP",
+"feats": {},
+"cabeza": 4,
+"rel": "case"
+},
+{
+"id": 4,
+"forma": "этом",
+"lema": "это",
+"upos": "PRON",
+"feats": {
+"Animacy": "Inan",
+"Case": "Loc",
+"Gender": "Neut",
+"Number": "Sing",
+"PronType": "Dem"
+},
+"cabeza": 2,
+"rel": "obl"
+},
+{
+"id": 5,
+"forma": "твоему",
+"lema": "твой",
+"upos": "DET",
+"feats": {
+"Case": "Dat",
+"Gender": "Masc",
+"Number": "Sing",
+"Poss": "Yes",
+"PronType": "Prs"
+},
+"cabeza": 6,
+"rel": "det"
+},
+{
+"id": 6,
+"forma": "брату",
+"lema": "брат",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Dat",
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "iobj"
+},
+{
+"id": 7,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Я не думаю, что в офисе кто-то есть.",
+"tokens": [
+{
+"id": 1,
+"forma": "Я",
+"lema": "я",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Sing",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "не",
+"lema": "не",
+"upos": "PART",
+"feats": {
+"Polarity": "Neg"
+},
+"cabeza": 3,
+"rel": "advmod"
+},
+{
+"id": 3,
+"forma": "думаю",
+"lema": "думать",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "1",
+"Tense": "Pres",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": ",",
+"lema": ",",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 9,
+"rel": "punct"
+},
+{
+"id": 5,
+"forma": "что",
+"lema": "что",
+"upos": "SCONJ",
+"feats": {},
+"cabeza": 9,
+"rel": "mark"
+},
+{
+"id": 6,
+"forma": "в",
+"lema": "в",
+"upos": "ADP",
+"feats": {},
+"cabeza": 7,
+"rel": "case"
+},
+{
+"id": 7,
+"forma": "офисе",
+"lema": "офис",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Loc",
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 9,
+"rel": "obl"
+},
+{
+"id": 8,
+"forma": "кто-то",
+"lema": "кто-то",
+"upos": "PRON",
+"feats": {
+"Animacy": "Anim",
+"Case": "Nom",
+"Gender": "Masc",
+"Number": "Sing",
+"PronType": "Ind"
+},
+"cabeza": 9,
+"rel": "nsubj"
+},
+{
+"id": 9,
+"forma": "есть",
+"lema": "быть",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 3,
+"rel": "ccomp"
+},
+{
+"id": 10,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Есть фрукты полезно для здоровья.",
+"tokens": [
+{
+"id": 1,
+"forma": "Есть",
+"lema": "быть",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Plur",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 3,
+"rel": "cop"
+},
+{
+"id": 2,
+"forma": "фрукты",
+"lema": "фрукт",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Nom",
+"Gender": "Masc",
+"Number": "Plur"
+},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "полезно",
+"lema": "полезный",
+"upos": "ADJ",
+"feats": {
+"Degree": "Pos",
+"Gender": "Neut",
+"Number": "Sing",
+"Variant": "Short"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": "для",
+"lema": "для",
+"upos": "ADP",
+"feats": {},
+"cabeza": 5,
+"rel": "case"
+},
+{
+"id": 5,
+"forma": "здоровья",
+"lema": "здоровье",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Gen",
+"Gender": "Neut",
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "obl"
+},
+{
+"id": 6,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Мы видели, как соседи танцуют на улице.",
+"tokens": [
+{
+"id": 1,
+"forma": "Мы",
+"lema": "мы",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Plur",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 2,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "видели",
+"lema": "видеть",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"Mood": "Ind",
+"Number": "Plur",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": ",",
+"lema": ",",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 6,
+"rel": "punct"
+},
+{
+"id": 4,
+"forma": "как",
+"lema": "как",
+"upos": "SCONJ",
+"feats": {},
+"cabeza": 6,
+"rel": "mark"
+},
+{
+"id": 5,
+"forma": "соседи",
+"lema": "сосед",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Nom",
+"Gender": "Masc",
+"Number": "Plur"
+},
+"cabeza": 6,
+"rel": "nsubj"
+},
+{
+"id": 6,
+"forma": "танцуют",
+"lema": "танцевать",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"Mood": "Ind",
+"Number": "Plur",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 2,
+"rel": "ccomp"
+},
+{
+"id": 7,
+"forma": "на",
+"lema": "на",
+"upos": "ADP",
+"feats": {},
+"cabeza": 8,
+"rel": "case"
+},
+{
+"id": 8,
+"forma": "улице",
+"lema": "улица",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Loc",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 6,
+"rel": "obl"
+},
+{
+"id": 9,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "На скольких языках говорит твой начальник?",
+"tokens": [
+{
+"id": 1,
+"forma": "На",
+"lema": "на",
+"upos": "ADP",
+"feats": {},
+"cabeza": 3,
+"rel": "case"
+},
+{
+"id": 2,
+"forma": "скольких",
+"lema": "сколькие",
+"upos": "DET",
+"feats": {
+"Case": "Loc",
+"Number": "Plur",
+"PronType": "Tot"
+},
+"cabeza": 3,
+"rel": "det"
+},
+{
+"id": 3,
+"forma": "языках",
+"lema": "язык",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Loc",
+"Gender": "Masc",
+"Number": "Plur"
+},
+"cabeza": 4,
+"rel": "obl"
+},
+{
+"id": 4,
+"forma": "говорит",
+"lema": "говорить",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 5,
+"forma": "твой",
+"lema": "твой",
+"upos": "DET",
+"feats": {
+"Case": "Nom",
+"Gender": "Masc",
+"Number": "Sing",
+"Poss": "Yes",
+"PronType": "Prs"
+},
+"cabeza": 6,
+"rel": "det"
+},
+{
+"id": 6,
+"forma": "начальник",
+"lema": "начальник",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Nom",
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "nsubj"
+},
+{
+"id": 7,
+"forma": "?",
+"lema": "?",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 4,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Если бы у меня были деньги, я бы купил новую машину.",
+"tokens": [
+{
+"id": 1,
+"forma": "Если",
+"lema": "если",
+"upos": "SCONJ",
+"feats": {},
+"cabeza": 5,
+"rel": "mark"
+},
+{
+"id": 2,
+"forma": "бы",
+"lema": "бы",
+"upos": "AUX",
+"feats": {
+"Mood": "Cnd"
+},
+"cabeza": 5,
+"rel": "aux"
+},
+{
+"id": 3,
+"forma": "у",
+"lema": "у",
+"upos": "ADP",
+"feats": {},
+"cabeza": 4,
+"rel": "case"
+},
+{
+"id": 4,
+"forma": "меня",
+"lema": "я",
+"upos": "PRON",
+"feats": {
+"Case": "Gen",
+"Number": "Sing",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 10,
+"rel": "advcl"
+},
+{
+"id": 5,
+"forma": "были",
+"lema": "быть",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Plur",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 10,
+"rel": "advcl"
+},
+{
+"id": 6,
+"forma": "деньги",
+"lema": "деньги",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Nom",
+"Gender": "Fem",
+"Number": "Plur"
+},
+"cabeza": 5,
+"rel": "nsubj"
+},
+{
+"id": 7,
+"forma": ",",
+"lema": ",",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 5,
+"rel": "punct"
+},
+{
+"id": 8,
+"forma": "я",
+"lema": "я",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Sing",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 10,
+"rel": "nsubj"
+},
+{
+"id": 9,
+"forma": "бы",
+"lema": "бы",
+"upos": "AUX",
+"feats": {
+"Mood": "Cnd"
+},
+"cabeza": 10,
+"rel": "aux"
+},
+{
+"id": 10,
+"forma": "купил",
+"lema": "купить",
+"upos": "VERB",
+"feats": {
+"Aspect": "Perf",
+"Gender": "Masc",
+"Mood": "Ind",
+"Number": "Sing",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 11,
+"forma": "новую",
+"lema": "новый",
+"upos": "ADJ",
+"feats": {
+"Case": "Acc",
+"Degree": "Pos",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 12,
+"rel": "amod"
+},
+{
+"id": 12,
+"forma": "машину",
+"lema": "машина",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Acc",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 10,
+"rel": "obj"
+},
+{
+"id": 13,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 10,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Чёрная собака соседа лает каждую ночь.",
+"tokens": [
+{
+"id": 1,
+"forma": "Чёрная",
+"lema": "черный",
+"upos": "ADJ",
+"feats": {
+"Case": "Nom",
+"Degree": "Pos",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "amod"
+},
+{
+"id": 2,
+"forma": "собака",
+"lema": "собака",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Nom",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "соседа",
+"lema": "сосед",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Gen",
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "nmod"
+},
+{
+"id": 4,
+"forma": "лает",
+"lema": "лаять",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 5,
+"forma": "каждую",
+"lema": "каждый",
+"upos": "DET",
+"feats": {
+"Case": "Acc",
+"Gender": "Fem",
+"Number": "Sing",
+"PronType": "Tot"
+},
+"cabeza": 6,
+"rel": "det"
+},
+{
+"id": 6,
+"forma": "ночь",
+"lema": "ночь",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Acc",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "obl:tmod"
+},
+{
+"id": 7,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 4,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Это вино мне посоветовал друг.",
+"tokens": [
+{
+"id": 1,
+"forma": "Это",
+"lema": "этот",
+"upos": "DET",
+"feats": {
+"Case": "Acc",
+"Gender": "Neut",
+"Number": "Sing",
+"PronType": "Dem"
+},
+"cabeza": 2,
+"rel": "det"
+},
+{
+"id": 2,
+"forma": "вино",
+"lema": "вино",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Acc",
+"Gender": "Neut",
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "obj"
+},
+{
+"id": 3,
+"forma": "мне",
+"lema": "я",
+"upos": "PRON",
+"feats": {
+"Case": "Dat",
+"Number": "Sing",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 4,
+"rel": "iobj"
+},
+{
+"id": 4,
+"forma": "посоветовал",
+"lema": "посоветовать",
+"upos": "VERB",
+"feats": {
+"Aspect": "Perf",
+"Gender": "Masc",
+"Mood": "Ind",
+"Number": "Sing",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 5,
+"forma": "друг",
+"lema": "друг",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Nom",
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "nsubj"
+},
+{
+"id": 6,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 4,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Говорят, что поезд опоздает.",
+"tokens": [
+{
+"id": 1,
+"forma": "Говорят",
+"lema": "говорить",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"Mood": "Ind",
+"Number": "Plur",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 2,
+"forma": ",",
+"lema": ",",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 5,
+"rel": "punct"
+},
+{
+"id": 3,
+"forma": "что",
+"lema": "что",
+"upos": "SCONJ",
+"feats": {},
+"cabeza": 5,
+"rel": "mark"
+},
+{
+"id": 4,
+"forma": "поезд",
+"lema": "поезд",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Nom",
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 5,
+"rel": "nsubj"
+},
+{
+"id": 5,
+"forma": "опоздает",
+"lema": "опоздать",
+"upos": "VERB",
+"feats": {
+"Aspect": "Perf",
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Fut",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 1,
+"rel": "ccomp"
+},
+{
+"id": 6,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 1,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Иван, Мария и Лука поехали в Перу.",
+"tokens": [
+{
+"id": 1,
+"forma": "Иван",
+"lema": "иван",
+"upos": "PROPN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Nom",
+"Gender": "Masc",
+"NameType": "Giv",
+"Number": "Sing"
+},
+"cabeza": 6,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": ",",
+"lema": ",",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+},
+{
+"id": 3,
+"forma": "Мария",
+"lema": "мария",
+"upos": "PROPN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Nom",
+"Gender": "Fem",
+"NameType": "Giv",
+"Number": "Sing"
+},
+"cabeza": 1,
+"rel": "conj"
+},
+{
+"id": 4,
+"forma": "и",
+"lema": "и",
+"upos": "CCONJ",
+"feats": {},
+"cabeza": 5,
+"rel": "cc"
+},
+{
+"id": 5,
+"forma": "Лука",
+"lema": "лука",
+"upos": "PROPN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Nom",
+"Gender": "Fem",
+"NameType": "Sur",
+"Number": "Sing"
+},
+"cabeza": 1,
+"rel": "conj"
+},
+{
+"id": 6,
+"forma": "поехали",
+"lema": "поехать",
+"upos": "VERB",
+"feats": {
+"Aspect": "Perf",
+"Mood": "Ind",
+"Number": "Plur",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 7,
+"forma": "в",
+"lema": "в",
+"upos": "ADP",
+"feats": {},
+"cabeza": 8,
+"rel": "case"
+},
+{
+"id": 8,
+"forma": "Перу",
+"lema": "перу",
+"upos": "PROPN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Acc",
+"Gender": "Fem",
+"NameType": "Geo",
+"Number": "Sing"
+},
+"cabeza": 6,
+"rel": "obl"
+},
+{
+"id": 9,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 6,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Была тёмная и холодная ночь.",
+"tokens": [
+{
+"id": 1,
+"forma": "Была",
+"lema": "быть",
+"upos": "VERB",
+"feats": {
+"Gender": "Fem",
+"Mood": "Ind",
+"Number": "Sing",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 2,
+"forma": "тёмная",
+"lema": "темный",
+"upos": "ADJ",
+"feats": {
+"Case": "Nom",
+"Degree": "Pos",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 5,
+"rel": "amod"
+},
+{
+"id": 3,
+"forma": "и",
+"lema": "и",
+"upos": "CCONJ",
+"feats": {},
+"cabeza": 4,
+"rel": "cc"
+},
+{
+"id": 4,
+"forma": "холодная",
+"lema": "холодный",
+"upos": "ADJ",
+"feats": {
+"Case": "Nom",
+"Degree": "Pos",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "conj"
+},
+{
+"id": 5,
+"forma": "ночь",
+"lema": "ночь",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Nom",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 1,
+"rel": "nsubj"
+},
+{
+"id": 6,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 1,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Летом очень жарко.",
+"tokens": [
+{
+"id": 1,
+"forma": "Летом",
+"lema": "лето",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Ins",
+"Gender": "Neut",
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "obl:tmod"
+},
+{
+"id": 2,
+"forma": "очень",
+"lema": "очень",
+"upos": "ADV",
+"feats": {
+"Degree": "Pos"
+},
+"cabeza": 3,
+"rel": "advmod"
+},
+{
+"id": 3,
+"forma": "жарко",
+"lema": "жаркий",
+"upos": "ADJ",
+"feats": {
+"Degree": "Pos",
+"Gender": "Neut",
+"Number": "Sing",
+"Variant": "Short"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Я позвоню тебе, когда закончу работать.",
+"tokens": [
+{
+"id": 1,
+"forma": "Я",
+"lema": "я",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Sing",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 2,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "позвоню",
+"lema": "позвонить",
+"upos": "VERB",
+"feats": {
+"Aspect": "Perf",
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "2",
+"Tense": "Fut",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "тебе",
+"lema": "ты",
+"upos": "PRON",
+"feats": {
+"Case": "Dat",
+"Number": "Sing",
+"Person": "2",
+"PronType": "Prs"
+},
+"cabeza": 2,
+"rel": "iobj"
+},
+{
+"id": 4,
+"forma": ",",
+"lema": ",",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 6,
+"rel": "punct"
+},
+{
+"id": 5,
+"forma": "когда",
+"lema": "когда",
+"upos": "SCONJ",
+"feats": {},
+"cabeza": 6,
+"rel": "mark"
+},
+{
+"id": 6,
+"forma": "закончу",
+"lema": "закончить",
+"upos": "VERB",
+"feats": {
+"Aspect": "Perf",
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "1",
+"Tense": "Fut",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 2,
+"rel": "advcl"
+},
+{
+"id": 7,
+"forma": "работать",
+"lema": "работать",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"VerbForm": "Inf",
+"Voice": "Act"
+},
+"cabeza": 6,
+"rel": "xcomp"
+},
+{
+"id": 8,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Высокая девушка со светлыми волосами моя сестра.",
+"tokens": [
+{
+"id": 1,
+"forma": "Высокая",
+"lema": "высокий",
+"upos": "ADJ",
+"feats": {
+"Case": "Nom",
+"Degree": "Pos",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "amod"
+},
+{
+"id": 2,
+"forma": "девушка",
+"lema": "девушка",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Nom",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 7,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "со",
+"lema": "с",
+"upos": "ADP",
+"feats": {},
+"cabeza": 5,
+"rel": "case"
+},
+{
+"id": 4,
+"forma": "светлыми",
+"lema": "светлый",
+"upos": "ADJ",
+"feats": {
+"Case": "Ins",
+"Degree": "Pos",
+"Number": "Plur"
+},
+"cabeza": 5,
+"rel": "amod"
+},
+{
+"id": 5,
+"forma": "волосами",
+"lema": "волос",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Ins",
+"Gender": "Masc",
+"Number": "Plur"
+},
+"cabeza": 2,
+"rel": "nmod"
+},
+{
+"id": 6,
+"forma": "моя",
+"lema": "мой",
+"upos": "DET",
+"feats": {
+"Case": "Nom",
+"Gender": "Fem",
+"Number": "Sing",
+"Poss": "Yes",
+"PronType": "Prs"
+},
+"cabeza": 7,
+"rel": "det"
+},
+{
+"id": 7,
+"forma": "сестра",
+"lema": "сестра",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Nom",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 8,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 7,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Мы должны закончить проект до пятницы.",
+"tokens": [
+{
+"id": 1,
+"forma": "Мы",
+"lema": "мы",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Plur",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 2,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "должны",
+"lema": "должен",
+"upos": "ADJ",
+"feats": {
+"Degree": "Pos",
+"Number": "Plur",
+"Variant": "Short"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "закончить",
+"lema": "закончить",
+"upos": "VERB",
+"feats": {
+"Aspect": "Perf",
+"VerbForm": "Inf",
+"Voice": "Act"
+},
+"cabeza": 2,
+"rel": "xcomp"
+},
+{
+"id": 4,
+"forma": "проект",
+"lema": "проект",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Acc",
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "obj"
+},
+{
+"id": 5,
+"forma": "до",
+"lema": "до",
+"upos": "ADP",
+"feats": {},
+"cabeza": 6,
+"rel": "case"
+},
+{
+"id": 6,
+"forma": "пятницы",
+"lema": "пятница",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Gen",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "obl:tmod"
+},
+{
+"id": 7,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "У Ивана есть новая машина.",
+"tokens": [
+{
+"id": 1,
+"forma": "У",
+"lema": "у",
+"upos": "ADP",
+"feats": {},
+"cabeza": 2,
+"rel": "case"
+},
+{
+"id": 2,
+"forma": "Ивана",
+"lema": "иван",
+"upos": "PROPN",
+"feats": {
+"Animacy": "Anim",
+"Case": "Gen",
+"Gender": "Masc",
+"NameType": "Giv",
+"Number": "Sing"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "есть",
+"lema": "быть",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 2,
+"rel": "cop"
+},
+{
+"id": 4,
+"forma": "новая",
+"lema": "новый",
+"upos": "ADJ",
+"feats": {
+"Case": "Nom",
+"Degree": "Pos",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 5,
+"rel": "amod"
+},
+{
+"id": 5,
+"forma": "машина",
+"lema": "машина",
+"upos": "NOUN",
+"feats": {
+"Animacy": "Inan",
+"Case": "Nom",
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "nsubj"
+},
+{
+"id": 6,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Важно, чтобы все голосовали.",
+"tokens": [
+{
+"id": 1,
+"forma": "Важно",
+"lema": "важный",
+"upos": "ADJ",
+"feats": {
+"Degree": "Pos",
+"Gender": "Neut",
+"Number": "Sing",
+"Variant": "Short"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 2,
+"forma": ",",
+"lema": ",",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 5,
+"rel": "punct"
+},
+{
+"id": 3,
+"forma": "чтобы",
+"lema": "чтобы",
+"upos": "SCONJ",
+"feats": {
+"Mood": "Cnd"
+},
+"cabeza": 5,
+"rel": "mark"
+},
+{
+"id": 4,
+"forma": "все",
+"lema": "всё",
+"upos": "PRON",
+"feats": {
+"Animacy": "Anim",
+"Case": "Nom",
+"Number": "Plur",
+"PronType": "Tot"
+},
+"cabeza": 5,
+"rel": "nsubj"
+},
+{
+"id": 5,
+"forma": "голосовали",
+"lema": "голосовать",
+"upos": "VERB",
+"feats": {
+"Aspect": "Imp",
+"Mood": "Ind",
+"Number": "Plur",
+"Tense": "Past",
+"VerbForm": "Fin",
+"Voice": "Act"
+},
+"cabeza": 1,
+"rel": "ccomp"
+},
+{
+"id": 6,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 1,
+"rel": "punct"
+}
+]
+}
+]

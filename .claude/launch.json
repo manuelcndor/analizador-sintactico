@@ -1,0 +1,1 @@
+{"version":"0.0.1","configurations":[{"name":"sintaxis","runtimeExecutable":".venv/bin/python","runtimeArgs":["-m","sintaxis","--no-abrir"],"port":8765}]}

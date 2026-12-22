@@ -1,0 +1,5466 @@
+[
+{
+"oracion": "Juan no le dio el libro a María.",
+"tokens": [
+{
+"id": 1,
+"forma": "Juan",
+"lema": "juan",
+"upos": "PROPN",
+"feats": {},
+"cabeza": 4,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "no",
+"lema": "no",
+"upos": "ADV",
+"feats": {
+"Polarity": "Neg"
+},
+"cabeza": 4,
+"rel": "advmod"
+},
+{
+"id": 3,
+"forma": "le",
+"lema": "él",
+"upos": "PRON",
+"feats": {
+"Case": "Dat",
+"Number": "Sing",
+"Person": "3",
+"PronType": "Prs"
+},
+"cabeza": 4,
+"rel": "obl:arg"
+},
+{
+"id": 4,
+"forma": "dio",
+"lema": "dar",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 5,
+"forma": "el",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Masc",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 6,
+"rel": "det"
+},
+{
+"id": 6,
+"forma": "libro",
+"lema": "libro",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "obj"
+},
+{
+"id": 7,
+"forma": "a",
+"lema": "a",
+"upos": "ADP",
+"feats": {},
+"cabeza": 8,
+"rel": "case"
+},
+{
+"id": 8,
+"forma": "María",
+"lema": "maría",
+"upos": "PROPN",
+"feats": {},
+"cabeza": 4,
+"rel": "obl:arg"
+},
+{
+"id": 9,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 4,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "¿Qué compró Juan ayer?",
+"tokens": [
+{
+"id": 1,
+"forma": "¿",
+"lema": "¿",
+"upos": "PUNCT",
+"feats": {
+"PunctSide": "Ini",
+"PunctType": "Qest"
+},
+"cabeza": 3,
+"rel": "punct"
+},
+{
+"id": 2,
+"forma": "Qué",
+"lema": "qué",
+"upos": "PRON",
+"feats": {
+"Number": "Sing",
+"PronType": "Int"
+},
+"cabeza": 3,
+"rel": "obj"
+},
+{
+"id": 3,
+"forma": "compró",
+"lema": "comprar",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": "Juan",
+"lema": "juan",
+"upos": "PROPN",
+"feats": {},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 5,
+"forma": "ayer",
+"lema": "ayer",
+"upos": "ADV",
+"feats": {},
+"cabeza": 3,
+"rel": "advmod"
+},
+{
+"id": 6,
+"forma": "?",
+"lema": "?",
+"upos": "PUNCT",
+"feats": {
+"PunctSide": "Fin",
+"PunctType": "Qest"
+},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Llegaron los niños.",
+"tokens": [
+{
+"id": 1,
+"forma": "Llegaron",
+"lema": "llegar",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Plur",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 2,
+"forma": "los",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Masc",
+"Number": "Plur",
+"PronType": "Art"
+},
+"cabeza": 3,
+"rel": "det"
+},
+{
+"id": 3,
+"forma": "niños",
+"lema": "niño",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Plur"
+},
+"cabeza": 1,
+"rel": "nsubj"
+},
+{
+"id": 4,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 1,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "La casa blanca de Juan es muy bonita.",
+"tokens": [
+{
+"id": 1,
+"forma": "La",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Fem",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 2,
+"rel": "det"
+},
+{
+"id": 2,
+"forma": "casa",
+"lema": "casa",
+"upos": "NOUN",
+"feats": {
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 8,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "blanca",
+"lema": "blanco",
+"upos": "ADJ",
+"feats": {
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "amod"
+},
+{
+"id": 4,
+"forma": "de",
+"lema": "de",
+"upos": "ADP",
+"feats": {},
+"cabeza": 5,
+"rel": "case"
+},
+{
+"id": 5,
+"forma": "Juan",
+"lema": "juan",
+"upos": "PROPN",
+"feats": {},
+"cabeza": 2,
+"rel": "nmod"
+},
+{
+"id": 6,
+"forma": "es",
+"lema": "ser",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 8,
+"rel": "cop"
+},
+{
+"id": 7,
+"forma": "muy",
+"lema": "mucho",
+"upos": "ADV",
+"feats": {},
+"cabeza": 8,
+"rel": "advmod"
+},
+{
+"id": 8,
+"forma": "bonita",
+"lema": "bonito",
+"upos": "ADJ",
+"feats": {
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 9,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 8,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Quiero comprarlo.",
+"tokens": [
+{
+"id": 1,
+"forma": "Quiero",
+"lema": "querer",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "1",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 2,
+"forma": "comprar",
+"lema": "comprar",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Inf"
+},
+"cabeza": 1,
+"rel": "xcomp"
+},
+{
+"id": 3,
+"forma": "lo",
+"lema": "él",
+"upos": "PRON",
+"feats": {
+"Case": "Acc",
+"Gender": "Masc",
+"Number": "Sing",
+"Person": "3",
+"PrepCase": "Npr",
+"PronType": "Prs"
+},
+"cabeza": 2,
+"rel": "obj"
+},
+{
+"id": 4,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 1,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Los estudiantes que leyeron el libro han aprobado el examen.",
+"tokens": [
+{
+"id": 1,
+"forma": "Los",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Masc",
+"Number": "Plur",
+"PronType": "Art"
+},
+"cabeza": 2,
+"rel": "det"
+},
+{
+"id": 2,
+"forma": "estudiantes",
+"lema": "estudiante",
+"upos": "NOUN",
+"feats": {
+"Number": "Plur"
+},
+"cabeza": 8,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "que",
+"lema": "que",
+"upos": "PRON",
+"feats": {
+"PronType": "Rel"
+},
+"cabeza": 4,
+"rel": "nsubj"
+},
+{
+"id": 4,
+"forma": "leyeron",
+"lema": "leer",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Plur",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 2,
+"rel": "acl:relcl"
+},
+{
+"id": 5,
+"forma": "el",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Masc",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 6,
+"rel": "det"
+},
+{
+"id": 6,
+"forma": "libro",
+"lema": "libro",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "obj"
+},
+{
+"id": 7,
+"forma": "han",
+"lema": "haber",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Plur",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 8,
+"rel": "aux"
+},
+{
+"id": 8,
+"forma": "aprobado",
+"lema": "aprobar",
+"upos": "VERB",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing",
+"Tense": "Past",
+"VerbForm": "Part"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 9,
+"forma": "el",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Masc",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 10,
+"rel": "det"
+},
+{
+"id": 10,
+"forma": "examen",
+"lema": "examen",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 8,
+"rel": "obj"
+},
+{
+"id": 11,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 8,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "A María le gustan los gatos.",
+"tokens": [
+{
+"id": 1,
+"forma": "A",
+"lema": "a",
+"upos": "ADP",
+"feats": {},
+"cabeza": 2,
+"rel": "case"
+},
+{
+"id": 2,
+"forma": "María",
+"lema": "maría",
+"upos": "PROPN",
+"feats": {},
+"cabeza": 4,
+"rel": "obl:arg"
+},
+{
+"id": 3,
+"forma": "le",
+"lema": "él",
+"upos": "PRON",
+"feats": {
+"Case": "Dat",
+"Number": "Sing",
+"Person": "3",
+"PronType": "Prs"
+},
+"cabeza": 4,
+"rel": "expl"
+},
+{
+"id": 4,
+"forma": "gustan",
+"lema": "gustar",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Plur",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 5,
+"forma": "los",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Masc",
+"Number": "Plur",
+"PronType": "Art"
+},
+"cabeza": 6,
+"rel": "det"
+},
+{
+"id": 6,
+"forma": "gatos",
+"lema": "gato",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Plur"
+},
+"cabeza": 4,
+"rel": "nsubj"
+},
+{
+"id": 7,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 4,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Creo que Pedro está comiendo una manzana.",
+"tokens": [
+{
+"id": 1,
+"forma": "Creo",
+"lema": "creer",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "1",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 2,
+"forma": "que",
+"lema": "que",
+"upos": "SCONJ",
+"feats": {},
+"cabeza": 5,
+"rel": "mark"
+},
+{
+"id": 3,
+"forma": "Pedro",
+"lema": "pedro",
+"upos": "PROPN",
+"feats": {},
+"cabeza": 5,
+"rel": "nsubj"
+},
+{
+"id": 4,
+"forma": "está",
+"lema": "estar",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 5,
+"rel": "aux"
+},
+{
+"id": 5,
+"forma": "comiendo",
+"lema": "comer",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Ger"
+},
+"cabeza": 1,
+"rel": "ccomp"
+},
+{
+"id": 6,
+"forma": "una",
+"lema": "uno",
+"upos": "DET",
+"feats": {
+"Definite": "Ind",
+"Gender": "Fem",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 7,
+"rel": "det"
+},
+{
+"id": 7,
+"forma": "manzana",
+"lema": "manzana",
+"upos": "NOUN",
+"feats": {
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 5,
+"rel": "obj"
+},
+{
+"id": 8,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 1,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "El libro fue escrito por Cervantes.",
+"tokens": [
+{
+"id": 1,
+"forma": "El",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Masc",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 2,
+"rel": "det"
+},
+{
+"id": 2,
+"forma": "libro",
+"lema": "libro",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "nsubj:pass"
+},
+{
+"id": 3,
+"forma": "fue",
+"lema": "ser",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 4,
+"rel": "aux:pass"
+},
+{
+"id": 4,
+"forma": "escrito",
+"lema": "escribir",
+"upos": "VERB",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing",
+"Tense": "Past",
+"VerbForm": "Part"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 5,
+"forma": "por",
+"lema": "por",
+"upos": "ADP",
+"feats": {},
+"cabeza": 6,
+"rel": "case"
+},
+{
+"id": 6,
+"forma": "Cervantes",
+"lema": "cervantes",
+"upos": "PROPN",
+"feats": {},
+"cabeza": 4,
+"rel": "obl:agent"
+},
+{
+"id": 7,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 4,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "¿Qué quieres que compre Ana?",
+"tokens": [
+{
+"id": 1,
+"forma": "¿",
+"lema": "¿",
+"upos": "PUNCT",
+"feats": {
+"PunctSide": "Ini",
+"PunctType": "Qest"
+},
+"cabeza": 3,
+"rel": "punct"
+},
+{
+"id": 2,
+"forma": "Qué",
+"lema": "qué",
+"upos": "PRON",
+"feats": {
+"Number": "Sing",
+"PronType": "Int"
+},
+"cabeza": 3,
+"rel": "obj"
+},
+{
+"id": 3,
+"forma": "quieres",
+"lema": "querer",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "2",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": "que",
+"lema": "que",
+"upos": "SCONJ",
+"feats": {},
+"cabeza": 5,
+"rel": "mark"
+},
+{
+"id": 5,
+"forma": "compre",
+"lema": "comprar",
+"upos": "VERB",
+"feats": {
+"Mood": "Sub",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 3,
+"rel": "ccomp"
+},
+{
+"id": 6,
+"forma": "Ana",
+"lema": "ana",
+"upos": "PROPN",
+"feats": {},
+"cabeza": 5,
+"rel": "nsubj"
+},
+{
+"id": 7,
+"forma": "?",
+"lema": "?",
+"upos": "PUNCT",
+"feats": {
+"PunctSide": "Fin",
+"PunctType": "Qest"
+},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Va a llover.",
+"tokens": [
+{
+"id": 1,
+"forma": "Va",
+"lema": "ir",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 2,
+"forma": "a",
+"lema": "a",
+"upos": "ADP",
+"feats": {},
+"cabeza": 3,
+"rel": "mark"
+},
+{
+"id": 3,
+"forma": "llover",
+"lema": "llover",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Inf"
+},
+"cabeza": 1,
+"rel": "xcomp"
+},
+{
+"id": 4,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 1,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Mi hermano y mi hermana viven en Lima.",
+"tokens": [
+{
+"id": 1,
+"forma": "Mi",
+"lema": "mi",
+"upos": "DET",
+"feats": {
+"Number": "Sing",
+"Number[psor]": "Sing",
+"Person": "1",
+"Poss": "Yes",
+"PronType": "Prs"
+},
+"cabeza": 2,
+"rel": "det"
+},
+{
+"id": 2,
+"forma": "hermano",
+"lema": "hermano",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 6,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "y",
+"lema": "y",
+"upos": "CCONJ",
+"feats": {},
+"cabeza": 5,
+"rel": "cc"
+},
+{
+"id": 4,
+"forma": "mi",
+"lema": "mi",
+"upos": "DET",
+"feats": {
+"Number": "Sing",
+"Number[psor]": "Sing",
+"Person": "1",
+"Poss": "Yes",
+"PronType": "Prs"
+},
+"cabeza": 5,
+"rel": "det"
+},
+{
+"id": 5,
+"forma": "hermana",
+"lema": "hermana",
+"upos": "NOUN",
+"feats": {
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "conj"
+},
+{
+"id": 6,
+"forma": "viven",
+"lema": "vivir",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Plur",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 7,
+"forma": "en",
+"lema": "en",
+"upos": "ADP",
+"feats": {},
+"cabeza": 8,
+"rel": "case"
+},
+{
+"id": 8,
+"forma": "Lima",
+"lema": "lima",
+"upos": "PROPN",
+"feats": {},
+"cabeza": 6,
+"rel": "obl"
+},
+{
+"id": 9,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 6,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Juan parece cansado.",
+"tokens": [
+{
+"id": 1,
+"forma": "Juan",
+"lema": "juan",
+"upos": "PROPN",
+"feats": {},
+"cabeza": 2,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "parece",
+"lema": "parecer",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "cansado",
+"lema": "cansado",
+"upos": "ADJ",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing",
+"VerbForm": "Part"
+},
+"cabeza": 2,
+"rel": "xcomp"
+},
+{
+"id": 4,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Ayer compré una casa muy grande.",
+"tokens": [
+{
+"id": 1,
+"forma": "Ayer",
+"lema": "ayer",
+"upos": "ADV",
+"feats": {},
+"cabeza": 2,
+"rel": "advmod"
+},
+{
+"id": 2,
+"forma": "compré",
+"lema": "comprar",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "1",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "una",
+"lema": "uno",
+"upos": "DET",
+"feats": {
+"Definite": "Ind",
+"Gender": "Fem",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 4,
+"rel": "det"
+},
+{
+"id": 4,
+"forma": "casa",
+"lema": "casa",
+"upos": "NOUN",
+"feats": {
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "obj"
+},
+{
+"id": 5,
+"forma": "muy",
+"lema": "mucho",
+"upos": "ADV",
+"feats": {},
+"cabeza": 6,
+"rel": "advmod"
+},
+{
+"id": 6,
+"forma": "grande",
+"lema": "grande",
+"upos": "ADJ",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "amod"
+},
+{
+"id": 7,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Hay dos libros en la mesa.",
+"tokens": [
+{
+"id": 1,
+"forma": "Hay",
+"lema": "haber",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 2,
+"forma": "dos",
+"lema": "dos",
+"upos": "NUM",
+"feats": {
+"NumForm": "Word",
+"NumType": "Card",
+"Number": "Plur"
+},
+"cabeza": 3,
+"rel": "nummod"
+},
+{
+"id": 3,
+"forma": "libros",
+"lema": "libro",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Plur"
+},
+"cabeza": 1,
+"rel": "obj"
+},
+{
+"id": 4,
+"forma": "en",
+"lema": "en",
+"upos": "ADP",
+"feats": {},
+"cabeza": 6,
+"rel": "case"
+},
+{
+"id": 5,
+"forma": "la",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Fem",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 6,
+"rel": "det"
+},
+{
+"id": 6,
+"forma": "mesa",
+"lema": "mesa",
+"upos": "NOUN",
+"feats": {
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 1,
+"rel": "obl"
+},
+{
+"id": 7,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 1,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Lo quiero comprar.",
+"tokens": [
+{
+"id": 1,
+"forma": "Lo",
+"lema": "él",
+"upos": "PRON",
+"feats": {
+"Case": "Acc",
+"Gender": "Masc",
+"Number": "Sing",
+"Person": "3",
+"PrepCase": "Npr",
+"PronType": "Prs"
+},
+"cabeza": 2,
+"rel": "obj"
+},
+{
+"id": 2,
+"forma": "quiero",
+"lema": "querer",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "1",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "comprar",
+"lema": "comprar",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Inf"
+},
+"cabeza": 2,
+"rel": "xcomp"
+},
+{
+"id": 4,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Ella siempre canta y baila.",
+"tokens": [
+{
+"id": 1,
+"forma": "Ella",
+"lema": "él",
+"upos": "PRON",
+"feats": {
+"Case": "Acc,Nom",
+"Gender": "Fem",
+"Number": "Sing",
+"Person": "3",
+"PronType": "Prs"
+},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "siempre",
+"lema": "siempre",
+"upos": "ADV",
+"feats": {},
+"cabeza": 3,
+"rel": "advmod"
+},
+{
+"id": 3,
+"forma": "canta",
+"lema": "cantar",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": "y",
+"lema": "y",
+"upos": "CCONJ",
+"feats": {},
+"cabeza": 5,
+"rel": "cc"
+},
+{
+"id": 5,
+"forma": "baila",
+"lema": "bailar",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 3,
+"rel": "conj"
+},
+{
+"id": 6,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "¿Quién ha roto la ventana?",
+"tokens": [
+{
+"id": 1,
+"forma": "¿",
+"lema": "¿",
+"upos": "PUNCT",
+"feats": {
+"PunctSide": "Ini",
+"PunctType": "Qest"
+},
+"cabeza": 4,
+"rel": "punct"
+},
+{
+"id": 2,
+"forma": "Quién",
+"lema": "quién",
+"upos": "PRON",
+"feats": {
+"Number": "Sing",
+"PronType": "Int"
+},
+"cabeza": 4,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "ha",
+"lema": "haber",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 4,
+"rel": "aux"
+},
+{
+"id": 4,
+"forma": "roto",
+"lema": "romper",
+"upos": "VERB",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing",
+"Tense": "Past",
+"VerbForm": "Part"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 5,
+"forma": "la",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Fem",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 6,
+"rel": "det"
+},
+{
+"id": 6,
+"forma": "ventana",
+"lema": "ventana",
+"upos": "NOUN",
+"feats": {
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "obj"
+},
+{
+"id": 7,
+"forma": "?",
+"lema": "?",
+"upos": "PUNCT",
+"feats": {
+"PunctSide": "Fin",
+"PunctType": "Qest"
+},
+"cabeza": 4,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Todos los perros ladran cuando llega el cartero.",
+"tokens": [
+{
+"id": 1,
+"forma": "Todos",
+"lema": "todo",
+"upos": "DET",
+"feats": {
+"Gender": "Masc",
+"Number": "Plur",
+"PronType": "Tot"
+},
+"cabeza": 3,
+"rel": "det"
+},
+{
+"id": 2,
+"forma": "los",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Masc",
+"Number": "Plur",
+"PronType": "Art"
+},
+"cabeza": 3,
+"rel": "det"
+},
+{
+"id": 3,
+"forma": "perros",
+"lema": "perro",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Plur"
+},
+"cabeza": 4,
+"rel": "nsubj"
+},
+{
+"id": 4,
+"forma": "ladran",
+"lema": "ladrar",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Plur",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 5,
+"forma": "cuando",
+"lema": "cuando",
+"upos": "SCONJ",
+"feats": {},
+"cabeza": 6,
+"rel": "mark"
+},
+{
+"id": 6,
+"forma": "llega",
+"lema": "llegar",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 4,
+"rel": "advcl"
+},
+{
+"id": 7,
+"forma": "el",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Masc",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 8,
+"rel": "det"
+},
+{
+"id": 8,
+"forma": "cartero",
+"lema": "cartero",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 6,
+"rel": "nsubj"
+},
+{
+"id": 9,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 4,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "El hombre con quien hablé es médico.",
+"tokens": [
+{
+"id": 1,
+"forma": "El",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Masc",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 2,
+"rel": "det"
+},
+{
+"id": 2,
+"forma": "hombre",
+"lema": "hombre",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 7,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "con",
+"lema": "con",
+"upos": "ADP",
+"feats": {},
+"cabeza": 4,
+"rel": "case"
+},
+{
+"id": 4,
+"forma": "quien",
+"lema": "quien",
+"upos": "PRON",
+"feats": {
+"Number": "Sing",
+"PronType": "Rel"
+},
+"cabeza": 5,
+"rel": "nsubj"
+},
+{
+"id": 5,
+"forma": "hablé",
+"lema": "hablar",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "1",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 2,
+"rel": "acl:relcl"
+},
+{
+"id": 6,
+"forma": "es",
+"lema": "ser",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 7,
+"rel": "cop"
+},
+{
+"id": 7,
+"forma": "médico",
+"lema": "médico",
+"upos": "ADJ",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 8,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 7,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "No sé dónde vive Marta.",
+"tokens": [
+{
+"id": 1,
+"forma": "No",
+"lema": "no",
+"upos": "ADV",
+"feats": {
+"Polarity": "Neg"
+},
+"cabeza": 2,
+"rel": "advmod"
+},
+{
+"id": 2,
+"forma": "sé",
+"lema": "saber",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "1",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "dónde",
+"lema": "dónde",
+"upos": "ADV",
+"feats": {
+"PronType": "Int"
+},
+"cabeza": 4,
+"rel": "advmod"
+},
+{
+"id": 4,
+"forma": "vive",
+"lema": "vivir",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 2,
+"rel": "ccomp"
+},
+{
+"id": 5,
+"forma": "Marta",
+"lema": "marta",
+"upos": "PROPN",
+"feats": {},
+"cabeza": 4,
+"rel": "nsubj"
+},
+{
+"id": 6,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Dime la verdad.",
+"tokens": [
+{
+"id": 1,
+"forma": "Dime",
+"lema": "decir",
+"upos": "VERB",
+"feats": {
+"Mood": "Imp",
+"Number": "Sing",
+"Person": "2",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 2,
+"forma": "la",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Fem",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 3,
+"rel": "det"
+},
+{
+"id": 3,
+"forma": "verdad",
+"lema": "verdad",
+"upos": "NOUN",
+"feats": {
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 1,
+"rel": "obj"
+},
+{
+"id": 4,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 1,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Trabajo para ganar dinero.",
+"tokens": [
+{
+"id": 1,
+"forma": "Trabajo",
+"lema": "trabajo",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 2,
+"forma": "para",
+"lema": "para",
+"upos": "ADP",
+"feats": {},
+"cabeza": 3,
+"rel": "mark"
+},
+{
+"id": 3,
+"forma": "ganar",
+"lema": "ganar",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Inf"
+},
+"cabeza": 1,
+"rel": "acl"
+},
+{
+"id": 4,
+"forma": "dinero",
+"lema": "dinero",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "obj"
+},
+{
+"id": 5,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 1,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Se venden casas.",
+"tokens": [
+{
+"id": 1,
+"forma": "Se",
+"lema": "él",
+"upos": "PRON",
+"feats": {
+"Case": "Acc,Dat",
+"Person": "3",
+"PrepCase": "Npr",
+"PronType": "Prs",
+"Reflex": "Yes"
+},
+"cabeza": 2,
+"rel": "expl:pv"
+},
+{
+"id": 2,
+"forma": "venden",
+"lema": "vender",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Plur",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "casas",
+"lema": "casa",
+"upos": "NOUN",
+"feats": {
+"Gender": "Fem",
+"Number": "Plur"
+},
+"cabeza": 2,
+"rel": "nsubj"
+},
+{
+"id": 4,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Compró un libro Juan.",
+"tokens": [
+{
+"id": 1,
+"forma": "Compró",
+"lema": "comprar",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 2,
+"forma": "un",
+"lema": "uno",
+"upos": "DET",
+"feats": {
+"Definite": "Ind",
+"Gender": "Masc",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 3,
+"rel": "det"
+},
+{
+"id": 3,
+"forma": "libro",
+"lema": "libro",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 1,
+"rel": "obj"
+},
+{
+"id": 4,
+"forma": "Juan",
+"lema": "juan",
+"upos": "PROPN",
+"feats": {},
+"cabeza": 3,
+"rel": "appos"
+},
+{
+"id": 5,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 1,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "María prometió a Juan estudiar más.",
+"tokens": [
+{
+"id": 1,
+"forma": "María",
+"lema": "maría",
+"upos": "PROPN",
+"feats": {},
+"cabeza": 2,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "prometió",
+"lema": "prometer",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "a",
+"lema": "a",
+"upos": "ADP",
+"feats": {},
+"cabeza": 4,
+"rel": "case"
+},
+{
+"id": 4,
+"forma": "Juan",
+"lema": "juan",
+"upos": "PROPN",
+"feats": {},
+"cabeza": 2,
+"rel": "obl:arg"
+},
+{
+"id": 5,
+"forma": "estudiar",
+"lema": "estudiar",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Inf"
+},
+"cabeza": 2,
+"rel": "xcomp"
+},
+{
+"id": 6,
+"forma": "más",
+"lema": "más",
+"upos": "ADV",
+"feats": {
+"Degree": "Cmp"
+},
+"cabeza": 5,
+"rel": "advmod"
+},
+{
+"id": 7,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "El gobierno anunció ayer nuevas medidas económicas.",
+"tokens": [
+{
+"id": 1,
+"forma": "El",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Masc",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 2,
+"rel": "det"
+},
+{
+"id": 2,
+"forma": "gobierno",
+"lema": "gobierno",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "anunció",
+"lema": "anunciar",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": "ayer",
+"lema": "ayer",
+"upos": "ADV",
+"feats": {},
+"cabeza": 3,
+"rel": "advmod"
+},
+{
+"id": 5,
+"forma": "nuevas",
+"lema": "nuevo",
+"upos": "ADJ",
+"feats": {
+"Gender": "Fem",
+"Number": "Plur"
+},
+"cabeza": 6,
+"rel": "amod"
+},
+{
+"id": 6,
+"forma": "medidas",
+"lema": "medida",
+"upos": "NOUN",
+"feats": {
+"Gender": "Fem",
+"Number": "Plur"
+},
+"cabeza": 3,
+"rel": "obj"
+},
+{
+"id": 7,
+"forma": "económicas",
+"lema": "económico",
+"upos": "ADJ",
+"feats": {
+"Gender": "Fem",
+"Number": "Plur"
+},
+"cabeza": 6,
+"rel": "amod"
+},
+{
+"id": 8,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Mi abuela cocina mejor que mi madre.",
+"tokens": [
+{
+"id": 1,
+"forma": "Mi",
+"lema": "mi",
+"upos": "DET",
+"feats": {
+"Number": "Sing",
+"Number[psor]": "Sing",
+"Person": "1",
+"Poss": "Yes",
+"PronType": "Prs"
+},
+"cabeza": 2,
+"rel": "det"
+},
+{
+"id": 2,
+"forma": "abuela",
+"lema": "abuela",
+"upos": "NOUN",
+"feats": {
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "cocina",
+"lema": "cocinar",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": "mejor",
+"lema": "mejor",
+"upos": "ADJ",
+"feats": {
+"Degree": "Cmp",
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "obj"
+},
+{
+"id": 5,
+"forma": "que",
+"lema": "que",
+"upos": "SCONJ",
+"feats": {},
+"cabeza": 7,
+"rel": "mark"
+},
+{
+"id": 6,
+"forma": "mi",
+"lema": "mi",
+"upos": "DET",
+"feats": {
+"Number": "Sing",
+"Number[psor]": "Sing",
+"Person": "1",
+"Poss": "Yes",
+"PronType": "Prs"
+},
+"cabeza": 7,
+"rel": "det"
+},
+{
+"id": 7,
+"forma": "madre",
+"lema": "madre",
+"upos": "NOUN",
+"feats": {
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "nmod"
+},
+{
+"id": 8,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Aunque llovía, los niños siguieron jugando en el parque.",
+"tokens": [
+{
+"id": 1,
+"forma": "Aunque",
+"lema": "aunque",
+"upos": "SCONJ",
+"feats": {},
+"cabeza": 2,
+"rel": "mark"
+},
+{
+"id": 2,
+"forma": "llovía",
+"lema": "llover",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Imp",
+"VerbForm": "Fin"
+},
+"cabeza": 6,
+"rel": "advcl"
+},
+{
+"id": 3,
+"forma": ",",
+"lema": ",",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Comm"
+},
+"cabeza": 2,
+"rel": "punct"
+},
+{
+"id": 4,
+"forma": "los",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Masc",
+"Number": "Plur",
+"PronType": "Art"
+},
+"cabeza": 5,
+"rel": "det"
+},
+{
+"id": 5,
+"forma": "niños",
+"lema": "niño",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Plur"
+},
+"cabeza": 6,
+"rel": "nsubj"
+},
+{
+"id": 6,
+"forma": "siguieron",
+"lema": "seguir",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Plur",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 7,
+"forma": "jugando",
+"lema": "jugar",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Ger"
+},
+"cabeza": 6,
+"rel": "xcomp"
+},
+{
+"id": 8,
+"forma": "en",
+"lema": "en",
+"upos": "ADP",
+"feats": {},
+"cabeza": 10,
+"rel": "case"
+},
+{
+"id": 9,
+"forma": "el",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Masc",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 10,
+"rel": "det"
+},
+{
+"id": 10,
+"forma": "parque",
+"lema": "parque",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 7,
+"rel": "obl"
+},
+{
+"id": 11,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 6,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "¿A quién le regalaste las flores?",
+"tokens": [
+{
+"id": 1,
+"forma": "¿",
+"lema": "¿",
+"upos": "PUNCT",
+"feats": {
+"PunctSide": "Ini",
+"PunctType": "Qest"
+},
+"cabeza": 5,
+"rel": "punct"
+},
+{
+"id": 2,
+"forma": "A",
+"lema": "a",
+"upos": "ADP",
+"feats": {},
+"cabeza": 3,
+"rel": "case"
+},
+{
+"id": 3,
+"forma": "quién",
+"lema": "quién",
+"upos": "PRON",
+"feats": {
+"Number": "Sing",
+"PronType": "Int"
+},
+"cabeza": 5,
+"rel": "obl:arg"
+},
+{
+"id": 4,
+"forma": "le",
+"lema": "él",
+"upos": "PRON",
+"feats": {
+"Case": "Dat",
+"Number": "Sing",
+"Person": "3",
+"PronType": "Prs"
+},
+"cabeza": 5,
+"rel": "obl:arg"
+},
+{
+"id": 5,
+"forma": "regalaste",
+"lema": "regalar",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "1",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 6,
+"forma": "las",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Fem",
+"Number": "Plur",
+"PronType": "Art"
+},
+"cabeza": 7,
+"rel": "det"
+},
+{
+"id": 7,
+"forma": "flores",
+"lema": "flor",
+"upos": "NOUN",
+"feats": {
+"Gender": "Fem",
+"Number": "Plur"
+},
+"cabeza": 5,
+"rel": "obj"
+},
+{
+"id": 8,
+"forma": "?",
+"lema": "?",
+"upos": "PUNCT",
+"feats": {
+"PunctSide": "Fin",
+"PunctType": "Qest"
+},
+"cabeza": 5,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Nunca he visto una película tan aburrida.",
+"tokens": [
+{
+"id": 1,
+"forma": "Nunca",
+"lema": "nunca",
+"upos": "ADV",
+"feats": {},
+"cabeza": 3,
+"rel": "advmod"
+},
+{
+"id": 2,
+"forma": "he",
+"lema": "haber",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "1",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 3,
+"rel": "aux"
+},
+{
+"id": 3,
+"forma": "visto",
+"lema": "ver",
+"upos": "VERB",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing",
+"Tense": "Past",
+"VerbForm": "Part"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": "una",
+"lema": "uno",
+"upos": "DET",
+"feats": {
+"Definite": "Ind",
+"Gender": "Fem",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 5,
+"rel": "det"
+},
+{
+"id": 5,
+"forma": "película",
+"lema": "película",
+"upos": "NOUN",
+"feats": {
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "obj"
+},
+{
+"id": 6,
+"forma": "tan",
+"lema": "tanto",
+"upos": "ADV",
+"feats": {},
+"cabeza": 7,
+"rel": "advmod"
+},
+{
+"id": 7,
+"forma": "aburrida",
+"lema": "aburrido",
+"upos": "ADJ",
+"feats": {
+"Gender": "Fem",
+"Number": "Sing",
+"VerbForm": "Part"
+},
+"cabeza": 5,
+"rel": "amod"
+},
+{
+"id": 8,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Me duele la cabeza.",
+"tokens": [
+{
+"id": 1,
+"forma": "Me",
+"lema": "yo",
+"upos": "PRON",
+"feats": {
+"Case": "Dat",
+"Number": "Sing",
+"Person": "1",
+"PrepCase": "Npr",
+"PronType": "Prs"
+},
+"cabeza": 2,
+"rel": "obl:arg"
+},
+{
+"id": 2,
+"forma": "duele",
+"lema": "doler",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "la",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Fem",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 4,
+"rel": "det"
+},
+{
+"id": 4,
+"forma": "cabeza",
+"lema": "cabeza",
+"upos": "NOUN",
+"feats": {
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "nsubj"
+},
+{
+"id": 5,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Los libros que me prestaste están sobre la mesa.",
+"tokens": [
+{
+"id": 1,
+"forma": "Los",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Masc",
+"Number": "Plur",
+"PronType": "Art"
+},
+"cabeza": 2,
+"rel": "det"
+},
+{
+"id": 2,
+"forma": "libros",
+"lema": "libro",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Plur"
+},
+"cabeza": 6,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "que",
+"lema": "que",
+"upos": "PRON",
+"feats": {
+"PronType": "Rel"
+},
+"cabeza": 5,
+"rel": "nsubj"
+},
+{
+"id": 4,
+"forma": "me",
+"lema": "yo",
+"upos": "PRON",
+"feats": {
+"Case": "Dat",
+"Number": "Sing",
+"Person": "1",
+"PrepCase": "Npr",
+"PronType": "Prs"
+},
+"cabeza": 5,
+"rel": "obl:arg"
+},
+{
+"id": 5,
+"forma": "prestaste",
+"lema": "prestar",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "1",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 2,
+"rel": "acl:relcl"
+},
+{
+"id": 6,
+"forma": "están",
+"lema": "estar",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Plur",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 7,
+"forma": "sobre",
+"lema": "sobre",
+"upos": "ADP",
+"feats": {},
+"cabeza": 9,
+"rel": "case"
+},
+{
+"id": 8,
+"forma": "la",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Fem",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 9,
+"rel": "det"
+},
+{
+"id": 9,
+"forma": "mesa",
+"lema": "mesa",
+"upos": "NOUN",
+"feats": {
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 6,
+"rel": "obl"
+},
+{
+"id": 10,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 6,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Pedro y Ana se casaron en mayo.",
+"tokens": [
+{
+"id": 1,
+"forma": "Pedro",
+"lema": "pedro",
+"upos": "PROPN",
+"feats": {},
+"cabeza": 5,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "y",
+"lema": "y",
+"upos": "CCONJ",
+"feats": {},
+"cabeza": 3,
+"rel": "cc"
+},
+{
+"id": 3,
+"forma": "Ana",
+"lema": "ana",
+"upos": "PROPN",
+"feats": {},
+"cabeza": 1,
+"rel": "conj"
+},
+{
+"id": 4,
+"forma": "se",
+"lema": "él",
+"upos": "PRON",
+"feats": {
+"Case": "Acc",
+"Person": "3",
+"PrepCase": "Npr",
+"PronType": "Prs",
+"Reflex": "Yes"
+},
+"cabeza": 5,
+"rel": "expl:pv"
+},
+{
+"id": 5,
+"forma": "casaron",
+"lema": "casar",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Plur",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 6,
+"forma": "en",
+"lema": "en",
+"upos": "ADP",
+"feats": {},
+"cabeza": 7,
+"rel": "case"
+},
+{
+"id": 7,
+"forma": "mayo",
+"lema": "mayo",
+"upos": "NOUN",
+"feats": {},
+"cabeza": 5,
+"rel": "obl"
+},
+{
+"id": 8,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 5,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "¿Por qué no vino tu primo a la fiesta?",
+"tokens": [
+{
+"id": 1,
+"forma": "¿",
+"lema": "¿",
+"upos": "PUNCT",
+"feats": {
+"PunctSide": "Ini",
+"PunctType": "Qest"
+},
+"cabeza": 5,
+"rel": "punct"
+},
+{
+"id": 2,
+"forma": "Por",
+"lema": "por",
+"upos": "ADP",
+"feats": {},
+"cabeza": 3,
+"rel": "case"
+},
+{
+"id": 3,
+"forma": "qué",
+"lema": "qué",
+"upos": "PRON",
+"feats": {
+"Number": "Sing",
+"PronType": "Int"
+},
+"cabeza": 5,
+"rel": "obl"
+},
+{
+"id": 4,
+"forma": "no",
+"lema": "no",
+"upos": "ADV",
+"feats": {
+"Polarity": "Neg"
+},
+"cabeza": 5,
+"rel": "advmod"
+},
+{
+"id": 5,
+"forma": "vino",
+"lema": "venir",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 6,
+"forma": "tu",
+"lema": "tu",
+"upos": "DET",
+"feats": {
+"Number": "Sing",
+"Number[psor]": "Sing",
+"Person": "2",
+"Poss": "Yes",
+"PronType": "Prs"
+},
+"cabeza": 7,
+"rel": "det"
+},
+{
+"id": 7,
+"forma": "primo",
+"lema": "primo",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 5,
+"rel": "nsubj"
+},
+{
+"id": 8,
+"forma": "a",
+"lema": "a",
+"upos": "ADP",
+"feats": {},
+"cabeza": 10,
+"rel": "case"
+},
+{
+"id": 9,
+"forma": "la",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Fem",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 10,
+"rel": "det"
+},
+{
+"id": 10,
+"forma": "fiesta",
+"lema": "fiesta",
+"upos": "NOUN",
+"feats": {
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 5,
+"rel": "obl"
+},
+{
+"id": 11,
+"forma": "?",
+"lema": "?",
+"upos": "PUNCT",
+"feats": {
+"PunctSide": "Fin",
+"PunctType": "Qest"
+},
+"cabeza": 5,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "El profesor quiere que los alumnos lean más.",
+"tokens": [
+{
+"id": 1,
+"forma": "El",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Masc",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 2,
+"rel": "det"
+},
+{
+"id": 2,
+"forma": "profesor",
+"lema": "profesor",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "quiere",
+"lema": "querer",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": "que",
+"lema": "que",
+"upos": "SCONJ",
+"feats": {},
+"cabeza": 7,
+"rel": "mark"
+},
+{
+"id": 5,
+"forma": "los",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Masc",
+"Number": "Plur",
+"PronType": "Art"
+},
+"cabeza": 6,
+"rel": "det"
+},
+{
+"id": 6,
+"forma": "alumnos",
+"lema": "alumno",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Plur"
+},
+"cabeza": 7,
+"rel": "nsubj"
+},
+{
+"id": 7,
+"forma": "lean",
+"lema": "leer",
+"upos": "VERB",
+"feats": {
+"Mood": "Sub",
+"Number": "Plur",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 3,
+"rel": "ccomp"
+},
+{
+"id": 8,
+"forma": "más",
+"lema": "más",
+"upos": "ADV",
+"feats": {
+"Degree": "Cmp"
+},
+"cabeza": 7,
+"rel": "advmod"
+},
+{
+"id": 9,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Al salir de casa, Marta olvidó las llaves.",
+"tokens": [
+{
+"id": 1,
+"forma": "A",
+"lema": "a",
+"upos": "ADP",
+"feats": {},
+"cabeza": 3,
+"rel": "mark"
+},
+{
+"id": 2,
+"forma": "el",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing",
+"PronType": "Dem"
+},
+"cabeza": 3,
+"rel": "det"
+},
+{
+"id": 3,
+"forma": "salir",
+"lema": "salir",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Inf"
+},
+"cabeza": 8,
+"rel": "advcl"
+},
+{
+"id": 4,
+"forma": "de",
+"lema": "de",
+"upos": "ADP",
+"feats": {},
+"cabeza": 5,
+"rel": "case"
+},
+{
+"id": 5,
+"forma": "casa",
+"lema": "casa",
+"upos": "NOUN",
+"feats": {
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "obl"
+},
+{
+"id": 6,
+"forma": ",",
+"lema": ",",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Comm"
+},
+"cabeza": 3,
+"rel": "punct"
+},
+{
+"id": 7,
+"forma": "Marta",
+"lema": "marta",
+"upos": "PROPN",
+"feats": {},
+"cabeza": 8,
+"rel": "nsubj"
+},
+{
+"id": 8,
+"forma": "olvidó",
+"lema": "olvidar",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 9,
+"forma": "las",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Fem",
+"Number": "Plur",
+"PronType": "Art"
+},
+"cabeza": 10,
+"rel": "det"
+},
+{
+"id": 10,
+"forma": "llaves",
+"lema": "llave",
+"upos": "NOUN",
+"feats": {
+"Gender": "Fem",
+"Number": "Plur"
+},
+"cabeza": 8,
+"rel": "obj"
+},
+{
+"id": 11,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 8,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Estoy buscando un piso barato cerca del centro.",
+"tokens": [
+{
+"id": 1,
+"forma": "Estoy",
+"lema": "estar",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "1",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 2,
+"rel": "aux"
+},
+{
+"id": 2,
+"forma": "buscando",
+"lema": "buscar",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Ger"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "un",
+"lema": "uno",
+"upos": "DET",
+"feats": {
+"Definite": "Ind",
+"Gender": "Masc",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 4,
+"rel": "det"
+},
+{
+"id": 4,
+"forma": "piso",
+"lema": "piso",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "obj"
+},
+{
+"id": 5,
+"forma": "barato",
+"lema": "barato",
+"upos": "ADJ",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "amod"
+},
+{
+"id": 6,
+"forma": "cerca",
+"lema": "cerca",
+"upos": "ADV",
+"feats": {},
+"cabeza": 9,
+"rel": "case"
+},
+{
+"id": 7,
+"forma": "de",
+"lema": "de",
+"upos": "ADP",
+"feats": {},
+"cabeza": 6,
+"rel": "fixed"
+},
+{
+"id": 8,
+"forma": "el",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Masc",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 9,
+"rel": "det"
+},
+{
+"id": 9,
+"forma": "centro",
+"lema": "centro",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "obl"
+},
+{
+"id": 10,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "La carta que escribió el poeta fue encontrada en un cajón.",
+"tokens": [
+{
+"id": 1,
+"forma": "La",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Fem",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 2,
+"rel": "det"
+},
+{
+"id": 2,
+"forma": "carta",
+"lema": "carta",
+"upos": "NOUN",
+"feats": {
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 8,
+"rel": "nsubj:pass"
+},
+{
+"id": 3,
+"forma": "que",
+"lema": "que",
+"upos": "PRON",
+"feats": {
+"PronType": "Rel"
+},
+"cabeza": 4,
+"rel": "obj"
+},
+{
+"id": 4,
+"forma": "escribió",
+"lema": "escribir",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 2,
+"rel": "acl:relcl"
+},
+{
+"id": 5,
+"forma": "el",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Masc",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 6,
+"rel": "det"
+},
+{
+"id": 6,
+"forma": "poeta",
+"lema": "poeta",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "nsubj"
+},
+{
+"id": 7,
+"forma": "fue",
+"lema": "ser",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 8,
+"rel": "aux:pass"
+},
+{
+"id": 8,
+"forma": "encontrada",
+"lema": "encontrar",
+"upos": "VERB",
+"feats": {
+"Gender": "Fem",
+"Number": "Sing",
+"Tense": "Past",
+"VerbForm": "Part"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 9,
+"forma": "en",
+"lema": "en",
+"upos": "ADP",
+"feats": {},
+"cabeza": 11,
+"rel": "case"
+},
+{
+"id": 10,
+"forma": "un",
+"lema": "uno",
+"upos": "DET",
+"feats": {
+"Definite": "Ind",
+"Gender": "Masc",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 11,
+"rel": "det"
+},
+{
+"id": 11,
+"forma": "cajón",
+"lema": "cajón",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 8,
+"rel": "obl"
+},
+{
+"id": 12,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 8,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Se lo dije a tu hermano.",
+"tokens": [
+{
+"id": 1,
+"forma": "Se",
+"lema": "él",
+"upos": "PRON",
+"feats": {
+"Case": "Acc,Dat",
+"Person": "3",
+"PrepCase": "Npr",
+"PronType": "Prs",
+"Reflex": "Yes"
+},
+"cabeza": 3,
+"rel": "expl:pv"
+},
+{
+"id": 2,
+"forma": "lo",
+"lema": "él",
+"upos": "PRON",
+"feats": {
+"Case": "Acc",
+"Gender": "Masc",
+"Number": "Sing",
+"Person": "3",
+"PrepCase": "Npr",
+"PronType": "Prs"
+},
+"cabeza": 3,
+"rel": "obj"
+},
+{
+"id": 3,
+"forma": "dije",
+"lema": "decir",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "1",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": "a",
+"lema": "a",
+"upos": "ADP",
+"feats": {},
+"cabeza": 6,
+"rel": "case"
+},
+{
+"id": 5,
+"forma": "tu",
+"lema": "tu",
+"upos": "DET",
+"feats": {
+"Number": "Sing",
+"Number[psor]": "Sing",
+"Person": "2",
+"Poss": "Yes",
+"PronType": "Prs"
+},
+"cabeza": 6,
+"rel": "det"
+},
+{
+"id": 6,
+"forma": "hermano",
+"lema": "hermano",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "obl:arg"
+},
+{
+"id": 7,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "No creo que haya nadie en la oficina.",
+"tokens": [
+{
+"id": 1,
+"forma": "No",
+"lema": "no",
+"upos": "ADV",
+"feats": {
+"Polarity": "Neg"
+},
+"cabeza": 2,
+"rel": "advmod"
+},
+{
+"id": 2,
+"forma": "creo",
+"lema": "creer",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "1",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "que",
+"lema": "que",
+"upos": "SCONJ",
+"feats": {},
+"cabeza": 4,
+"rel": "mark"
+},
+{
+"id": 4,
+"forma": "haya",
+"lema": "haber",
+"upos": "VERB",
+"feats": {
+"Mood": "Sub",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 2,
+"rel": "ccomp"
+},
+{
+"id": 5,
+"forma": "nadie",
+"lema": "nadie",
+"upos": "PRON",
+"feats": {
+"Number": "Sing",
+"PronType": "Neg"
+},
+"cabeza": 4,
+"rel": "obj"
+},
+{
+"id": 6,
+"forma": "en",
+"lema": "en",
+"upos": "ADP",
+"feats": {},
+"cabeza": 8,
+"rel": "case"
+},
+{
+"id": 7,
+"forma": "la",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Fem",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 8,
+"rel": "det"
+},
+{
+"id": 8,
+"forma": "oficina",
+"lema": "oficina",
+"upos": "NOUN",
+"feats": {
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "obl"
+},
+{
+"id": 9,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Comer fruta es bueno para la salud.",
+"tokens": [
+{
+"id": 1,
+"forma": "Comer",
+"lema": "comer",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Inf"
+},
+"cabeza": 4,
+"rel": "csubj"
+},
+{
+"id": 2,
+"forma": "fruta",
+"lema": "fruta",
+"upos": "NOUN",
+"feats": {
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 1,
+"rel": "obj"
+},
+{
+"id": 3,
+"forma": "es",
+"lema": "ser",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 4,
+"rel": "cop"
+},
+{
+"id": 4,
+"forma": "bueno",
+"lema": "buen",
+"upos": "ADJ",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 5,
+"forma": "para",
+"lema": "para",
+"upos": "ADP",
+"feats": {},
+"cabeza": 7,
+"rel": "case"
+},
+{
+"id": 6,
+"forma": "la",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Fem",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 7,
+"rel": "det"
+},
+{
+"id": 7,
+"forma": "salud",
+"lema": "salud",
+"upos": "NOUN",
+"feats": {
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "nmod"
+},
+{
+"id": 8,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 4,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Vimos a los vecinos bailando en la calle.",
+"tokens": [
+{
+"id": 1,
+"forma": "Vimos",
+"lema": "ver",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Plur",
+"Person": "1",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 2,
+"forma": "a",
+"lema": "a",
+"upos": "ADP",
+"feats": {},
+"cabeza": 4,
+"rel": "case"
+},
+{
+"id": 3,
+"forma": "los",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Masc",
+"Number": "Plur",
+"PronType": "Art"
+},
+"cabeza": 4,
+"rel": "det"
+},
+{
+"id": 4,
+"forma": "vecinos",
+"lema": "vecino",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Plur"
+},
+"cabeza": 1,
+"rel": "obj"
+},
+{
+"id": 5,
+"forma": "bailando",
+"lema": "bailar",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Ger"
+},
+"cabeza": 1,
+"rel": "advcl"
+},
+{
+"id": 6,
+"forma": "en",
+"lema": "en",
+"upos": "ADP",
+"feats": {},
+"cabeza": 8,
+"rel": "case"
+},
+{
+"id": 7,
+"forma": "la",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Fem",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 8,
+"rel": "det"
+},
+{
+"id": 8,
+"forma": "calle",
+"lema": "calle",
+"upos": "NOUN",
+"feats": {
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 5,
+"rel": "obl"
+},
+{
+"id": 9,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 1,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "¿Cuántos idiomas habla tu jefa?",
+"tokens": [
+{
+"id": 1,
+"forma": "¿",
+"lema": "¿",
+"upos": "PUNCT",
+"feats": {
+"PunctSide": "Ini",
+"PunctType": "Qest"
+},
+"cabeza": 4,
+"rel": "punct"
+},
+{
+"id": 2,
+"forma": "Cuántos",
+"lema": "cuánto",
+"upos": "DET",
+"feats": {
+"Gender": "Masc",
+"Number": "Plur",
+"PronType": "Int"
+},
+"cabeza": 3,
+"rel": "det"
+},
+{
+"id": 3,
+"forma": "idiomas",
+"lema": "idioma",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Plur"
+},
+"cabeza": 4,
+"rel": "obj"
+},
+{
+"id": 4,
+"forma": "habla",
+"lema": "hablar",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 5,
+"forma": "tu",
+"lema": "tu",
+"upos": "DET",
+"feats": {
+"Number": "Sing",
+"Number[psor]": "Sing",
+"Person": "2",
+"Poss": "Yes",
+"PronType": "Prs"
+},
+"cabeza": 6,
+"rel": "det"
+},
+{
+"id": 6,
+"forma": "jefa",
+"lema": "jefa",
+"upos": "NOUN",
+"feats": {
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "nsubj"
+},
+{
+"id": 7,
+"forma": "?",
+"lema": "?",
+"upos": "PUNCT",
+"feats": {
+"PunctSide": "Fin",
+"PunctType": "Qest"
+},
+"cabeza": 4,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Si tuviera dinero, compraría un coche nuevo.",
+"tokens": [
+{
+"id": 1,
+"forma": "Si",
+"lema": "si",
+"upos": "SCONJ",
+"feats": {},
+"cabeza": 2,
+"rel": "mark"
+},
+{
+"id": 2,
+"forma": "tuviera",
+"lema": "tener",
+"upos": "VERB",
+"feats": {
+"Mood": "Sub",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Imp",
+"VerbForm": "Fin"
+},
+"cabeza": 5,
+"rel": "advcl"
+},
+{
+"id": 3,
+"forma": "dinero",
+"lema": "dinero",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "obj"
+},
+{
+"id": 4,
+"forma": ",",
+"lema": ",",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Comm"
+},
+"cabeza": 2,
+"rel": "punct"
+},
+{
+"id": 5,
+"forma": "compraría",
+"lema": "comprar",
+"upos": "VERB",
+"feats": {
+"Mood": "Cnd",
+"Number": "Sing",
+"Person": "3",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 6,
+"forma": "un",
+"lema": "uno",
+"upos": "DET",
+"feats": {
+"Definite": "Ind",
+"Gender": "Masc",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 7,
+"rel": "det"
+},
+{
+"id": 7,
+"forma": "coche",
+"lema": "coche",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 5,
+"rel": "obj"
+},
+{
+"id": 8,
+"forma": "nuevo",
+"lema": "nuevo",
+"upos": "ADJ",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 7,
+"rel": "amod"
+},
+{
+"id": 9,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 5,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "El perro negro del vecino ladra todas las noches.",
+"tokens": [
+{
+"id": 1,
+"forma": "El",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Masc",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 2,
+"rel": "det"
+},
+{
+"id": 2,
+"forma": "perro",
+"lema": "perro",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 7,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "negro",
+"lema": "negro",
+"upos": "ADJ",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "amod"
+},
+{
+"id": 4,
+"forma": "de",
+"lema": "de",
+"upos": "ADP",
+"feats": {},
+"cabeza": 6,
+"rel": "case"
+},
+{
+"id": 5,
+"forma": "el",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Masc",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 6,
+"rel": "det"
+},
+{
+"id": 6,
+"forma": "vecino",
+"lema": "vecino",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "nmod"
+},
+{
+"id": 7,
+"forma": "ladra",
+"lema": "ladrar",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 8,
+"forma": "todas",
+"lema": "todo",
+"upos": "DET",
+"feats": {
+"Gender": "Fem",
+"Number": "Plur",
+"PronType": "Tot"
+},
+"cabeza": 10,
+"rel": "det"
+},
+{
+"id": 9,
+"forma": "las",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Fem",
+"Number": "Plur",
+"PronType": "Art"
+},
+"cabeza": 10,
+"rel": "det"
+},
+{
+"id": 10,
+"forma": "noches",
+"lema": "noche",
+"upos": "NOUN",
+"feats": {
+"Gender": "Fem",
+"Number": "Plur"
+},
+"cabeza": 7,
+"rel": "obl"
+},
+{
+"id": 11,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 7,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Ese vino me lo recomendó un amigo.",
+"tokens": [
+{
+"id": 1,
+"forma": "Ese",
+"lema": "ese",
+"upos": "DET",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing",
+"PronType": "Dem"
+},
+"cabeza": 2,
+"rel": "det"
+},
+{
+"id": 2,
+"forma": "vino",
+"lema": "vino",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 5,
+"rel": "obl:arg"
+},
+{
+"id": 3,
+"forma": "me",
+"lema": "yo",
+"upos": "PRON",
+"feats": {
+"Case": "Dat",
+"Number": "Sing",
+"Person": "1",
+"PrepCase": "Npr",
+"PronType": "Prs"
+},
+"cabeza": 5,
+"rel": "obl:arg"
+},
+{
+"id": 4,
+"forma": "lo",
+"lema": "él",
+"upos": "PRON",
+"feats": {
+"Case": "Acc",
+"Gender": "Masc",
+"Number": "Sing",
+"Person": "3",
+"PrepCase": "Npr",
+"PronType": "Prs"
+},
+"cabeza": 5,
+"rel": "obj"
+},
+{
+"id": 5,
+"forma": "recomendó",
+"lema": "recomendar",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 6,
+"forma": "un",
+"lema": "uno",
+"upos": "DET",
+"feats": {
+"Definite": "Ind",
+"Gender": "Masc",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 7,
+"rel": "det"
+},
+{
+"id": 7,
+"forma": "amigo",
+"lema": "amigo",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 5,
+"rel": "nsubj"
+},
+{
+"id": 8,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 5,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Dicen que el tren llegará tarde.",
+"tokens": [
+{
+"id": 1,
+"forma": "Dicen",
+"lema": "decir",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Plur",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 2,
+"forma": "que",
+"lema": "que",
+"upos": "SCONJ",
+"feats": {},
+"cabeza": 5,
+"rel": "mark"
+},
+{
+"id": 3,
+"forma": "el",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Masc",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 4,
+"rel": "det"
+},
+{
+"id": 4,
+"forma": "tren",
+"lema": "tren",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 5,
+"rel": "nsubj"
+},
+{
+"id": 5,
+"forma": "llegará",
+"lema": "llegar",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Fut",
+"VerbForm": "Fin"
+},
+"cabeza": 1,
+"rel": "ccomp"
+},
+{
+"id": 6,
+"forma": "tarde",
+"lema": "tarde",
+"upos": "ADV",
+"feats": {},
+"cabeza": 5,
+"rel": "advmod"
+},
+{
+"id": 7,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 1,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Juan, María y Luis viajaron a Perú.",
+"tokens": [
+{
+"id": 1,
+"forma": "Juan",
+"lema": "juan",
+"upos": "PROPN",
+"feats": {},
+"cabeza": 6,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": ",",
+"lema": ",",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Comm"
+},
+"cabeza": 3,
+"rel": "punct"
+},
+{
+"id": 3,
+"forma": "María",
+"lema": "maría",
+"upos": "PROPN",
+"feats": {},
+"cabeza": 1,
+"rel": "conj"
+},
+{
+"id": 4,
+"forma": "y",
+"lema": "y",
+"upos": "CCONJ",
+"feats": {},
+"cabeza": 5,
+"rel": "cc"
+},
+{
+"id": 5,
+"forma": "Luis",
+"lema": "luis",
+"upos": "PROPN",
+"feats": {},
+"cabeza": 1,
+"rel": "conj"
+},
+{
+"id": 6,
+"forma": "viajaron",
+"lema": "viajar",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Plur",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 7,
+"forma": "a",
+"lema": "a",
+"upos": "ADP",
+"feats": {},
+"cabeza": 8,
+"rel": "case"
+},
+{
+"id": 8,
+"forma": "Perú",
+"lema": "perú",
+"upos": "PROPN",
+"feats": {},
+"cabeza": 6,
+"rel": "obl"
+},
+{
+"id": 9,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 6,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Era una noche oscura y fría.",
+"tokens": [
+{
+"id": 1,
+"forma": "Era",
+"lema": "ser",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Imp",
+"VerbForm": "Fin"
+},
+"cabeza": 3,
+"rel": "cop"
+},
+{
+"id": 2,
+"forma": "una",
+"lema": "uno",
+"upos": "DET",
+"feats": {
+"Definite": "Ind",
+"Gender": "Fem",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 3,
+"rel": "det"
+},
+{
+"id": 3,
+"forma": "noche",
+"lema": "noche",
+"upos": "NOUN",
+"feats": {
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": "oscura",
+"lema": "oscuro",
+"upos": "ADJ",
+"feats": {
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "amod"
+},
+{
+"id": 5,
+"forma": "y",
+"lema": "y",
+"upos": "CCONJ",
+"feats": {},
+"cabeza": 6,
+"rel": "cc"
+},
+{
+"id": 6,
+"forma": "fría",
+"lema": "frío",
+"upos": "ADJ",
+"feats": {
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "conj"
+},
+{
+"id": 7,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Hace mucho calor en verano.",
+"tokens": [
+{
+"id": 1,
+"forma": "Hace",
+"lema": "hacer",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 2,
+"forma": "mucho",
+"lema": "mucho",
+"upos": "DET",
+"feats": {
+"Gender": "Masc",
+"NumType": "Card",
+"Number": "Sing",
+"PronType": "Ind"
+},
+"cabeza": 3,
+"rel": "det"
+},
+{
+"id": 3,
+"forma": "calor",
+"lema": "calor",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 1,
+"rel": "obj"
+},
+{
+"id": 4,
+"forma": "en",
+"lema": "en",
+"upos": "ADP",
+"feats": {},
+"cabeza": 5,
+"rel": "case"
+},
+{
+"id": 5,
+"forma": "verano",
+"lema": "verano",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 1,
+"rel": "obl"
+},
+{
+"id": 6,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 1,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Te llamaré cuando termine de trabajar.",
+"tokens": [
+{
+"id": 1,
+"forma": "Te",
+"lema": "tú",
+"upos": "PRON",
+"feats": {
+"Case": "Dat",
+"Number": "Sing",
+"Person": "2",
+"PrepCase": "Npr",
+"PronType": "Prs"
+},
+"cabeza": 2,
+"rel": "expl:pv"
+},
+{
+"id": 2,
+"forma": "llamaré",
+"lema": "llamar",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "1",
+"Tense": "Fut",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "cuando",
+"lema": "cuando",
+"upos": "SCONJ",
+"feats": {},
+"cabeza": 4,
+"rel": "mark"
+},
+{
+"id": 4,
+"forma": "termine",
+"lema": "terminar",
+"upos": "VERB",
+"feats": {
+"Mood": "Sub",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 2,
+"rel": "advcl"
+},
+{
+"id": 5,
+"forma": "de",
+"lema": "de",
+"upos": "ADP",
+"feats": {},
+"cabeza": 6,
+"rel": "mark"
+},
+{
+"id": 6,
+"forma": "trabajar",
+"lema": "trabajar",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Inf"
+},
+"cabeza": 4,
+"rel": "xcomp"
+},
+{
+"id": 7,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "La chica alta de pelo rubio es mi prima.",
+"tokens": [
+{
+"id": 1,
+"forma": "La",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Fem",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 2,
+"rel": "det"
+},
+{
+"id": 2,
+"forma": "chica",
+"lema": "chica",
+"upos": "NOUN",
+"feats": {
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 9,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "alta",
+"lema": "alto",
+"upos": "ADJ",
+"feats": {
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "amod"
+},
+{
+"id": 4,
+"forma": "de",
+"lema": "de",
+"upos": "ADP",
+"feats": {},
+"cabeza": 5,
+"rel": "case"
+},
+{
+"id": 5,
+"forma": "pelo",
+"lema": "pelo",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "nmod"
+},
+{
+"id": 6,
+"forma": "rubio",
+"lema": "rubio",
+"upos": "ADJ",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 5,
+"rel": "amod"
+},
+{
+"id": 7,
+"forma": "es",
+"lema": "ser",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 9,
+"rel": "cop"
+},
+{
+"id": 8,
+"forma": "mi",
+"lema": "mi",
+"upos": "DET",
+"feats": {
+"Number": "Sing",
+"Number[psor]": "Sing",
+"Person": "1",
+"Poss": "Yes",
+"PronType": "Prs"
+},
+"cabeza": 9,
+"rel": "det"
+},
+{
+"id": 9,
+"forma": "prima",
+"lema": "prima",
+"upos": "NOUN",
+"feats": {
+"Gender": "Fem",
+"Number": "Sing"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 10,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 9,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Debemos terminar el proyecto antes del viernes.",
+"tokens": [
+{
+"id": 1,
+"forma": "Debemos",
+"lema": "deber",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Plur",
+"Person": "1",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 2,
+"rel": "aux"
+},
+{
+"id": 2,
+"forma": "terminar",
+"lema": "terminar",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Inf"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "el",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Masc",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 4,
+"rel": "det"
+},
+{
+"id": 4,
+"forma": "proyecto",
+"lema": "proyecto",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "obj"
+},
+{
+"id": 5,
+"forma": "antes",
+"lema": "antes",
+"upos": "ADV",
+"feats": {},
+"cabeza": 2,
+"rel": "advmod"
+},
+{
+"id": 6,
+"forma": "de",
+"lema": "de",
+"upos": "ADP",
+"feats": {},
+"cabeza": 8,
+"rel": "case"
+},
+{
+"id": 7,
+"forma": "el",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Masc",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 8,
+"rel": "det"
+},
+{
+"id": 8,
+"forma": "viernes",
+"lema": "viernes",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 5,
+"rel": "obl"
+},
+{
+"id": 9,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "¿Dónde has puesto mis gafas?",
+"tokens": [
+{
+"id": 1,
+"forma": "¿",
+"lema": "¿",
+"upos": "PUNCT",
+"feats": {
+"PunctSide": "Ini",
+"PunctType": "Qest"
+},
+"cabeza": 4,
+"rel": "punct"
+},
+{
+"id": 2,
+"forma": "Dónde",
+"lema": "dónde",
+"upos": "ADV",
+"feats": {
+"PronType": "Int"
+},
+"cabeza": 4,
+"rel": "advmod"
+},
+{
+"id": 3,
+"forma": "has",
+"lema": "haber",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "2",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 4,
+"rel": "aux"
+},
+{
+"id": 4,
+"forma": "puesto",
+"lema": "poner",
+"upos": "VERB",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing",
+"Tense": "Past",
+"VerbForm": "Part"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 5,
+"forma": "mis",
+"lema": "mi",
+"upos": "DET",
+"feats": {
+"Number": "Plur",
+"Number[psor]": "Sing",
+"Person": "1",
+"Poss": "Yes",
+"PronType": "Prs"
+},
+"cabeza": 6,
+"rel": "det"
+},
+{
+"id": 6,
+"forma": "gafas",
+"lema": "gafas",
+"upos": "NOUN",
+"feats": {
+"Gender": "Fem",
+"Number": "Plur"
+},
+"cabeza": 4,
+"rel": "obj"
+},
+{
+"id": 7,
+"forma": "?",
+"lema": "?",
+"upos": "PUNCT",
+"feats": {
+"PunctSide": "Fin",
+"PunctType": "Qest"
+},
+"cabeza": 4,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Los turistas cansados volvieron al hotel.",
+"tokens": [
+{
+"id": 1,
+"forma": "Los",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Masc",
+"Number": "Plur",
+"PronType": "Art"
+},
+"cabeza": 2,
+"rel": "det"
+},
+{
+"id": 2,
+"forma": "turistas",
+"lema": "turista",
+"upos": "NOUN",
+"feats": {
+"Number": "Plur"
+},
+"cabeza": 4,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "cansados",
+"lema": "cansado",
+"upos": "ADJ",
+"feats": {
+"Gender": "Masc",
+"Number": "Plur",
+"VerbForm": "Part"
+},
+"cabeza": 2,
+"rel": "amod"
+},
+{
+"id": 4,
+"forma": "volvieron",
+"lema": "volver",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Plur",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 5,
+"forma": "a",
+"lema": "a",
+"upos": "ADP",
+"feats": {},
+"cabeza": 7,
+"rel": "case"
+},
+{
+"id": 6,
+"forma": "el",
+"lema": "el",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"Gender": "Masc",
+"Number": "Sing",
+"PronType": "Art"
+},
+"cabeza": 7,
+"rel": "det"
+},
+{
+"id": 7,
+"forma": "hotel",
+"lema": "hotel",
+"upos": "NOUN",
+"feats": {
+"Gender": "Masc",
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "obl"
+},
+{
+"id": 8,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {
+"PunctType": "Peri"
+},
+"cabeza": 4,
+"rel": "punct"
+}
+]
+}
+]

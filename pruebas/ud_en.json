@@ -1,0 +1,5582 @@
+[
+{
+"oracion": "What did Mary buy yesterday?",
+"tokens": [
+{
+"id": 1,
+"forma": "What",
+"lema": "what",
+"upos": "PRON",
+"feats": {
+"PronType": "Int"
+},
+"cabeza": 4,
+"rel": "obj"
+},
+{
+"id": 2,
+"forma": "did",
+"lema": "do",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 4,
+"rel": "aux"
+},
+{
+"id": 3,
+"forma": "Mary",
+"lema": "mary",
+"upos": "PROPN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "nsubj"
+},
+{
+"id": 4,
+"forma": "buy",
+"lema": "buy",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Inf"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 5,
+"forma": "yesterday",
+"lema": "yesterday",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "obl:unmarked"
+},
+{
+"id": 6,
+"forma": "?",
+"lema": "?",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 4,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "The boy who I met has not eaten the apple.",
+"tokens": [
+{
+"id": 1,
+"forma": "The",
+"lema": "the",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"PronType": "Art"
+},
+"cabeza": 2,
+"rel": "det"
+},
+{
+"id": 2,
+"forma": "boy",
+"lema": "boy",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 8,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "who",
+"lema": "who",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"PronType": "Rel"
+},
+"cabeza": 5,
+"rel": "obj"
+},
+{
+"id": 4,
+"forma": "I",
+"lema": "i",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Sing",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 5,
+"rel": "nsubj"
+},
+{
+"id": 5,
+"forma": "met",
+"lema": "meet",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "1",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 2,
+"rel": "acl:relcl"
+},
+{
+"id": 6,
+"forma": "has",
+"lema": "have",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 8,
+"rel": "aux"
+},
+{
+"id": 7,
+"forma": "not",
+"lema": "not",
+"upos": "PART",
+"feats": {
+"Polarity": "Neg"
+},
+"cabeza": 8,
+"rel": "advmod"
+},
+{
+"id": 8,
+"forma": "eaten",
+"lema": "eat",
+"upos": "VERB",
+"feats": {
+"Tense": "Past",
+"VerbForm": "Part"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 9,
+"forma": "the",
+"lema": "the",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"PronType": "Art"
+},
+"cabeza": 10,
+"rel": "det"
+},
+{
+"id": 10,
+"forma": "apple",
+"lema": "apple",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 8,
+"rel": "obj"
+},
+{
+"id": 11,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 8,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "John seems to be tired.",
+"tokens": [
+{
+"id": 1,
+"forma": "John",
+"lema": "john",
+"upos": "PROPN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "seems",
+"lema": "seem",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "to",
+"lema": "to",
+"upos": "PART",
+"feats": {},
+"cabeza": 5,
+"rel": "mark"
+},
+{
+"id": 4,
+"forma": "be",
+"lema": "be",
+"upos": "AUX",
+"feats": {
+"VerbForm": "Inf"
+},
+"cabeza": 5,
+"rel": "cop"
+},
+{
+"id": 5,
+"forma": "tired",
+"lema": "tired",
+"upos": "ADJ",
+"feats": {
+"Degree": "Pos"
+},
+"cabeza": 2,
+"rel": "xcomp"
+},
+{
+"id": 6,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "She wants him to leave.",
+"tokens": [
+{
+"id": 1,
+"forma": "She",
+"lema": "she",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Gender": "Fem",
+"Number": "Sing",
+"Person": "3",
+"PronType": "Prs"
+},
+"cabeza": 2,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "wants",
+"lema": "want",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "him",
+"lema": "he",
+"upos": "PRON",
+"feats": {
+"Case": "Acc",
+"Gender": "Masc",
+"Number": "Sing",
+"Person": "3",
+"PronType": "Prs"
+},
+"cabeza": 2,
+"rel": "obj"
+},
+{
+"id": 4,
+"forma": "to",
+"lema": "to",
+"upos": "PART",
+"feats": {},
+"cabeza": 5,
+"rel": "mark"
+},
+{
+"id": 5,
+"forma": "leave",
+"lema": "leave",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Inf"
+},
+"cabeza": 2,
+"rel": "xcomp"
+},
+{
+"id": 6,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "The book was written by Orwell.",
+"tokens": [
+{
+"id": 1,
+"forma": "The",
+"lema": "the",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"PronType": "Art"
+},
+"cabeza": 2,
+"rel": "det"
+},
+{
+"id": 2,
+"forma": "book",
+"lema": "book",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "nsubj:pass"
+},
+{
+"id": 3,
+"forma": "was",
+"lema": "be",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 4,
+"rel": "aux:pass"
+},
+{
+"id": 4,
+"forma": "written",
+"lema": "write",
+"upos": "VERB",
+"feats": {
+"Tense": "Past",
+"VerbForm": "Part",
+"Voice": "Pass"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 5,
+"forma": "by",
+"lema": "by",
+"upos": "ADP",
+"feats": {},
+"cabeza": 6,
+"rel": "case"
+},
+{
+"id": 6,
+"forma": "Orwell",
+"lema": "orwell",
+"upos": "PROPN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "obl:agent"
+},
+{
+"id": 7,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 4,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Who did you talk to?",
+"tokens": [
+{
+"id": 1,
+"forma": "Who",
+"lema": "who",
+"upos": "PRON",
+"feats": {
+"PronType": "Int"
+},
+"cabeza": 4,
+"rel": "obl"
+},
+{
+"id": 2,
+"forma": "did",
+"lema": "do",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "2",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 4,
+"rel": "aux"
+},
+{
+"id": 3,
+"forma": "you",
+"lema": "you",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Person": "2",
+"PronType": "Prs"
+},
+"cabeza": 4,
+"rel": "nsubj"
+},
+{
+"id": 4,
+"forma": "talk",
+"lema": "talk",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Inf"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 5,
+"forma": "to",
+"lema": "to",
+"upos": "ADP",
+"feats": {},
+"cabeza": 1,
+"rel": "case"
+},
+{
+"id": 6,
+"forma": "?",
+"lema": "?",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 4,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "What do you think that Mary bought?",
+"tokens": [
+{
+"id": 1,
+"forma": "What",
+"lema": "what",
+"upos": "PRON",
+"feats": {
+"PronType": "Int"
+},
+"cabeza": 4,
+"rel": "obj"
+},
+{
+"id": 2,
+"forma": "do",
+"lema": "do",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "2",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 4,
+"rel": "aux"
+},
+{
+"id": 3,
+"forma": "you",
+"lema": "you",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Person": "2",
+"PronType": "Prs"
+},
+"cabeza": 4,
+"rel": "nsubj"
+},
+{
+"id": 4,
+"forma": "think",
+"lema": "think",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Inf"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 5,
+"forma": "that",
+"lema": "that",
+"upos": "PRON",
+"feats": {
+"PronType": "Rel"
+},
+"cabeza": 7,
+"rel": "obj"
+},
+{
+"id": 6,
+"forma": "Mary",
+"lema": "mary",
+"upos": "PROPN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 7,
+"rel": "nsubj"
+},
+{
+"id": 7,
+"forma": "bought",
+"lema": "buy",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 4,
+"rel": "ccomp"
+},
+{
+"id": 8,
+"forma": "?",
+"lema": "?",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 4,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "There is a cat in the garden.",
+"tokens": [
+{
+"id": 1,
+"forma": "There",
+"lema": "there",
+"upos": "PRON",
+"feats": {
+"PronType": "Dem"
+},
+"cabeza": 2,
+"rel": "expl"
+},
+{
+"id": 2,
+"forma": "is",
+"lema": "be",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "a",
+"lema": "a",
+"upos": "DET",
+"feats": {
+"Definite": "Ind",
+"PronType": "Art"
+},
+"cabeza": 4,
+"rel": "det"
+},
+{
+"id": 4,
+"forma": "cat",
+"lema": "cat",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "nsubj"
+},
+{
+"id": 5,
+"forma": "in",
+"lema": "in",
+"upos": "ADP",
+"feats": {},
+"cabeza": 7,
+"rel": "case"
+},
+{
+"id": 6,
+"forma": "the",
+"lema": "the",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"PronType": "Art"
+},
+"cabeza": 7,
+"rel": "det"
+},
+{
+"id": 7,
+"forma": "garden",
+"lema": "garden",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "obl"
+},
+{
+"id": 8,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "John's sister doesn't like coffee.",
+"tokens": [
+{
+"id": 1,
+"forma": "John",
+"lema": "john",
+"upos": "PROPN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "nmod:poss"
+},
+{
+"id": 2,
+"forma": "'s",
+"lema": "'s",
+"upos": "PART",
+"feats": {},
+"cabeza": 1,
+"rel": "case"
+},
+{
+"id": 3,
+"forma": "sister",
+"lema": "sister",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 6,
+"rel": "nsubj"
+},
+{
+"id": 4,
+"forma": "does",
+"lema": "do",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 6,
+"rel": "aux"
+},
+{
+"id": 5,
+"forma": "n't",
+"lema": "not",
+"upos": "PART",
+"feats": {
+"Polarity": "Neg"
+},
+"cabeza": 6,
+"rel": "advmod"
+},
+{
+"id": 6,
+"forma": "like",
+"lema": "like",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Inf"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 7,
+"forma": "coffee",
+"lema": "coffee",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 6,
+"rel": "obj"
+},
+{
+"id": 8,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 6,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "He gave Mary a book and left.",
+"tokens": [
+{
+"id": 1,
+"forma": "He",
+"lema": "he",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Gender": "Masc",
+"Number": "Sing",
+"Person": "3",
+"PronType": "Prs"
+},
+"cabeza": 2,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "gave",
+"lema": "give",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "Mary",
+"lema": "mary",
+"upos": "PROPN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "iobj"
+},
+{
+"id": 4,
+"forma": "a",
+"lema": "a",
+"upos": "DET",
+"feats": {
+"Definite": "Ind",
+"PronType": "Art"
+},
+"cabeza": 5,
+"rel": "det"
+},
+{
+"id": 5,
+"forma": "book",
+"lema": "book",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "obj"
+},
+{
+"id": 6,
+"forma": "and",
+"lema": "and",
+"upos": "CCONJ",
+"feats": {},
+"cabeza": 7,
+"rel": "cc"
+},
+{
+"id": 7,
+"forma": "left",
+"lema": "leave",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 2,
+"rel": "conj"
+},
+{
+"id": 8,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Is she happy?",
+"tokens": [
+{
+"id": 1,
+"forma": "Is",
+"lema": "be",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 3,
+"rel": "cop"
+},
+{
+"id": 2,
+"forma": "she",
+"lema": "she",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Gender": "Fem",
+"Number": "Sing",
+"Person": "3",
+"PronType": "Prs"
+},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "happy",
+"lema": "happy",
+"upos": "ADJ",
+"feats": {
+"Degree": "Pos"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": "?",
+"lema": "?",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "The very old man quickly opened the door.",
+"tokens": [
+{
+"id": 1,
+"forma": "The",
+"lema": "the",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"PronType": "Art"
+},
+"cabeza": 4,
+"rel": "det"
+},
+{
+"id": 2,
+"forma": "very",
+"lema": "very",
+"upos": "ADJ",
+"feats": {
+"Degree": "Pos"
+},
+"cabeza": 4,
+"rel": "amod"
+},
+{
+"id": 3,
+"forma": "old",
+"lema": "old",
+"upos": "ADJ",
+"feats": {
+"Degree": "Pos"
+},
+"cabeza": 4,
+"rel": "amod"
+},
+{
+"id": 4,
+"forma": "man",
+"lema": "man",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 6,
+"rel": "nsubj"
+},
+{
+"id": 5,
+"forma": "quickly",
+"lema": "quickly",
+"upos": "ADV",
+"feats": {},
+"cabeza": 6,
+"rel": "advmod"
+},
+{
+"id": 6,
+"forma": "opened",
+"lema": "open",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 7,
+"forma": "the",
+"lema": "the",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"PronType": "Art"
+},
+"cabeza": 8,
+"rel": "det"
+},
+{
+"id": 8,
+"forma": "door",
+"lema": "door",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 6,
+"rel": "obj"
+},
+{
+"id": 9,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 6,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "I know that he will probably come tomorrow.",
+"tokens": [
+{
+"id": 1,
+"forma": "I",
+"lema": "i",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Sing",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 2,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "know",
+"lema": "know",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "1",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "that",
+"lema": "that",
+"upos": "SCONJ",
+"feats": {},
+"cabeza": 7,
+"rel": "mark"
+},
+{
+"id": 4,
+"forma": "he",
+"lema": "he",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Gender": "Masc",
+"Number": "Sing",
+"Person": "3",
+"PronType": "Prs"
+},
+"cabeza": 7,
+"rel": "nsubj"
+},
+{
+"id": 5,
+"forma": "will",
+"lema": "will",
+"upos": "AUX",
+"feats": {
+"VerbForm": "Fin"
+},
+"cabeza": 7,
+"rel": "aux"
+},
+{
+"id": 6,
+"forma": "probably",
+"lema": "probably",
+"upos": "ADV",
+"feats": {},
+"cabeza": 7,
+"rel": "advmod"
+},
+{
+"id": 7,
+"forma": "come",
+"lema": "come",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Inf"
+},
+"cabeza": 2,
+"rel": "ccomp"
+},
+{
+"id": 8,
+"forma": "tomorrow",
+"lema": "tomorrow",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 7,
+"rel": "obl:unmarked"
+},
+{
+"id": 9,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "She said yesterday that she was sick.",
+"tokens": [
+{
+"id": 1,
+"forma": "She",
+"lema": "she",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Gender": "Fem",
+"Number": "Sing",
+"Person": "3",
+"PronType": "Prs"
+},
+"cabeza": 2,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "said",
+"lema": "say",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "yesterday",
+"lema": "yesterday",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "obl:unmarked"
+},
+{
+"id": 4,
+"forma": "that",
+"lema": "that",
+"upos": "SCONJ",
+"feats": {},
+"cabeza": 7,
+"rel": "mark"
+},
+{
+"id": 5,
+"forma": "she",
+"lema": "she",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Gender": "Fem",
+"Number": "Sing",
+"Person": "3",
+"PronType": "Prs"
+},
+"cabeza": 7,
+"rel": "nsubj"
+},
+{
+"id": 6,
+"forma": "was",
+"lema": "be",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 7,
+"rel": "cop"
+},
+{
+"id": 7,
+"forma": "sick",
+"lema": "sick",
+"upos": "ADJ",
+"feats": {
+"Degree": "Pos"
+},
+"cabeza": 2,
+"rel": "ccomp"
+},
+{
+"id": 8,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "The man I saw was wearing a hat.",
+"tokens": [
+{
+"id": 1,
+"forma": "The",
+"lema": "the",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"PronType": "Art"
+},
+"cabeza": 2,
+"rel": "det"
+},
+{
+"id": 2,
+"forma": "man",
+"lema": "man",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 6,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "I",
+"lema": "i",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Sing",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 4,
+"rel": "nsubj"
+},
+{
+"id": 4,
+"forma": "saw",
+"lema": "see",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "1",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 2,
+"rel": "acl:relcl"
+},
+{
+"id": 5,
+"forma": "was",
+"lema": "be",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 6,
+"rel": "cop"
+},
+{
+"id": 6,
+"forma": "wearing",
+"lema": "wear",
+"upos": "VERB",
+"feats": {
+"Tense": "Pres",
+"VerbForm": "Part"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 7,
+"forma": "a",
+"lema": "a",
+"upos": "DET",
+"feats": {
+"Definite": "Ind",
+"PronType": "Art"
+},
+"cabeza": 8,
+"rel": "det"
+},
+{
+"id": 8,
+"forma": "hat",
+"lema": "hat",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 6,
+"rel": "obj"
+},
+{
+"id": 9,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 6,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Colorless green ideas sleep furiously.",
+"tokens": [
+{
+"id": 1,
+"forma": "Colorless",
+"lema": "colorless",
+"upos": "ADJ",
+"feats": {
+"Degree": "Pos"
+},
+"cabeza": 3,
+"rel": "amod"
+},
+{
+"id": 2,
+"forma": "green",
+"lema": "green",
+"upos": "ADJ",
+"feats": {
+"Degree": "Pos"
+},
+"cabeza": 3,
+"rel": "amod"
+},
+{
+"id": 3,
+"forma": "ideas",
+"lema": "idea",
+"upos": "NOUN",
+"feats": {
+"Number": "Plur"
+},
+"cabeza": 4,
+"rel": "nsubj"
+},
+{
+"id": 4,
+"forma": "sleep",
+"lema": "sleep",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Plur",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 5,
+"forma": "furiously",
+"lema": "furiously",
+"upos": "ADV",
+"feats": {},
+"cabeza": 4,
+"rel": "advmod"
+},
+{
+"id": 6,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 4,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "John has never been to Paris.",
+"tokens": [
+{
+"id": 1,
+"forma": "John",
+"lema": "john",
+"upos": "PROPN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 6,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "has",
+"lema": "have",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 6,
+"rel": "aux"
+},
+{
+"id": 3,
+"forma": "never",
+"lema": "never",
+"upos": "ADV",
+"feats": {
+"PronType": "Neg"
+},
+"cabeza": 6,
+"rel": "advmod"
+},
+{
+"id": 4,
+"forma": "been",
+"lema": "be",
+"upos": "AUX",
+"feats": {
+"Tense": "Past",
+"VerbForm": "Part"
+},
+"cabeza": 6,
+"rel": "cop"
+},
+{
+"id": 5,
+"forma": "to",
+"lema": "to",
+"upos": "ADP",
+"feats": {},
+"cabeza": 6,
+"rel": "case"
+},
+{
+"id": 6,
+"forma": "Paris",
+"lema": "paris",
+"upos": "PROPN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 7,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 6,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Can you help me?",
+"tokens": [
+{
+"id": 1,
+"forma": "Can",
+"lema": "can",
+"upos": "AUX",
+"feats": {
+"VerbForm": "Fin"
+},
+"cabeza": 3,
+"rel": "aux"
+},
+{
+"id": 2,
+"forma": "you",
+"lema": "you",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Person": "2",
+"PronType": "Prs"
+},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "help",
+"lema": "help",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Inf"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": "me",
+"lema": "i",
+"upos": "PRON",
+"feats": {
+"Case": "Acc",
+"Number": "Sing",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 3,
+"rel": "obj"
+},
+{
+"id": 5,
+"forma": "?",
+"lema": "?",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Why did he leave?",
+"tokens": [
+{
+"id": 1,
+"forma": "Why",
+"lema": "why",
+"upos": "ADV",
+"feats": {
+"PronType": "Int"
+},
+"cabeza": 4,
+"rel": "advmod"
+},
+{
+"id": 2,
+"forma": "did",
+"lema": "do",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 4,
+"rel": "aux"
+},
+{
+"id": 3,
+"forma": "he",
+"lema": "he",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Gender": "Masc",
+"Number": "Sing",
+"Person": "3",
+"PronType": "Prs"
+},
+"cabeza": 4,
+"rel": "nsubj"
+},
+{
+"id": 4,
+"forma": "leave",
+"lema": "leave",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Inf"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 5,
+"forma": "?",
+"lema": "?",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 4,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "All the students have been reading three books.",
+"tokens": [
+{
+"id": 1,
+"forma": "All",
+"lema": "all",
+"upos": "DET",
+"feats": {
+"PronType": "Tot"
+},
+"cabeza": 3,
+"rel": "det:predet"
+},
+{
+"id": 2,
+"forma": "the",
+"lema": "the",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"PronType": "Art"
+},
+"cabeza": 3,
+"rel": "det"
+},
+{
+"id": 3,
+"forma": "students",
+"lema": "student",
+"upos": "NOUN",
+"feats": {
+"Number": "Plur"
+},
+"cabeza": 6,
+"rel": "nsubj"
+},
+{
+"id": 4,
+"forma": "have",
+"lema": "have",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Plur",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 6,
+"rel": "aux"
+},
+{
+"id": 5,
+"forma": "been",
+"lema": "be",
+"upos": "AUX",
+"feats": {
+"Tense": "Past",
+"VerbForm": "Part"
+},
+"cabeza": 6,
+"rel": "aux"
+},
+{
+"id": 6,
+"forma": "reading",
+"lema": "read",
+"upos": "VERB",
+"feats": {
+"Tense": "Pres",
+"VerbForm": "Part"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 7,
+"forma": "three",
+"lema": "three",
+"upos": "NUM",
+"feats": {
+"NumForm": "Word",
+"NumType": "Card"
+},
+"cabeza": 8,
+"rel": "nummod"
+},
+{
+"id": 8,
+"forma": "books",
+"lema": "book",
+"upos": "NOUN",
+"feats": {
+"Number": "Plur"
+},
+"cabeza": 6,
+"rel": "obj"
+},
+{
+"id": 9,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 6,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Mary tried to open the window.",
+"tokens": [
+{
+"id": 1,
+"forma": "Mary",
+"lema": "mary",
+"upos": "PROPN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "tried",
+"lema": "try",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "to",
+"lema": "to",
+"upos": "PART",
+"feats": {},
+"cabeza": 4,
+"rel": "mark"
+},
+{
+"id": 4,
+"forma": "open",
+"lema": "open",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Inf"
+},
+"cabeza": 2,
+"rel": "xcomp"
+},
+{
+"id": 5,
+"forma": "the",
+"lema": "the",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"PronType": "Art"
+},
+"cabeza": 6,
+"rel": "det"
+},
+{
+"id": 6,
+"forma": "window",
+"lema": "window",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "obj"
+},
+{
+"id": 7,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Where is the car?",
+"tokens": [
+{
+"id": 1,
+"forma": "Where",
+"lema": "where",
+"upos": "ADV",
+"feats": {
+"PronType": "Int"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 2,
+"forma": "is",
+"lema": "be",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 1,
+"rel": "cop"
+},
+{
+"id": 3,
+"forma": "the",
+"lema": "the",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"PronType": "Art"
+},
+"cabeza": 4,
+"rel": "det"
+},
+{
+"id": 4,
+"forma": "car",
+"lema": "car",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 1,
+"rel": "nsubj"
+},
+{
+"id": 5,
+"forma": "?",
+"lema": "?",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 1,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "The children arrived late.",
+"tokens": [
+{
+"id": 1,
+"forma": "The",
+"lema": "the",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"PronType": "Art"
+},
+"cabeza": 2,
+"rel": "det"
+},
+{
+"id": 2,
+"forma": "children",
+"lema": "child",
+"upos": "NOUN",
+"feats": {
+"Number": "Plur"
+},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "arrived",
+"lema": "arrive",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Plur",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": "late",
+"lema": "late",
+"upos": "ADV",
+"feats": {
+"Degree": "Pos"
+},
+"cabeza": 3,
+"rel": "advmod"
+},
+{
+"id": 5,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "If it rains, we will stay at home.",
+"tokens": [
+{
+"id": 1,
+"forma": "If",
+"lema": "if",
+"upos": "SCONJ",
+"feats": {},
+"cabeza": 3,
+"rel": "mark"
+},
+{
+"id": 2,
+"forma": "it",
+"lema": "it",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Gender": "Neut",
+"Number": "Sing",
+"Person": "3",
+"PronType": "Prs"
+},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "rains",
+"lema": "rain",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 7,
+"rel": "advcl"
+},
+{
+"id": 4,
+"forma": ",",
+"lema": ",",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+},
+{
+"id": 5,
+"forma": "we",
+"lema": "we",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Plur",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 7,
+"rel": "nsubj"
+},
+{
+"id": 6,
+"forma": "will",
+"lema": "will",
+"upos": "AUX",
+"feats": {
+"VerbForm": "Fin"
+},
+"cabeza": 7,
+"rel": "aux"
+},
+{
+"id": 7,
+"forma": "stay",
+"lema": "stay",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Inf"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 8,
+"forma": "at",
+"lema": "at",
+"upos": "ADP",
+"feats": {},
+"cabeza": 9,
+"rel": "case"
+},
+{
+"id": 9,
+"forma": "home",
+"lema": "home",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 7,
+"rel": "obl"
+},
+{
+"id": 10,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 7,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "I wonder who stole the money.",
+"tokens": [
+{
+"id": 1,
+"forma": "I",
+"lema": "i",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Sing",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 2,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "wonder",
+"lema": "wonder",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "1",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "who",
+"lema": "who",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"PronType": "Int"
+},
+"cabeza": 4,
+"rel": "nsubj"
+},
+{
+"id": 4,
+"forma": "stole",
+"lema": "steal",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 2,
+"rel": "ccomp"
+},
+{
+"id": 5,
+"forma": "the",
+"lema": "the",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"PronType": "Art"
+},
+"cabeza": 6,
+"rel": "det"
+},
+{
+"id": 6,
+"forma": "money",
+"lema": "money",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "obj"
+},
+{
+"id": 7,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "They consider him a genius.",
+"tokens": [
+{
+"id": 1,
+"forma": "They",
+"lema": "they",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Plur",
+"Person": "3",
+"PronType": "Prs"
+},
+"cabeza": 2,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "consider",
+"lema": "consider",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Plur",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "him",
+"lema": "he",
+"upos": "PRON",
+"feats": {
+"Case": "Acc",
+"Gender": "Masc",
+"Number": "Sing",
+"Person": "3",
+"PronType": "Prs"
+},
+"cabeza": 2,
+"rel": "obj"
+},
+{
+"id": 4,
+"forma": "a",
+"lema": "a",
+"upos": "DET",
+"feats": {
+"Definite": "Ind",
+"PronType": "Art"
+},
+"cabeza": 5,
+"rel": "det"
+},
+{
+"id": 5,
+"forma": "genius",
+"lema": "genius",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "xcomp"
+},
+{
+"id": 6,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "The government announced new economic measures yesterday.",
+"tokens": [
+{
+"id": 1,
+"forma": "The",
+"lema": "the",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"PronType": "Art"
+},
+"cabeza": 2,
+"rel": "det"
+},
+{
+"id": 2,
+"forma": "government",
+"lema": "government",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "announced",
+"lema": "announce",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": "new",
+"lema": "new",
+"upos": "ADJ",
+"feats": {
+"Degree": "Pos"
+},
+"cabeza": 6,
+"rel": "amod"
+},
+{
+"id": 5,
+"forma": "economic",
+"lema": "economic",
+"upos": "ADJ",
+"feats": {
+"Degree": "Pos"
+},
+"cabeza": 6,
+"rel": "amod"
+},
+{
+"id": 6,
+"forma": "measures",
+"lema": "measure",
+"upos": "NOUN",
+"feats": {
+"Number": "Plur"
+},
+"cabeza": 3,
+"rel": "obj"
+},
+{
+"id": 7,
+"forma": "yesterday",
+"lema": "yesterday",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "obl:unmarked"
+},
+{
+"id": 8,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "My grandmother cooks better than my mother.",
+"tokens": [
+{
+"id": 1,
+"forma": "My",
+"lema": "my",
+"upos": "PRON",
+"feats": {
+"Case": "Gen",
+"Number": "Sing",
+"Person": "1",
+"Poss": "Yes",
+"PronType": "Prs"
+},
+"cabeza": 2,
+"rel": "nmod:poss"
+},
+{
+"id": 2,
+"forma": "grandmother",
+"lema": "grandmother",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "cooks",
+"lema": "cook",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": "better",
+"lema": "good",
+"upos": "ADJ",
+"feats": {
+"Degree": "Cmp"
+},
+"cabeza": 3,
+"rel": "xcomp"
+},
+{
+"id": 5,
+"forma": "than",
+"lema": "than",
+"upos": "ADP",
+"feats": {},
+"cabeza": 7,
+"rel": "case"
+},
+{
+"id": 6,
+"forma": "my",
+"lema": "my",
+"upos": "PRON",
+"feats": {
+"Case": "Gen",
+"Number": "Sing",
+"Person": "1",
+"Poss": "Yes",
+"PronType": "Prs"
+},
+"cabeza": 7,
+"rel": "nmod:poss"
+},
+{
+"id": 7,
+"forma": "mother",
+"lema": "mother",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "obl"
+},
+{
+"id": 8,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Although it was raining, the children kept playing in the park.",
+"tokens": [
+{
+"id": 1,
+"forma": "Although",
+"lema": "although",
+"upos": "SCONJ",
+"feats": {},
+"cabeza": 4,
+"rel": "mark"
+},
+{
+"id": 2,
+"forma": "it",
+"lema": "it",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Gender": "Neut",
+"Number": "Sing",
+"Person": "3",
+"PronType": "Prs"
+},
+"cabeza": 4,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "was",
+"lema": "be",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 4,
+"rel": "aux"
+},
+{
+"id": 4,
+"forma": "raining",
+"lema": "rain",
+"upos": "VERB",
+"feats": {
+"Tense": "Pres",
+"VerbForm": "Part"
+},
+"cabeza": 8,
+"rel": "advcl"
+},
+{
+"id": 5,
+"forma": ",",
+"lema": ",",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 4,
+"rel": "punct"
+},
+{
+"id": 6,
+"forma": "the",
+"lema": "the",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"PronType": "Art"
+},
+"cabeza": 7,
+"rel": "det"
+},
+{
+"id": 7,
+"forma": "children",
+"lema": "child",
+"upos": "NOUN",
+"feats": {
+"Number": "Plur"
+},
+"cabeza": 8,
+"rel": "nsubj"
+},
+{
+"id": 8,
+"forma": "kept",
+"lema": "keep",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Plur",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 9,
+"forma": "playing",
+"lema": "play",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Ger"
+},
+"cabeza": 8,
+"rel": "xcomp"
+},
+{
+"id": 10,
+"forma": "in",
+"lema": "in",
+"upos": "ADP",
+"feats": {},
+"cabeza": 12,
+"rel": "case"
+},
+{
+"id": 11,
+"forma": "the",
+"lema": "the",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"PronType": "Art"
+},
+"cabeza": 12,
+"rel": "det"
+},
+{
+"id": 12,
+"forma": "park",
+"lema": "park",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 9,
+"rel": "obl"
+},
+{
+"id": 13,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 8,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Who did you give the flowers to?",
+"tokens": [
+{
+"id": 1,
+"forma": "Who",
+"lema": "who",
+"upos": "PRON",
+"feats": {
+"PronType": "Int"
+},
+"cabeza": 4,
+"rel": "obj"
+},
+{
+"id": 2,
+"forma": "did",
+"lema": "do",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "2",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 4,
+"rel": "aux"
+},
+{
+"id": 3,
+"forma": "you",
+"lema": "you",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Person": "2",
+"PronType": "Prs"
+},
+"cabeza": 4,
+"rel": "nsubj"
+},
+{
+"id": 4,
+"forma": "give",
+"lema": "give",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Inf"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 5,
+"forma": "the",
+"lema": "the",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"PronType": "Art"
+},
+"cabeza": 6,
+"rel": "det"
+},
+{
+"id": 6,
+"forma": "flowers",
+"lema": "flower",
+"upos": "NOUN",
+"feats": {
+"Number": "Plur"
+},
+"cabeza": 4,
+"rel": "obj"
+},
+{
+"id": 7,
+"forma": "to",
+"lema": "to",
+"upos": "ADP",
+"feats": {},
+"cabeza": 1,
+"rel": "case"
+},
+{
+"id": 8,
+"forma": "?",
+"lema": "?",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 4,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "I have never seen such a boring film.",
+"tokens": [
+{
+"id": 1,
+"forma": "I",
+"lema": "i",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Sing",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 4,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "have",
+"lema": "have",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "1",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 4,
+"rel": "aux"
+},
+{
+"id": 3,
+"forma": "never",
+"lema": "never",
+"upos": "ADV",
+"feats": {
+"PronType": "Neg"
+},
+"cabeza": 4,
+"rel": "advmod"
+},
+{
+"id": 4,
+"forma": "seen",
+"lema": "see",
+"upos": "VERB",
+"feats": {
+"Tense": "Past",
+"VerbForm": "Part"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 5,
+"forma": "such",
+"lema": "such",
+"upos": "DET",
+"feats": {
+"PronType": "Ind"
+},
+"cabeza": 8,
+"rel": "det:predet"
+},
+{
+"id": 6,
+"forma": "a",
+"lema": "a",
+"upos": "DET",
+"feats": {
+"Definite": "Ind",
+"PronType": "Art"
+},
+"cabeza": 8,
+"rel": "det"
+},
+{
+"id": 7,
+"forma": "boring",
+"lema": "boring",
+"upos": "ADJ",
+"feats": {
+"Degree": "Pos"
+},
+"cabeza": 8,
+"rel": "amod"
+},
+{
+"id": 8,
+"forma": "film",
+"lema": "film",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "obj"
+},
+{
+"id": 9,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 4,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "My head hurts.",
+"tokens": [
+{
+"id": 1,
+"forma": "My",
+"lema": "my",
+"upos": "PRON",
+"feats": {
+"Case": "Gen",
+"Number": "Sing",
+"Person": "1",
+"Poss": "Yes",
+"PronType": "Prs"
+},
+"cabeza": 2,
+"rel": "nmod:poss"
+},
+{
+"id": 2,
+"forma": "head",
+"lema": "head",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "hurts",
+"lema": "hurt",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "The books that you lent me are on the table.",
+"tokens": [
+{
+"id": 1,
+"forma": "The",
+"lema": "the",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"PronType": "Art"
+},
+"cabeza": 2,
+"rel": "det"
+},
+{
+"id": 2,
+"forma": "books",
+"lema": "book",
+"upos": "NOUN",
+"feats": {
+"Number": "Plur"
+},
+"cabeza": 10,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "that",
+"lema": "that",
+"upos": "PRON",
+"feats": {
+"PronType": "Rel"
+},
+"cabeza": 5,
+"rel": "obj"
+},
+{
+"id": 4,
+"forma": "you",
+"lema": "you",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Person": "2",
+"PronType": "Prs"
+},
+"cabeza": 5,
+"rel": "nsubj"
+},
+{
+"id": 5,
+"forma": "lent",
+"lema": "lend",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "2",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 2,
+"rel": "acl:relcl"
+},
+{
+"id": 6,
+"forma": "me",
+"lema": "i",
+"upos": "PRON",
+"feats": {
+"Case": "Acc",
+"Number": "Sing",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 5,
+"rel": "iobj"
+},
+{
+"id": 7,
+"forma": "are",
+"lema": "be",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Plur",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 10,
+"rel": "cop"
+},
+{
+"id": 8,
+"forma": "on",
+"lema": "on",
+"upos": "ADP",
+"feats": {},
+"cabeza": 10,
+"rel": "case"
+},
+{
+"id": 9,
+"forma": "the",
+"lema": "the",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"PronType": "Art"
+},
+"cabeza": 10,
+"rel": "det"
+},
+{
+"id": 10,
+"forma": "table",
+"lema": "table",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 11,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 10,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Peter and Ann got married in May.",
+"tokens": [
+{
+"id": 1,
+"forma": "Peter",
+"lema": "peter",
+"upos": "PROPN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 5,
+"rel": "nsubj:pass"
+},
+{
+"id": 2,
+"forma": "and",
+"lema": "and",
+"upos": "CCONJ",
+"feats": {},
+"cabeza": 3,
+"rel": "cc"
+},
+{
+"id": 3,
+"forma": "Ann",
+"lema": "ann",
+"upos": "PROPN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 1,
+"rel": "conj"
+},
+{
+"id": 4,
+"forma": "got",
+"lema": "get",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Plur",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 5,
+"rel": "aux:pass"
+},
+{
+"id": 5,
+"forma": "married",
+"lema": "marry",
+"upos": "VERB",
+"feats": {
+"Tense": "Past",
+"VerbForm": "Part",
+"Voice": "Pass"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 6,
+"forma": "in",
+"lema": "in",
+"upos": "ADP",
+"feats": {},
+"cabeza": 7,
+"rel": "case"
+},
+{
+"id": 7,
+"forma": "May",
+"lema": "may",
+"upos": "PROPN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 5,
+"rel": "obl"
+},
+{
+"id": 8,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 5,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Why didn't your cousin come to the party?",
+"tokens": [
+{
+"id": 1,
+"forma": "Why",
+"lema": "why",
+"upos": "ADV",
+"feats": {
+"PronType": "Int"
+},
+"cabeza": 6,
+"rel": "advmod"
+},
+{
+"id": 2,
+"forma": "did",
+"lema": "do",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 6,
+"rel": "aux"
+},
+{
+"id": 3,
+"forma": "n't",
+"lema": "not",
+"upos": "PART",
+"feats": {
+"Polarity": "Neg"
+},
+"cabeza": 6,
+"rel": "advmod"
+},
+{
+"id": 4,
+"forma": "your",
+"lema": "your",
+"upos": "PRON",
+"feats": {
+"Case": "Gen",
+"Person": "2",
+"Poss": "Yes",
+"PronType": "Prs"
+},
+"cabeza": 5,
+"rel": "nmod:poss"
+},
+{
+"id": 5,
+"forma": "cousin",
+"lema": "cousin",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 6,
+"rel": "nsubj"
+},
+{
+"id": 6,
+"forma": "come",
+"lema": "come",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Inf"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 7,
+"forma": "to",
+"lema": "to",
+"upos": "ADP",
+"feats": {},
+"cabeza": 9,
+"rel": "case"
+},
+{
+"id": 8,
+"forma": "the",
+"lema": "the",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"PronType": "Art"
+},
+"cabeza": 9,
+"rel": "det"
+},
+{
+"id": 9,
+"forma": "party",
+"lema": "party",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 6,
+"rel": "obl"
+},
+{
+"id": 10,
+"forma": "?",
+"lema": "?",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 6,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "The teacher wants the students to read more.",
+"tokens": [
+{
+"id": 1,
+"forma": "The",
+"lema": "the",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"PronType": "Art"
+},
+"cabeza": 2,
+"rel": "det"
+},
+{
+"id": 2,
+"forma": "teacher",
+"lema": "teacher",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "wants",
+"lema": "want",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": "the",
+"lema": "the",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"PronType": "Art"
+},
+"cabeza": 5,
+"rel": "det"
+},
+{
+"id": 5,
+"forma": "students",
+"lema": "student",
+"upos": "NOUN",
+"feats": {
+"Number": "Plur"
+},
+"cabeza": 3,
+"rel": "obj"
+},
+{
+"id": 6,
+"forma": "to",
+"lema": "to",
+"upos": "PART",
+"feats": {},
+"cabeza": 7,
+"rel": "mark"
+},
+{
+"id": 7,
+"forma": "read",
+"lema": "read",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Inf"
+},
+"cabeza": 3,
+"rel": "xcomp"
+},
+{
+"id": 8,
+"forma": "more",
+"lema": "more",
+"upos": "ADJ",
+"feats": {
+"Degree": "Cmp"
+},
+"cabeza": 7,
+"rel": "obj"
+},
+{
+"id": 9,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Leaving the house, Martha forgot her keys.",
+"tokens": [
+{
+"id": 1,
+"forma": "Leaving",
+"lema": "leave",
+"upos": "VERB",
+"feats": {
+"Tense": "Pres",
+"VerbForm": "Part"
+},
+"cabeza": 6,
+"rel": "advcl"
+},
+{
+"id": 2,
+"forma": "the",
+"lema": "the",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"PronType": "Art"
+},
+"cabeza": 3,
+"rel": "det"
+},
+{
+"id": 3,
+"forma": "house",
+"lema": "house",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 1,
+"rel": "obj"
+},
+{
+"id": 4,
+"forma": ",",
+"lema": ",",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 1,
+"rel": "punct"
+},
+{
+"id": 5,
+"forma": "Martha",
+"lema": "martha",
+"upos": "PROPN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 6,
+"rel": "nsubj"
+},
+{
+"id": 6,
+"forma": "forgot",
+"lema": "forget",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 7,
+"forma": "her",
+"lema": "her",
+"upos": "PRON",
+"feats": {
+"Case": "Gen",
+"Gender": "Fem",
+"Number": "Sing",
+"Person": "3",
+"Poss": "Yes",
+"PronType": "Prs"
+},
+"cabeza": 8,
+"rel": "nmod:poss"
+},
+{
+"id": 8,
+"forma": "keys",
+"lema": "key",
+"upos": "NOUN",
+"feats": {
+"Number": "Plur"
+},
+"cabeza": 6,
+"rel": "obj"
+},
+{
+"id": 9,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 6,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "I am looking for a cheap flat near the centre.",
+"tokens": [
+{
+"id": 1,
+"forma": "I",
+"lema": "i",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Sing",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "am",
+"lema": "be",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "1",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 3,
+"rel": "aux"
+},
+{
+"id": 3,
+"forma": "looking",
+"lema": "look",
+"upos": "VERB",
+"feats": {
+"Tense": "Pres",
+"VerbForm": "Part"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": "for",
+"lema": "for",
+"upos": "ADP",
+"feats": {},
+"cabeza": 7,
+"rel": "case"
+},
+{
+"id": 5,
+"forma": "a",
+"lema": "a",
+"upos": "DET",
+"feats": {
+"Definite": "Ind",
+"PronType": "Art"
+},
+"cabeza": 7,
+"rel": "det"
+},
+{
+"id": 6,
+"forma": "cheap",
+"lema": "cheap",
+"upos": "ADJ",
+"feats": {
+"Degree": "Pos"
+},
+"cabeza": 7,
+"rel": "amod"
+},
+{
+"id": 7,
+"forma": "flat",
+"lema": "flat",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "obl"
+},
+{
+"id": 8,
+"forma": "near",
+"lema": "near",
+"upos": "ADP",
+"feats": {},
+"cabeza": 10,
+"rel": "case"
+},
+{
+"id": 9,
+"forma": "the",
+"lema": "the",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"PronType": "Art"
+},
+"cabeza": 10,
+"rel": "det"
+},
+{
+"id": 10,
+"forma": "centre",
+"lema": "centre",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 7,
+"rel": "nmod"
+},
+{
+"id": 11,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "The letter written by the poet was found in a drawer.",
+"tokens": [
+{
+"id": 1,
+"forma": "The",
+"lema": "the",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"PronType": "Art"
+},
+"cabeza": 2,
+"rel": "det"
+},
+{
+"id": 2,
+"forma": "letter",
+"lema": "letter",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 8,
+"rel": "nsubj:pass"
+},
+{
+"id": 3,
+"forma": "written",
+"lema": "write",
+"upos": "VERB",
+"feats": {
+"Tense": "Past",
+"VerbForm": "Part",
+"Voice": "Pass"
+},
+"cabeza": 2,
+"rel": "acl"
+},
+{
+"id": 4,
+"forma": "by",
+"lema": "by",
+"upos": "ADP",
+"feats": {},
+"cabeza": 6,
+"rel": "case"
+},
+{
+"id": 5,
+"forma": "the",
+"lema": "the",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"PronType": "Art"
+},
+"cabeza": 6,
+"rel": "det"
+},
+{
+"id": 6,
+"forma": "poet",
+"lema": "poet",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "obl:agent"
+},
+{
+"id": 7,
+"forma": "was",
+"lema": "be",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 8,
+"rel": "aux:pass"
+},
+{
+"id": 8,
+"forma": "found",
+"lema": "find",
+"upos": "VERB",
+"feats": {
+"Tense": "Past",
+"VerbForm": "Part",
+"Voice": "Pass"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 9,
+"forma": "in",
+"lema": "in",
+"upos": "ADP",
+"feats": {},
+"cabeza": 11,
+"rel": "case"
+},
+{
+"id": 10,
+"forma": "a",
+"lema": "a",
+"upos": "DET",
+"feats": {
+"Definite": "Ind",
+"PronType": "Art"
+},
+"cabeza": 11,
+"rel": "det"
+},
+{
+"id": 11,
+"forma": "drawer",
+"lema": "drawer",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 8,
+"rel": "obl"
+},
+{
+"id": 12,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 8,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "I told your brother about it.",
+"tokens": [
+{
+"id": 1,
+"forma": "I",
+"lema": "i",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Sing",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 2,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "told",
+"lema": "tell",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "1",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "your",
+"lema": "your",
+"upos": "PRON",
+"feats": {
+"Case": "Gen",
+"Person": "2",
+"Poss": "Yes",
+"PronType": "Prs"
+},
+"cabeza": 4,
+"rel": "nmod:poss"
+},
+{
+"id": 4,
+"forma": "brother",
+"lema": "brother",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "iobj"
+},
+{
+"id": 5,
+"forma": "about",
+"lema": "about",
+"upos": "ADP",
+"feats": {},
+"cabeza": 6,
+"rel": "case"
+},
+{
+"id": 6,
+"forma": "it",
+"lema": "it",
+"upos": "PRON",
+"feats": {
+"Case": "Acc",
+"Gender": "Neut",
+"Number": "Sing",
+"Person": "3",
+"PronType": "Prs"
+},
+"cabeza": 2,
+"rel": "obl"
+},
+{
+"id": 7,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "I don't think there is anybody in the office.",
+"tokens": [
+{
+"id": 1,
+"forma": "I",
+"lema": "i",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Sing",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 4,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "do",
+"lema": "do",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "1",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 4,
+"rel": "aux"
+},
+{
+"id": 3,
+"forma": "n't",
+"lema": "not",
+"upos": "PART",
+"feats": {
+"Polarity": "Neg"
+},
+"cabeza": 4,
+"rel": "advmod"
+},
+{
+"id": 4,
+"forma": "think",
+"lema": "think",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Inf"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 5,
+"forma": "there",
+"lema": "there",
+"upos": "PRON",
+"feats": {
+"PronType": "Dem"
+},
+"cabeza": 6,
+"rel": "expl"
+},
+{
+"id": 6,
+"forma": "is",
+"lema": "be",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 4,
+"rel": "ccomp"
+},
+{
+"id": 7,
+"forma": "anybody",
+"lema": "anybody",
+"upos": "PRON",
+"feats": {
+"Number": "Sing",
+"PronType": "Ind"
+},
+"cabeza": 6,
+"rel": "nsubj"
+},
+{
+"id": 8,
+"forma": "in",
+"lema": "in",
+"upos": "ADP",
+"feats": {},
+"cabeza": 10,
+"rel": "case"
+},
+{
+"id": 9,
+"forma": "the",
+"lema": "the",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"PronType": "Art"
+},
+"cabeza": 10,
+"rel": "det"
+},
+{
+"id": 10,
+"forma": "office",
+"lema": "office",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 6,
+"rel": "obl"
+},
+{
+"id": 11,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 4,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "Eating fruit is good for your health.",
+"tokens": [
+{
+"id": 1,
+"forma": "Eating",
+"lema": "eat",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Ger"
+},
+"cabeza": 4,
+"rel": "csubj"
+},
+{
+"id": 2,
+"forma": "fruit",
+"lema": "fruit",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 1,
+"rel": "obj"
+},
+{
+"id": 3,
+"forma": "is",
+"lema": "be",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 4,
+"rel": "cop"
+},
+{
+"id": 4,
+"forma": "good",
+"lema": "good",
+"upos": "ADJ",
+"feats": {
+"Degree": "Pos"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 5,
+"forma": "for",
+"lema": "for",
+"upos": "ADP",
+"feats": {},
+"cabeza": 7,
+"rel": "case"
+},
+{
+"id": 6,
+"forma": "your",
+"lema": "your",
+"upos": "PRON",
+"feats": {
+"Case": "Gen",
+"Person": "2",
+"Poss": "Yes",
+"PronType": "Prs"
+},
+"cabeza": 7,
+"rel": "nmod:poss"
+},
+{
+"id": 7,
+"forma": "health",
+"lema": "health",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "obl"
+},
+{
+"id": 8,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 4,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "We saw the neighbours dancing in the street.",
+"tokens": [
+{
+"id": 1,
+"forma": "We",
+"lema": "we",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Plur",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 2,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "saw",
+"lema": "see",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Plur",
+"Person": "1",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "the",
+"lema": "the",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"PronType": "Art"
+},
+"cabeza": 4,
+"rel": "det"
+},
+{
+"id": 4,
+"forma": "neighbours",
+"lema": "neighbour",
+"upos": "NOUN",
+"feats": {
+"Number": "Plur"
+},
+"cabeza": 2,
+"rel": "obj"
+},
+{
+"id": 5,
+"forma": "dancing",
+"lema": "dance",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Ger"
+},
+"cabeza": 2,
+"rel": "xcomp"
+},
+{
+"id": 6,
+"forma": "in",
+"lema": "in",
+"upos": "ADP",
+"feats": {},
+"cabeza": 8,
+"rel": "case"
+},
+{
+"id": 7,
+"forma": "the",
+"lema": "the",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"PronType": "Art"
+},
+"cabeza": 8,
+"rel": "det"
+},
+{
+"id": 8,
+"forma": "street",
+"lema": "street",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 5,
+"rel": "obl"
+},
+{
+"id": 9,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "How many languages does your boss speak?",
+"tokens": [
+{
+"id": 1,
+"forma": "How",
+"lema": "how",
+"upos": "ADV",
+"feats": {
+"PronType": "Int"
+},
+"cabeza": 2,
+"rel": "advmod"
+},
+{
+"id": 2,
+"forma": "many",
+"lema": "many",
+"upos": "ADJ",
+"feats": {
+"Degree": "Pos"
+},
+"cabeza": 3,
+"rel": "amod"
+},
+{
+"id": 3,
+"forma": "languages",
+"lema": "language",
+"upos": "NOUN",
+"feats": {
+"Number": "Plur"
+},
+"cabeza": 7,
+"rel": "obj"
+},
+{
+"id": 4,
+"forma": "does",
+"lema": "do",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 7,
+"rel": "aux"
+},
+{
+"id": 5,
+"forma": "your",
+"lema": "your",
+"upos": "PRON",
+"feats": {
+"Case": "Gen",
+"Person": "2",
+"Poss": "Yes",
+"PronType": "Prs"
+},
+"cabeza": 6,
+"rel": "nmod:poss"
+},
+{
+"id": 6,
+"forma": "boss",
+"lema": "boss",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 7,
+"rel": "nsubj"
+},
+{
+"id": 7,
+"forma": "speak",
+"lema": "speak",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Inf"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 8,
+"forma": "?",
+"lema": "?",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 7,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "If I had money, I would buy a new car.",
+"tokens": [
+{
+"id": 1,
+"forma": "If",
+"lema": "if",
+"upos": "SCONJ",
+"feats": {},
+"cabeza": 3,
+"rel": "mark"
+},
+{
+"id": 2,
+"forma": "I",
+"lema": "i",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Sing",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 3,
+"forma": "had",
+"lema": "have",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "1",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 8,
+"rel": "advcl"
+},
+{
+"id": 4,
+"forma": "money",
+"lema": "money",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "obj"
+},
+{
+"id": 5,
+"forma": ",",
+"lema": ",",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+},
+{
+"id": 6,
+"forma": "I",
+"lema": "i",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Sing",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 8,
+"rel": "nsubj"
+},
+{
+"id": 7,
+"forma": "would",
+"lema": "would",
+"upos": "AUX",
+"feats": {
+"VerbForm": "Fin"
+},
+"cabeza": 8,
+"rel": "aux"
+},
+{
+"id": 8,
+"forma": "buy",
+"lema": "buy",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Inf"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 9,
+"forma": "a",
+"lema": "a",
+"upos": "DET",
+"feats": {
+"Definite": "Ind",
+"PronType": "Art"
+},
+"cabeza": 11,
+"rel": "det"
+},
+{
+"id": 10,
+"forma": "new",
+"lema": "new",
+"upos": "ADJ",
+"feats": {
+"Degree": "Pos"
+},
+"cabeza": 11,
+"rel": "amod"
+},
+{
+"id": 11,
+"forma": "car",
+"lema": "car",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 8,
+"rel": "obj"
+},
+{
+"id": 12,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 8,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "The neighbour's black dog barks every night.",
+"tokens": [
+{
+"id": 1,
+"forma": "The",
+"lema": "the",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"PronType": "Art"
+},
+"cabeza": 2,
+"rel": "det"
+},
+{
+"id": 2,
+"forma": "neighbour",
+"lema": "neighbour",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 5,
+"rel": "nmod:poss"
+},
+{
+"id": 3,
+"forma": "'s",
+"lema": "'s",
+"upos": "PART",
+"feats": {},
+"cabeza": 2,
+"rel": "case"
+},
+{
+"id": 4,
+"forma": "black",
+"lema": "black",
+"upos": "ADJ",
+"feats": {
+"Degree": "Pos"
+},
+"cabeza": 5,
+"rel": "amod"
+},
+{
+"id": 5,
+"forma": "dog",
+"lema": "dog",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 6,
+"rel": "nsubj"
+},
+{
+"id": 6,
+"forma": "barks",
+"lema": "bark",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 7,
+"forma": "every",
+"lema": "every",
+"upos": "DET",
+"feats": {
+"PronType": "Ind"
+},
+"cabeza": 8,
+"rel": "det"
+},
+{
+"id": 8,
+"forma": "night",
+"lema": "night",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 6,
+"rel": "obl:unmarked"
+},
+{
+"id": 9,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 6,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "This wine was recommended to me by a friend.",
+"tokens": [
+{
+"id": 1,
+"forma": "This",
+"lema": "this",
+"upos": "DET",
+"feats": {
+"Number": "Sing",
+"PronType": "Dem"
+},
+"cabeza": 2,
+"rel": "det"
+},
+{
+"id": 2,
+"forma": "wine",
+"lema": "wine",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "nsubj:pass"
+},
+{
+"id": 3,
+"forma": "was",
+"lema": "be",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 4,
+"rel": "aux:pass"
+},
+{
+"id": 4,
+"forma": "recommended",
+"lema": "recommend",
+"upos": "VERB",
+"feats": {
+"Tense": "Past",
+"VerbForm": "Part",
+"Voice": "Pass"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 5,
+"forma": "to",
+"lema": "to",
+"upos": "ADP",
+"feats": {},
+"cabeza": 6,
+"rel": "case"
+},
+{
+"id": 6,
+"forma": "me",
+"lema": "i",
+"upos": "PRON",
+"feats": {
+"Case": "Acc",
+"Number": "Sing",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 4,
+"rel": "obl"
+},
+{
+"id": 7,
+"forma": "by",
+"lema": "by",
+"upos": "ADP",
+"feats": {},
+"cabeza": 9,
+"rel": "case"
+},
+{
+"id": 8,
+"forma": "a",
+"lema": "a",
+"upos": "DET",
+"feats": {
+"Definite": "Ind",
+"PronType": "Art"
+},
+"cabeza": 9,
+"rel": "det"
+},
+{
+"id": 9,
+"forma": "friend",
+"lema": "friend",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "obl:agent"
+},
+{
+"id": 10,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 4,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "They say that the train will arrive late.",
+"tokens": [
+{
+"id": 1,
+"forma": "They",
+"lema": "they",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Plur",
+"Person": "3",
+"PronType": "Prs"
+},
+"cabeza": 2,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "say",
+"lema": "say",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Plur",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "that",
+"lema": "that",
+"upos": "SCONJ",
+"feats": {},
+"cabeza": 7,
+"rel": "mark"
+},
+{
+"id": 4,
+"forma": "the",
+"lema": "the",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"PronType": "Art"
+},
+"cabeza": 5,
+"rel": "det"
+},
+{
+"id": 5,
+"forma": "train",
+"lema": "train",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 7,
+"rel": "nsubj"
+},
+{
+"id": 6,
+"forma": "will",
+"lema": "will",
+"upos": "AUX",
+"feats": {
+"VerbForm": "Fin"
+},
+"cabeza": 7,
+"rel": "aux"
+},
+{
+"id": 7,
+"forma": "arrive",
+"lema": "arrive",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Inf"
+},
+"cabeza": 2,
+"rel": "ccomp"
+},
+{
+"id": 8,
+"forma": "late",
+"lema": "late",
+"upos": "ADV",
+"feats": {
+"Degree": "Pos"
+},
+"cabeza": 7,
+"rel": "advmod"
+},
+{
+"id": 9,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "John, Mary and Luke travelled to Peru.",
+"tokens": [
+{
+"id": 1,
+"forma": "John",
+"lema": "john",
+"upos": "PROPN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 6,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": ",",
+"lema": ",",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+},
+{
+"id": 3,
+"forma": "Mary",
+"lema": "mary",
+"upos": "PROPN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 1,
+"rel": "conj"
+},
+{
+"id": 4,
+"forma": "and",
+"lema": "and",
+"upos": "CCONJ",
+"feats": {},
+"cabeza": 5,
+"rel": "cc"
+},
+{
+"id": 5,
+"forma": "Luke",
+"lema": "luke",
+"upos": "PROPN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 1,
+"rel": "conj"
+},
+{
+"id": 6,
+"forma": "travelled",
+"lema": "travel",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 7,
+"forma": "to",
+"lema": "to",
+"upos": "ADP",
+"feats": {},
+"cabeza": 8,
+"rel": "case"
+},
+{
+"id": 8,
+"forma": "Peru",
+"lema": "peru",
+"upos": "PROPN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 6,
+"rel": "obl"
+},
+{
+"id": 9,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 6,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "It was a dark and cold night.",
+"tokens": [
+{
+"id": 1,
+"forma": "It",
+"lema": "it",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Gender": "Neut",
+"Number": "Sing",
+"Person": "3",
+"PronType": "Prs"
+},
+"cabeza": 7,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "was",
+"lema": "be",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 7,
+"rel": "cop"
+},
+{
+"id": 3,
+"forma": "a",
+"lema": "a",
+"upos": "DET",
+"feats": {
+"Definite": "Ind",
+"PronType": "Art"
+},
+"cabeza": 7,
+"rel": "det"
+},
+{
+"id": 4,
+"forma": "dark",
+"lema": "dark",
+"upos": "ADJ",
+"feats": {
+"Degree": "Pos"
+},
+"cabeza": 7,
+"rel": "amod"
+},
+{
+"id": 5,
+"forma": "and",
+"lema": "and",
+"upos": "CCONJ",
+"feats": {},
+"cabeza": 6,
+"rel": "cc"
+},
+{
+"id": 6,
+"forma": "cold",
+"lema": "cold",
+"upos": "ADJ",
+"feats": {
+"Degree": "Pos"
+},
+"cabeza": 4,
+"rel": "conj"
+},
+{
+"id": 7,
+"forma": "night",
+"lema": "night",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 8,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 7,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "It is very hot in summer.",
+"tokens": [
+{
+"id": 1,
+"forma": "It",
+"lema": "it",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Gender": "Neut",
+"Number": "Sing",
+"Person": "3",
+"PronType": "Prs"
+},
+"cabeza": 4,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "is",
+"lema": "be",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 4,
+"rel": "cop"
+},
+{
+"id": 3,
+"forma": "very",
+"lema": "very",
+"upos": "ADV",
+"feats": {},
+"cabeza": 4,
+"rel": "advmod"
+},
+{
+"id": 4,
+"forma": "hot",
+"lema": "hot",
+"upos": "ADJ",
+"feats": {
+"Degree": "Pos"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 5,
+"forma": "in",
+"lema": "in",
+"upos": "ADP",
+"feats": {},
+"cabeza": 6,
+"rel": "case"
+},
+{
+"id": 6,
+"forma": "summer",
+"lema": "summer",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 4,
+"rel": "obl"
+},
+{
+"id": 7,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 4,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "I will call you when I finish working.",
+"tokens": [
+{
+"id": 1,
+"forma": "I",
+"lema": "i",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Sing",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "will",
+"lema": "will",
+"upos": "AUX",
+"feats": {
+"VerbForm": "Fin"
+},
+"cabeza": 3,
+"rel": "aux"
+},
+{
+"id": 3,
+"forma": "call",
+"lema": "call",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Inf"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": "you",
+"lema": "you",
+"upos": "PRON",
+"feats": {
+"Case": "Acc",
+"Person": "2",
+"PronType": "Prs"
+},
+"cabeza": 3,
+"rel": "obj"
+},
+{
+"id": 5,
+"forma": "when",
+"lema": "when",
+"upos": "ADV",
+"feats": {
+"PronType": "Int"
+},
+"cabeza": 7,
+"rel": "advmod"
+},
+{
+"id": 6,
+"forma": "I",
+"lema": "i",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Sing",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 7,
+"rel": "nsubj"
+},
+{
+"id": 7,
+"forma": "finish",
+"lema": "finish",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "1",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 3,
+"rel": "advcl"
+},
+{
+"id": 8,
+"forma": "working",
+"lema": "work",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Ger"
+},
+"cabeza": 7,
+"rel": "xcomp"
+},
+{
+"id": 9,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "The tall girl with blond hair is my cousin.",
+"tokens": [
+{
+"id": 1,
+"forma": "The",
+"lema": "the",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"PronType": "Art"
+},
+"cabeza": 3,
+"rel": "det"
+},
+{
+"id": 2,
+"forma": "tall",
+"lema": "tall",
+"upos": "ADJ",
+"feats": {
+"Degree": "Pos"
+},
+"cabeza": 3,
+"rel": "amod"
+},
+{
+"id": 3,
+"forma": "girl",
+"lema": "girl",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 9,
+"rel": "nsubj"
+},
+{
+"id": 4,
+"forma": "with",
+"lema": "with",
+"upos": "ADP",
+"feats": {},
+"cabeza": 6,
+"rel": "case"
+},
+{
+"id": 5,
+"forma": "blond",
+"lema": "blond",
+"upos": "ADJ",
+"feats": {
+"Degree": "Pos"
+},
+"cabeza": 6,
+"rel": "amod"
+},
+{
+"id": 6,
+"forma": "hair",
+"lema": "hair",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "nmod"
+},
+{
+"id": 7,
+"forma": "is",
+"lema": "be",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 9,
+"rel": "cop"
+},
+{
+"id": 8,
+"forma": "my",
+"lema": "my",
+"upos": "PRON",
+"feats": {
+"Case": "Gen",
+"Number": "Sing",
+"Person": "1",
+"Poss": "Yes",
+"PronType": "Prs"
+},
+"cabeza": 9,
+"rel": "nmod:poss"
+},
+{
+"id": 9,
+"forma": "cousin",
+"lema": "cousin",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 10,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 9,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "We must finish the project before Friday.",
+"tokens": [
+{
+"id": 1,
+"forma": "We",
+"lema": "we",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Number": "Plur",
+"Person": "1",
+"PronType": "Prs"
+},
+"cabeza": 3,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "must",
+"lema": "must",
+"upos": "AUX",
+"feats": {
+"VerbForm": "Fin"
+},
+"cabeza": 3,
+"rel": "aux"
+},
+{
+"id": 3,
+"forma": "finish",
+"lema": "finish",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Inf"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": "the",
+"lema": "the",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"PronType": "Art"
+},
+"cabeza": 5,
+"rel": "det"
+},
+{
+"id": 5,
+"forma": "project",
+"lema": "project",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "obj"
+},
+{
+"id": 6,
+"forma": "before",
+"lema": "before",
+"upos": "ADP",
+"feats": {},
+"cabeza": 7,
+"rel": "case"
+},
+{
+"id": 7,
+"forma": "Friday",
+"lema": "friday",
+"upos": "PROPN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 3,
+"rel": "obl"
+},
+{
+"id": 8,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "She turned off the light and went to bed.",
+"tokens": [
+{
+"id": 1,
+"forma": "She",
+"lema": "she",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Gender": "Fem",
+"Number": "Sing",
+"Person": "3",
+"PronType": "Prs"
+},
+"cabeza": 2,
+"rel": "nsubj"
+},
+{
+"id": 2,
+"forma": "turned",
+"lema": "turn",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 3,
+"forma": "off",
+"lema": "off",
+"upos": "ADP",
+"feats": {},
+"cabeza": 2,
+"rel": "compound:prt"
+},
+{
+"id": 4,
+"forma": "the",
+"lema": "the",
+"upos": "DET",
+"feats": {
+"Definite": "Def",
+"PronType": "Art"
+},
+"cabeza": 5,
+"rel": "det"
+},
+{
+"id": 5,
+"forma": "light",
+"lema": "light",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 2,
+"rel": "obj"
+},
+{
+"id": 6,
+"forma": "and",
+"lema": "and",
+"upos": "CCONJ",
+"feats": {},
+"cabeza": 7,
+"rel": "cc"
+},
+{
+"id": 7,
+"forma": "went",
+"lema": "go",
+"upos": "VERB",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Past",
+"VerbForm": "Fin"
+},
+"cabeza": 2,
+"rel": "conj"
+},
+{
+"id": 8,
+"forma": "to",
+"lema": "to",
+"upos": "ADP",
+"feats": {},
+"cabeza": 9,
+"rel": "case"
+},
+{
+"id": 9,
+"forma": "bed",
+"lema": "bed",
+"upos": "NOUN",
+"feats": {
+"Number": "Sing"
+},
+"cabeza": 7,
+"rel": "obl"
+},
+{
+"id": 10,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 2,
+"rel": "punct"
+}
+]
+},
+{
+"oracion": "It is important that everyone should vote.",
+"tokens": [
+{
+"id": 1,
+"forma": "It",
+"lema": "it",
+"upos": "PRON",
+"feats": {
+"Case": "Nom",
+"Gender": "Neut",
+"Number": "Sing",
+"Person": "3",
+"PronType": "Prs"
+},
+"cabeza": 3,
+"rel": "expl"
+},
+{
+"id": 2,
+"forma": "is",
+"lema": "be",
+"upos": "AUX",
+"feats": {
+"Mood": "Ind",
+"Number": "Sing",
+"Person": "3",
+"Tense": "Pres",
+"VerbForm": "Fin"
+},
+"cabeza": 3,
+"rel": "cop"
+},
+{
+"id": 3,
+"forma": "important",
+"lema": "important",
+"upos": "ADJ",
+"feats": {
+"Degree": "Pos"
+},
+"cabeza": 0,
+"rel": "root"
+},
+{
+"id": 4,
+"forma": "that",
+"lema": "that",
+"upos": "SCONJ",
+"feats": {},
+"cabeza": 7,
+"rel": "mark"
+},
+{
+"id": 5,
+"forma": "everyone",
+"lema": "everyone",
+"upos": "PRON",
+"feats": {
+"Number": "Sing",
+"PronType": "Tot"
+},
+"cabeza": 7,
+"rel": "nsubj"
+},
+{
+"id": 6,
+"forma": "should",
+"lema": "should",
+"upos": "AUX",
+"feats": {
+"VerbForm": "Fin"
+},
+"cabeza": 7,
+"rel": "aux"
+},
+{
+"id": 7,
+"forma": "vote",
+"lema": "vote",
+"upos": "VERB",
+"feats": {
+"VerbForm": "Inf"
+},
+"cabeza": 3,
+"rel": "csubj"
+},
+{
+"id": 8,
+"forma": ".",
+"lema": ".",
+"upos": "PUNCT",
+"feats": {},
+"cabeza": 3,
+"rel": "punct"
+}
+]
+}
+]

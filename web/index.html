@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Analizador sintáctico</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 5 6 26M16 5l10 21' stroke='%23a3372b' stroke-width='3' fill='none' stroke-linecap='round'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <form id="form">
+    <label class="oculto" for="texto">Oración</label>
+    <input id="texto" type="text" autocomplete="off" spellcheck="false" maxlength="3000" value="¿Qué compró Juan ayer?" placeholder="Escribe una oración en español, inglés o ruso">
+    <label class="oculto" for="idioma">Idioma</label>
+    <select id="idioma">
+      <option value="">Detectar idioma</option><option value="es">Español</option><option value="en">Inglés</option><option value="ru">Ruso</option>
+    </select>
+    <button class="primario" id="analizar">Analizar</button>
+  </form>
+  <div id="ejemplos" aria-label="Ejemplos"></div>
+</header>
+
+<nav id="oraciones" hidden aria-label="Oraciones"></nav>
+<p id="estado" role="status"></p>
+
+<main id="principal" hidden>
+  <div class="barra">
+    <div class="tabs" role="tablist" aria-label="Teoría">
+      <button role="tab" data-teoria="xbarra">X-barra</button>
+      <button role="tab" data-teoria="minimista">Minimismo</button>
+    </div>
+    <div class="opciones">
+      <label>Etiquetas <select id="etiquetas"><option value="int">CP, TP, VP</option><option value="es">SC, ST, SV</option></select></label>
+      <label><input type="checkbox" id="rasgos" checked> Rasgos</label>
+      <label><input type="checkbox" id="compacto"> Compacto</label>
+      <label class="solo-x"><input type="checkbox" id="flex"> I en vez de T</label>
+      <label class="solo-x"><input type="checkbox" id="sn"> SN en vez de SD</label>
+      <label class="solo-x"><input type="checkbox" id="externo"> Sujeto fuera del SV</label>
+    </div>
+  </div>
+
+  <div id="avisos"></div>
+
+  <section class="pasos" aria-label="Derivación">
+    <button id="ant" aria-label="Paso anterior">◀</button>
+    <button id="play" aria-label="Reproducir la derivación">Reproducir</button>
+    <button id="sig" aria-label="Paso siguiente">▶</button>
+    <input type="range" id="rango" min="0" aria-label="Paso de la derivación">
+    <div class="desc"><b id="op"></b> <span id="cuenta"></span><p id="desc"></p></div>
+  </section>
+
+  <div class="paneles">
+    <section class="panel arbol" aria-label="Árbol">
+      <div class="cab"><h2>Árbol</h2><span id="leyenda"></span>
+        <button id="ajustar">Ajustar</button><button id="svg">Descargar SVG</button></div>
+      <div id="lienzo"></div>
+    </section>
+    <section class="panel codigo" aria-label="Código LaTeX">
+      <div class="cab"><h2>LaTeX</h2><span id="resumen"></span>
+        <label><input type="checkbox" id="cambios" checked> Ver cambios</label>
+        <button id="copiar">Copiar</button><button id="tex">Descargar .tex</button></div>
+      <pre id="latex" tabindex="0"></pre>
+    </section>
+  </div>
+
+  <div class="detalles">
+    <section><h2>Concordancia y caso</h2><div id="concuerda"></div></section>
+    <section><h2 id="tnum">Numeración</h2><div id="numeracion"></div><div id="fases"></div></section>
+    <section><h2>Corchetes</h2><code id="corchetes"></code><button id="copiarc">Copiar corchetes</button></section>
+  </div>
+
+  <details id="ud">
+    <summary>Dependencias de partida: corrígelas si el análisis no es el que buscas</summary>
+    <p>El árbol se construye a partir de esta tabla, que produce un modelo estadístico. En oraciones ambiguas puede no elegir tu lectura: cambia la cabeza o la relación y vuelve a analizar.</p>
+    <div class="tabla"><table><thead><tr><th>N.º</th><th>Palabra</th><th>Lema</th><th>Categoría</th><th>Cabeza</th><th>Relación</th><th>Rasgos</th></tr></thead><tbody></tbody></table></div>
+    <button id="reanalizar">Volver a analizar con estos cambios</button> <span id="notas"></span>
+  </details>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

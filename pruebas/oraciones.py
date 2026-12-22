@@ -1,0 +1,22 @@
+"""Corpus de prueba: una construcción sintáctica por oración."""
+ORACIONES = {
+"es": ["Juan no le dio el libro a María.", "¿Qué compró Juan ayer?", "Llegaron los niños.", "La casa blanca de Juan es muy bonita.",
+ "Quiero comprarlo.", "Los estudiantes que leyeron el libro han aprobado el examen.", "A María le gustan los gatos.",
+ "Creo que Pedro está comiendo una manzana.", "El libro fue escrito por Cervantes.", "¿Qué quieres que compre Ana?", "Va a llover.",
+ "Mi hermano y mi hermana viven en Lima.", "Juan parece cansado.", "Ayer compré una casa muy grande.", "Hay dos libros en la mesa.",
+ "Lo quiero comprar.", "Ella siempre canta y baila.", "¿Quién ha roto la ventana?", "Todos los perros ladran cuando llega el cartero.",
+ "El hombre con quien hablé es médico.", "No sé dónde vive Marta.", "Dime la verdad.", "Trabajo para ganar dinero.",
+ "Se venden casas.", "Compró un libro Juan.", "María prometió a Juan estudiar más."],
+"en": ["What did Mary buy yesterday?", "The boy who I met has not eaten the apple.", "John seems to be tired.", "She wants him to leave.",
+ "The book was written by Orwell.", "Who did you talk to?", "What do you think that Mary bought?", "There is a cat in the garden.",
+ "John's sister doesn't like coffee.", "He gave Mary a book and left.", "Is she happy?", "The very old man quickly opened the door.",
+ "I know that he will probably come tomorrow.", "She said yesterday that she was sick.", "The man I saw was wearing a hat.",
+ "Colorless green ideas sleep furiously.", "John has never been to Paris.", "Can you help me?", "Why did he leave?",
+ "All the students have been reading three books.", "Mary tried to open the window.", "Where is the car?", "The children arrived late.",
+ "If it rains, we will stay at home.", "I wonder who stole the money.", "They consider him a genius."],
+"ru": ["Мама мыла раму.", "Что ты купил вчера?", "Он не читал эту книгу.", "Мой брат врач.", "Книгу написал Толстой.",
+ "Я думаю, что он придёт завтра.", "Девочка, которую я видел, живёт в Москве.", "Читал ли ты эту книгу?", "Мне нравится музыка.",
+ "Он хочет купить новую машину.", "Студент быстро прочитал интересную книгу.", "Пришла весна.", "Я книгу читаю.", "Где живёт твоя сестра?",
+ "Она будет работать в школе.", "Иван дал Марии книгу брата.", "Дом был построен рабочими.", "Кошка и собака спят на диване.",
+ "Москва очень красивая.", "Я не знаю, кто это сделал.", "Я бы купил этот дом.", "Когда он пришёл, мы ужинали.", "Мне холодно.",
+ "Он сказал, что не хочет спать.", "Пять студентов сдали экзамен.", "Куда вы идёте?"]}
